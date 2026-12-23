@@ -99,9 +99,41 @@
   let state;
   function loadState() {
     try { state = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { state = {}; }
+    norm();
+  }
+  function norm() {
     state.v = 1; state.bl = state.bl || {}; state.set = Object.assign({ t1: '10:00', t2: '14:00' }, state.set || {});
   }
-  function save() { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) { toast('Speichern fehlgeschlagen'); } }
+  function save() {
+    const json = JSON.stringify(state);
+    try { localStorage.setItem(KEY, json); } catch (e) { toast('Speichern fehlgeschlagen'); }
+    idbPut(json);
+  }
+  // Zweite Kopie in IndexedDB: Falls localStorage leer ist (z. B. von einer anderen App auf derselben Adresse geleert), stellt boot() daraus wieder her.
+  function idb() {
+    return new Promise((res, rej) => {
+      if (!window.indexedDB) return rej(new Error('kein IndexedDB'));
+      const r = indexedDB.open('studdy', 1);
+      r.onupgradeneeded = () => r.result.createObjectStore('kv');
+      r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error);
+    });
+  }
+  function idbPut(json) { idb().then(db => { const tx = db.transaction('kv', 'readwrite'); tx.objectStore('kv').put(json, KEY); tx.oncomplete = () => db.close(); }).catch(() => {}); }
+  function idbGet() { return idb().then(db => new Promise(res => { const r = db.transaction('kv').objectStore('kv').get(KEY); r.onsuccess = () => { res(r.result || null); db.close(); }; r.onerror = () => { res(null); db.close(); }; })).catch(() => null); }
+  async function restoreIfLost() {
+    if (localStorage.getItem(KEY)) { if (!(await idbGet())) idbPut(localStorage.getItem(KEY)); return; }
+    const json = await idbGet();
+    if (json) { try { localStorage.setItem(KEY, json); state = JSON.parse(json); norm(); } catch (e) { /* egal */ } }
+  }
+  // Dauerhaften Speicher anfragen, damit der Browser die Daten nicht bei Platzmangel löscht
+  let persisted = null;
+  async function askPersist() {
+    try {
+      if (!navigator.storage || !navigator.storage.persist) return;
+      persisted = await navigator.storage.persisted();
+      if (!persisted) persisted = await navigator.storage.persist();
+    } catch (e) { /* egal */ }
+  }
   const bs = id => (state.bl[id] = state.bl[id] || {});
 
   /* ---------- Daten ---------- */
@@ -228,7 +260,13 @@
     } else {
       body = `<div class="date">${esc(longDate(d))}</div><div class="calm"><img class="buddy" src="icons/buddy.svg" alt=""><h2>Alle Klausuren sind vorbei</h2><p>Dein Turm hat ${countDone()} Steine.</p></div>`;
     }
-    app.innerHTML = topbar(menuBtn, '', brand) + body;
+    app.innerHTML = topbar(menuBtn, '', brand) + body + backupHint();
+  }
+  // Nach 3 fertigen Blöcken und dann alle 7 Tage an eine Sicherungsdatei erinnern
+  function backupHint() {
+    const n = countDone(); if (n < 3) return '';
+    if (state.lastExport && addDays(state.lastExport, 7) > today()) return '';
+    return `<div class="next" style="margin-top:14px"><div class="k">Sicherung</div><p style="margin:6px 0 10px">${state.lastExport ? `Deine letzte Sicherung ist vom ${esc(shortDate(state.lastExport))}.` : 'Du hast schon ' + n + ' Blöcke geschafft und noch keine Sicherung.'} Eine Datei in Google Drive schützt deinen Stand, falls Chrome seine Daten verliert.</p><button class="btn soft wide" data-act="export">Jetzt sichern</button></div>`;
   }
   function nextBox(n) {
     return `<div class="next"><div class="k">Nächster Lerntag · ${esc(shortDate(n.datum))}</div>${dayBlocks(n).map(b => `<div style="margin-top:6px">${chip(b.fach)} <span style="font-weight:600">${fmt(b.titel)}</span></div>`).join('')}</div>`;
@@ -748,7 +786,8 @@
         <button class="btn wide" data-act="ics">Erinnerungen einrichten</button>
         <p class="note"><b>Android:</b> Die Datei öffnet sich mit der Kalender-App, die .ics-Dateien annimmt (z. B. Samsung Kalender). Google Kalender importiert sie nur über die Webseite: calendar.google.com → Einstellungen → Importieren. Ein erneuter Import mit denselben Blöcken aktualisiert die Termine, statt sie zu verdoppeln (gleiche UID pro Block).</p></div>
       <div class="sec" id="daten">Daten sichern</div>
-      <div class="list" style="padding:16px"><p style="margin:0 0 12px">Dein Fortschritt liegt nur in diesem Browser. Sichere ihn als Datei, um ihn auf ein anderes Gerät mitzunehmen.</p>
+      <div class="list" style="padding:16px"><p style="margin:0 0 8px">Dein Fortschritt wird automatisch auf diesem Handy gespeichert, nach jedem Haken und jeder Abfrage. Es gibt keinen Server.</p>
+        <p class="note" style="margin:0 0 12px">${persisted === true ? 'Der Browser hat dauerhaften Speicher zugesagt: Er löscht die Daten nicht von selbst.' : persisted === false ? 'Dauerhafter Speicher ist noch nicht zugesagt. Installiere STUDDY über das Chrome-Menü („App installieren“), dann klappt es meist.' : ''} Weg sind die Daten nur, wenn du die Websitedaten von Chrome löschst oder die App deinstallierst. Dagegen hilft eine Sicherungsdatei${state.lastExport ? `, die letzte ist vom ${esc(shortDate(state.lastExport))}` : ''}.</p>
         <div class="row2"><button class="btn" data-act="export">Exportieren</button><button class="btn soft" data-act="import">Importieren</button></div>
         <input type="file" id="importfile" accept="application/json,.json" hidden></div>
       <div class="sec">Über</div>
@@ -762,8 +801,15 @@
     const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = name;
     document.body.appendChild(a); a.click(); setTimeout(() => { URL.revokeObjectURL(a.href); a.remove(); }, 1000);
   }
-  actions.export = () => {
-    download(`studdy-stand-${today()}.json`, JSON.stringify({ app: 'studdy', v: 1, exportiert: new Date().toISOString(), state }, null, 1), 'application/json');
+  actions.export = async () => {
+    state.lastExport = today(); save();
+    const name = `studdy-stand-${today()}.json`, text = JSON.stringify({ app: 'studdy', v: 1, exportiert: new Date().toISOString(), state }, null, 1);
+    // Android: Teilen-Dialog, damit die Datei z. B. in Google Drive oder „Dateien“ landet. Sonst normaler Download.
+    try {
+      const file = new File([text], name, { type: 'application/json' });
+      if (navigator.canShare && navigator.canShare({ files: [file] })) { await navigator.share({ files: [file], title: 'STUDDY-Sicherung' }); toast('Sicherung erstellt'); renderSettings(); return; }
+    } catch (e) { if (e && e.name === 'AbortError') return; }
+    download(name, text, 'application/json'); toast('Sicherung gespeichert'); renderSettings();
   };
   actions.import = () => $('#importfile').click();
   function importFile(e) {
@@ -809,6 +855,8 @@
   /* ---------- Start ---------- */
   async function boot() {
     loadState();
+    await restoreIfLost();
+    askPersist();
     try { await loadData(); }
     catch (e) { app.innerHTML = `<div class="calm" style="margin-top:40px"><h2>Keine Verbindung</h2><p>Die Daten konnten nicht geladen werden. Öffne STUDDY einmal mit Internet, danach geht es auch offline.</p></div>`; return; }
     if (!window.katex) await new Promise(r => { const s = document.querySelector('script[src*="katex"]'); s.addEventListener('load', r); setTimeout(r, 1500); });
