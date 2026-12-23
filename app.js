@@ -5,7 +5,7 @@
  */
 (() => {
   'use strict';
-  const APP_URL = 'https://superpuff027.github.io/studdy/';
+  const APP_URL = 'https://superpuff027.github.io/STUDDY/';
   const KEY = 'studdy.state';
   const app = document.getElementById('app');
   const overlay = document.getElementById('overlay');

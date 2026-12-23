@@ -2,7 +2,7 @@
   "name": "STUDDY",
   "short_name": "STUDDY",
   "description": "Zwei Lernblöcke am Tag bis zu den Klausuren.",
-  "id": "/studdy/",
+  "id": "/STUDDY/",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

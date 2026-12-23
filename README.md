@@ -2,7 +2,7 @@
 
 Browser-App (für Android-Chrome optimiert, installierbar), die mit zwei Lernblöcken am Tag durch den Lernplan bis zu den Klausuren im Februar 2027 führt.
 
-Live: https://superpuff027.github.io/studdy/ · Testdatum: `?datum=2026-12-28`
+Live: https://superpuff027.github.io/STUDDY/ · Testdatum: `?datum=2026-12-28`
 
 - `data/plan.json`: Tage, Ruhetage, Klausuren, Zeiträume nach den Ferien, Zusammenfassungen
 - `data/bloecke/<id>.json`: ein Block mit Themen, Aufgaben, Folien, Kurz-Zusammenfassung und Fragen

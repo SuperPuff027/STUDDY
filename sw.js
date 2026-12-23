@@ -1,4 +1,4 @@
-/* Service Worker von STUDDY – nur für /studdy/.
+/* Service Worker von STUDDY – nur für /STUDDY/.
  * Netzwerk zuerst, offline aus dem Cache. Alle Cache-Namen beginnen mit „studdy-“,
  * beim Aufräumen werden nur eigene alte Caches gelöscht.
  * Die Karteikarten-App auf derselben Adresse löscht bei ihren Updates fremde Caches.
