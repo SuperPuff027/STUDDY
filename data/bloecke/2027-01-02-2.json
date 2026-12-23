@@ -1,0 +1,67 @@
+{
+ "id": "2027-01-02-2",
+ "datum": "2027-01-02",
+ "block": 2,
+ "fach": "schaltungstheorie",
+ "titel": "Netzwerkgraph, Baum, KCL und KVL",
+ "beschreibung": "Du stellst mit einem Baum genau so viele Kirchhoff-Gleichungen auf, wie du brauchst.",
+ "dauerMin": 120,
+ "abfrageVon": "2026-12-30-2",
+ "themen": [
+  {
+   "id": "t1",
+   "titel": "Netzwerkgraph",
+   "skript": "S. 128–129"
+  },
+  {
+   "id": "t2",
+   "titel": "Baumkonzept",
+   "skript": "S. 129–130"
+  },
+  {
+   "id": "t3",
+   "titel": "KCL und KVL zu einem Baum",
+   "skript": "S. 130–134"
+  },
+  {
+   "id": "t4",
+   "titel": "Inzidenzmatrizen",
+   "skript": "S. 134–137"
+  }
+ ],
+ "aufgaben": [
+  {
+   "id": "a1",
+   "art": "altklausur",
+   "stufe": "kern",
+   "text": "WS 25/26 W, Aufgabe 1",
+   "pdfSeite": 2,
+   "loesung": true
+  },
+  {
+   "id": "a2",
+   "art": "altklausur",
+   "stufe": "kern",
+   "text": "WS 21/22, Aufgabe 1 a bis f",
+   "pdfSeite": 2,
+   "loesung": true
+  },
+  {
+   "id": "a3",
+   "art": "altklausur",
+   "stufe": "bonus",
+   "text": "Kurzfragen WS 22/23 W, Aufgabe 6",
+   "pdfSeite": 14,
+   "loesung": true
+  }
+ ],
+ "zfLinks": [
+  {
+   "doc": "st",
+   "seite": 37,
+   "text": "Lange Zusammenfassung S. 37–39"
+  }
+ ],
+ "karten": "Lernset Schaltungstheorie, Kapitel „2 Kirchhoff-Gesetze“ und „7 Allgemeine Analyseverfahren“",
+ "ablauf": "5 min Abfrage, 10 min Slideshow, 90 min Themen und Aufgaben, 15 min Abschlussabfrage."
+}

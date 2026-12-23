@@ -1,0 +1,509 @@
+#!/usr/bin/env python3
+"""Erzeugt data/plan.json und data/bloecke/<id>.json.
+
+Die App liest nur die JSON-Dateien. Dieses Skript ist eine Schreibhilfe:
+Plan und Kopfdaten der Blöcke stehen hier, Folien, Kurz-Zusammenfassungen und
+Fragen in tools/inhalte/<id>.py (Variablen FOLIEN, FRAGEN, THEMEN_EXTRA).
+Ein Block geht auch ohne dieses Skript: einfach eine JSON-Datei nach dem
+gleichen Schema in data/bloecke/ legen und in plan.json eintragen.
+
+Aufruf:  python3 tools/build_data.py
+"""
+import importlib.util, json, os, sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+OUT = os.path.join(ROOT, 'data')
+
+FAECHER = {
+    'schaltungstheorie': {'name': 'Schaltungstheorie', 'kurz': 'Schaltung', 'farbe': '#FFB31A'},
+    'analysis': {'name': 'Analysis 1', 'kurz': 'Analysis', 'farbe': '#FF6F61'},
+    'linalg': {'name': 'Lineare Algebra', 'kurz': 'LinAlg', 'farbe': '#8F7BFF'},
+    'digitaltechnik': {'name': 'Digitaltechnik', 'kurz': 'Digital', 'farbe': '#2CC98A'},
+    'computertechnik': {'name': 'Computertechnik', 'kurz': 'CT', 'farbe': '#38A8F5'},
+    'programmieren': {'name': 'Programmieren', 'kurz': 'Programmieren', 'farbe': '#FF85C2'},
+}
+
+# Lange Zusammenfassungen (Seitenbilder aus dem Karteikarten-Repo, Ordner zf/)
+ZF = [
+    ('st', 'schaltungstheorie', 'Schaltungstheorie: Zusammenfassung', 'zf/schaltungstheorie/', 58),
+    ('an12', 'analysis', 'Analysis 1: Zusammenfassung Kapitel 1–2', 'zf/analysis1/zusammenfassung/', 18),
+    ('an34', 'analysis', 'Analysis 1: Zusammenfassung Kapitel 3–4', 'zf/analysis1/kapitel3-4/', 8),
+    ('an5', 'analysis', 'Analysis 1: Zusammenfassung Kapitel 5', 'zf/analysis1/kapitel5/', 8),
+    ('anrez', 'analysis', 'Analysis 1 in Rezepten', 'zf/analysis1/rezepte/', 24),
+    ('la', 'linalg', 'Lineare Algebra: Zusammenfassung Kapitel 1–18', 'zf/linalg/zusammenfassung/', 11),
+    ('larez', 'linalg', 'Lineare Algebra in Rezepten', 'zf/linalg/rezepte/', 20),
+    ('ct', 'computertechnik', 'Computertechnik: Zusammenfassung Kapitel 1–8', 'zf/computertechnik/zusammenfassung/', 17),
+    ('pr24', 'programmieren', 'Programmieren: Zusammenfassung Kapitel 2–4', 'zf/programmieren/zusammenfassung/', 13),
+    ('pr5', 'programmieren', 'Programmieren: Zusammenfassung Kapitel 5', 'zf/programmieren/kapitel5/', 8),
+    ('prsyn', 'programmieren', 'C-Syntax-Überblick', 'zf/programmieren/c-syntax/', 14),
+    ('praufg', 'programmieren', 'Programmieraufgaben 04 und 05', 'zf/programmieren/aufgaben/', 19),
+]
+
+def zl(doc, seite, text):
+    return {'doc': doc, 'seite': seite, 'text': text}
+
+def th(id, titel, skript=None, lernziel=None, zf=None):
+    d = {'id': id, 'titel': titel}
+    if skript: d['skript'] = skript
+    if lernziel: d['lernziel'] = lernziel
+    if zf: d['zfLinks'] = zf
+    return d
+
+def au(id, art, text, stufe='kern', pdf=None, loesung=None, themen=None, quelle=None, details=None, erledigt=None):
+    d = {'id': id, 'art': art, 'stufe': stufe, 'text': text}
+    if pdf is not None: d['pdfSeite'] = pdf
+    if loesung is not None: d['loesung'] = loesung
+    if themen: d['themen'] = themen
+    if quelle: d['quelle'] = quelle
+    if details: d['details'] = details
+    if erledigt: d['erledigt'] = True
+    return d
+
+B = []  # alle Blöcke
+
+def block(datum, nr, fach, titel, beschreibung, themen, aufgaben, zfLinks=None, karten=None, ablauf=None):
+    b = {'id': f'{datum}-{nr}', 'datum': datum, 'block': nr, 'fach': fach, 'titel': titel,
+         'beschreibung': beschreibung, 'dauerMin': 120, 'abfrageVon': None,
+         'themen': themen, 'aufgaben': aufgaben}
+    if zfLinks: b['zfLinks'] = zfLinks
+    if karten: b['karten'] = karten
+    if ablauf: b['ablauf'] = ablauf
+    B.append(b)
+    return b
+
+ABLAUF = '5 min Abfrage, 10 min Slideshow, 90 min Themen und Aufgaben, 15 min Abschlussabfrage.'
+
+# ---------------------------------------------------------------- 23.12.
+block('2026-12-23', 1, 'schaltungstheorie', 'Altklausur Schaltungstheorie WS 18/19',
+      'Die erste Altklausur: gerechnet bis Aufgabe 2 e, der Rest ist noch offen.', [], [
+          au('a1', 'altklausur', 'WS 18/19, Aufgabe 1', erledigt=True),
+          au('a2', 'altklausur', 'WS 18/19, Aufgabe 2 a bis e', erledigt=True),
+          au('a3', 'altklausur', 'WS 18/19, Rest ab Aufgabe 2 f'),
+      ])
+
+# ---------------------------------------------------------------- Schaltungstheorie
+block('2026-12-27', 1, 'schaltungstheorie', 'Zweitore und Mehrtore',
+      'Du beschreibst Schaltungen mit zwei oder mehr Toren durch Matrizen und liest daraus ihre Eigenschaften ab.', [
+          th('t1', 'Beschreibungsformen und Messvorschrift', 'S. 53–64', 'Zu jeder Beschreibungsform sagen, welche Größen sie aus welchen berechnet, und ein Matrixelement per Messvorschrift bestimmen.'),
+          th('t2', 'Eigenschaften: verlustlos, reziprok, umkehrbar', 'S. 69–77', 'Reziprozität, Symmetrie und Verlustlosigkeit an der Matrix ablesen.'),
+          th('t3', 'Spezielle Zweitore: gesteuerte Quellen, Nullor, Übertrager, Gyrator, NIK', 'S. 77–85', 'Matrix und Wirkung jedes Spezialzweitors kennen, vor allem was es aus einem Lastwiderstand macht.'),
+          th('t4', 'Zusammenschaltung', 'S. 85–92', 'Für Parallel-, Serien- und Kettenschaltung die passende Matrix wählen und verknüpfen.'),
+          th('t5', 'Mehrtore', 'S. 117–126', 'Beschreibungen von Zweitoren auf n Tore übertragen.'),
+      ], [
+          au('a1', 'altklausur', 'WS 23/24, Aufgabe 3', pdf=8, loesung=True, themen=['t1', 't2', 't4']),
+          au('a2', 'altklausur', 'WS 25/26 W, Aufgabe 3', pdf=7, loesung=True, themen=['t1', 't3']),
+          au('a3', 'altklausur', 'Kurzfragen WS 21/22, Aufgabe 6 a und b', 'bonus', pdf=17, loesung=True),
+      ], zfLinks=[zl('st', 17, 'Lange Zusammenfassung S. 17–27'), zl('st', 34, 'Lange Zusammenfassung S. 34–37')],
+      karten='Lernset Schaltungstheorie, Kapitel „4 Resistive Zweitore“ und „6 Resistive Mehrtore“', ablauf=ABLAUF)
+
+block('2026-12-28', 2, 'schaltungstheorie', 'Linearisierung und Kleinsignal',
+      'Du findest den Arbeitspunkt einer nichtlinearen Schaltung und ersetzt sie dort durch eine lineare.', [
+          th('t1', 'Arbeitspunkt', 'S. 41–43', 'Den Arbeitspunkt grafisch als Schnittpunkt zweier Kennlinien und rechnerisch bestimmen.'),
+          th('t2', 'Großsignalanalyse', 'S. 43–46', 'Mit stückweise linearen Kennlinien Bereiche durchprobieren und den gültigen finden.'),
+          th('t3', 'Linearisierung von Eintoren', 'S. 46–49', 'Die Tangente im Arbeitspunkt aufstellen und den differentiellen Widerstand berechnen.'),
+          th('t4', 'Kleinsignalanalyse', 'S. 49–52', 'Großsignal- und Kleinsignalanteil trennen und das Kleinsignal-Ersatzschaltbild zeichnen.'),
+          th('t5', 'Linearisierung von Zweitoren', 'S. 65–68', 'Die Jacobi-Matrix eines nichtlinearen Zweitors im Arbeitspunkt bilden.'),
+      ], [
+          au('a1', 'altklausur', 'WS 25/26 W, Aufgabe 2', pdf=4, loesung=True, themen=['t1', 't3', 't4']),
+          au('a2', 'altklausur', 'WS 24/25 W, Aufgabe 4', pdf=8, loesung=True, themen=['t1', 't2', 't5']),
+          au('a3', 'altklausur', 'Kurzfragen WS 21/22 W, Aufgabe 7', 'bonus', pdf=17, loesung=True),
+      ], zfLinks=[zl('st', 14, 'Lange Zusammenfassung S. 14–16'), zl('st', 20, 'Lange Zusammenfassung S. 20'), zl('st', 57, 'Rezept S. 57')],
+      karten='Lernset Schaltungstheorie, Kapitel „3 Resistive Eintore“ und „4 Resistive Zweitore“', ablauf=ABLAUF)
+
+block('2026-12-30', 1, 'schaltungstheorie', 'Operationsverstärker',
+      'Du analysierst OpAmp-Schaltungen im linearen Bereich und in beiden Sättigungen.', [
+          th('t1', 'Modell und drei Bereiche', 'S. 94–98'),
+          th('t2', 'Nullormodell', 'S. 98–99'),
+          th('t3', 'Grundschaltungen', 'S. 99–105'),
+          th('t4', 'Stückweise lineare Widerstände', 'S. 105–108'),
+          th('t5', 'Lineare OpAmp-Schaltungen', 'S. 108–116'),
+      ], [
+          au('a1', 'altklausur', 'WS 21/22, Aufgabe 4', pdf=13, loesung=True),
+          au('a2', 'altklausur', 'WS 23/24 W, Aufgabe 4', pdf=10, loesung=True),
+          au('a3', 'altklausur', 'WS 21/22 W, Aufgabe 3 a bis d', 'bonus', pdf=8, loesung=True),
+          au('a4', 'altklausur', 'Kurzfragen WS 22/23, Aufgabe 7 ohne d', 'bonus', pdf=14, loesung=True),
+      ], zfLinks=[zl('st', 27, 'Lange Zusammenfassung S. 27–33'), zl('st', 57, 'Rezept S. 57')],
+      karten='Lernset Schaltungstheorie, Kapitel „5 Operationsverstärker“', ablauf=ABLAUF)
+
+block('2027-01-02', 2, 'schaltungstheorie', 'Netzwerkgraph, Baum, KCL und KVL',
+      'Du stellst mit einem Baum genau so viele Kirchhoff-Gleichungen auf, wie du brauchst.', [
+          th('t1', 'Netzwerkgraph', 'S. 128–129'),
+          th('t2', 'Baumkonzept', 'S. 129–130'),
+          th('t3', 'KCL und KVL zu einem Baum', 'S. 130–134'),
+          th('t4', 'Inzidenzmatrizen', 'S. 134–137'),
+      ], [
+          au('a1', 'altklausur', 'WS 25/26 W, Aufgabe 1', pdf=2, loesung=True),
+          au('a2', 'altklausur', 'WS 21/22, Aufgabe 1 a bis f', pdf=2, loesung=True),
+          au('a3', 'altklausur', 'Kurzfragen WS 22/23 W, Aufgabe 6', 'bonus', pdf=14, loesung=True),
+      ], zfLinks=[zl('st', 37, 'Lange Zusammenfassung S. 37–39')],
+      karten='Lernset Schaltungstheorie, Kapitel „2 Kirchhoff-Gesetze“ und „7 Allgemeine Analyseverfahren“', ablauf=ABLAUF)
+
+block('2027-01-04', 1, 'schaltungstheorie', 'Reduzierte Knotenspannungsanalyse',
+      'Du schreibst die Knotenleitwertsmatrix direkt aus dem Schaltplan hin. Das Thema Analyseverfahren kam in allen 16 Altklausuren vor.', [
+          th('t1', 'Reduzierte Knotenspannungsanalyse', 'S. 150–153'),
+          th('t2', 'Direktes Aufstellen der Knotenleitwertsmatrix', 'S. 153–155'),
+      ], [
+          au('a1', 'altklausur', 'WS 23/24, Aufgabe 1', pdf=2, loesung=True),
+          au('a2', 'altklausur', 'WS 21/22 W, Aufgabe 1 a bis d und f', pdf=2, loesung=True),
+          au('a3', 'altklausur', 'Kurzfragen WS 23/24, Aufgabe 6 ohne f, g und h', 'bonus', pdf=15, loesung=True),
+      ], zfLinks=[zl('st', 41, 'Lange Zusammenfassung S. 41–43'), zl('st', 57, 'Rezept S. 57')],
+      karten='Lernset Schaltungstheorie, Kapitel „7 Allgemeine Analyseverfahren“',
+      ablauf=ABLAUF + ' Kapitel 7.10 (Quellenumwandlung, Dualwandlung, Nulloreinbau) gehört nicht zu diesem Block.')
+
+# ---------------------------------------------------------------- Computertechnik / Programmieren
+PK = 'Probeklausur'
+block('2026-12-27', 2, 'computertechnik', 'Zahlendarstellung und arithmetische Schaltungen',
+      'Du rechnest sicher zwischen Zahlensystemen um und verstehst, wie Hardware addiert und multipliziert.', [
+          th('t1', 'Zahlensysteme und Zeichen', 'Kap. 2.1–2.3, S. 16–25', 'Zwischen Binär, Hexadezimal, Oktal und Dezimal umrechnen, auch mit Nachkommastellen.'),
+          th('t2', 'Zweierkomplement und Überlauf', 'Kap. 2.4, S. 26–46', 'Negative Zahlen im Zweierkomplement darstellen und Überlauf bei Addition erkennen.'),
+          th('t3', 'Gleitkommazahlen nach IEEE 754', 'Kap. 2.5, S. 46–54', 'Eine Dezimalzahl in das 32-Bit-Format kodieren und zurückrechnen.'),
+          th('t4', 'Addierer: Ripple-Carry und Carry-Look-Ahead', 'Kap. 3.2–3.5, S. 66–81', 'Halb- und Volladdierer aufbauen und die Übertragsformeln des Carry-Look-Ahead aufstellen.'),
+          th('t5', 'Multiplizierer und Flipflops', 'Kap. 3.1 und 3.7–3.8, S. 55–65 und 82–98', 'Multiplexer, Flipflops und Register kennen und den kombinatorischen Multiplizierer nachvollziehen.'),
+      ], [
+          au('a1', 'probeklausur', f'{PK} 1, Aufgabe 2: Darstellung von Zahlen und Zeichen', pdf=3, loesung=True, themen=['t2', 't3']),
+          au('a2', 'probeklausur', f'{PK} 1, Aufgabe 3: Arithmetische Schaltungen', pdf='4–9', loesung=True, themen=['t4', 't5']),
+          au('a3', 'probeklausur', f'{PK} 2, Aufgabe 2: Darstellung von Zahlen und Zeichen', pdf=3, loesung=True, themen=['t1', 't2', 't3']),
+          au('a4', 'probeklausur', f'{PK} 2, Aufgabe 3: Arithmetische Schaltungen', 'bonus', pdf='4–10', loesung=True, themen=['t4', 't5']),
+          au('a5', 'probeklausur', f'{PK} 3, Aufgabe 2 und 3', 'bonus', pdf='3–10', loesung=True),
+          au('a6', 'karten', 'Berechnungs-Karten zu Zweierkomplement, IEEE 754 und Carry-Look-Ahead (Lernset Computertechnik)', 'bonus'),
+          au('a7', 'altklausur', 'Digitaltechnik WS 12/13 W, Aufgabe 1 (Zweierkomplement, IEEE 754)', 'bonus', quelle='gleicher Stoff wie hier'),
+          au('a8', 'altklausur', 'Digitaltechnik WS 11/12 W, Aufgabe 1', 'bonus', quelle='gleicher Stoff wie hier'),
+      ], zfLinks=[zl('ct', 2, 'Zusammenfassung S. 2–7 (Kapitel 2 und 3)'), zl('ct', 16, 'Spickzettel S. 16')],
+      karten='Lernset Computertechnik, Kapitel „2 Darstellung von Zahlen und Zeichen“ und „3 Arithmetische Schaltungen“',
+      ablauf=ABLAUF + ' Probeklausur 5 bleibt für Februar als frische Generalprobe übrig.')
+
+block('2026-12-29', 1, 'programmieren', 'Funktionen und Programmaufbau',
+      'Du verstehst den Weg vom Quellcode zum laufenden Programm und schreibst eigene Funktionen in C.', [
+          th('t1', 'Programmausführung und Speicher', 'Kap. 2'),
+          th('t2', 'Toolchain: Präprozessor, Compiler, Linker', 'Kap. 3'),
+          th('t3', 'Shell und git', 'Kap. 3'),
+          th('t4', 'Funktionen, Parameter, Rückgabewert', 'Kap. 4'),
+          th('t5', '`printf` und Formatangaben', 'Kap. 4'),
+      ], [
+          au('a1', 'praktikum', 'Programmieraufgabe 04.05: Die Haupt-Funktion `main`', quelle='Skript ab S. 69'),
+          au('a2', 'praktikum', 'Programmieraufgabe 04.06: Die Funktion `printf`'),
+          au('a3', 'praktikum', 'Programmieraufgaben 04.07 Escaping und 04.08 Kommentare'),
+      ], zfLinks=[zl('pr24', 1, 'Zusammenfassung Kapitel 2–4'), zl('praufg', 3, 'Programmieraufgaben 04: was zu tun ist (S. 3–11)'), zl('prsyn', 6, 'C-Syntax: printf (S. 6)')],
+      karten='Lernset Programmierpraktikum, Kapitel 2 bis 4, dazu „Funktionen, Arrays, Zeiger, Strukturen“', ablauf=ABLAUF)
+
+block('2027-01-02', 1, 'computertechnik', 'Universalrechner, Befehlssätze und MMIX',
+      'Du liest und schreibst kurze MMIX-Programme und weißt, was der Prozessor dabei tut.', [
+          th('t1', 'Universalrechner und Befehlsablauf', 'Kap. 4, S. 119–142'),
+          th('t2', 'Befehlssatz-Klassen: CISC, RISC, Adressmaschinen', 'Kap. 5, S. 143–145'),
+          th('t3', 'MMIX-Register und Speicher', 'Kap. 6.1–6.3, S. 146–174'),
+          th('t4', 'Lade-, Speicher- und Rechenbefehle', 'Kap. 6.5, S. 193–235'),
+          th('t5', 'Verzweigungen', 'Kap. 6.5, S. 236–246'),
+          th('t6', 'Funktionsaufruf und Stack', 'Kap. 6.5–6.6, S. 247–280'),
+      ], [
+          au('a1', 'probeklausur', f'{PK} 1, Aufgabe 4: Universalrechner', pdf=10, loesung=True),
+          au('a2', 'probeklausur', f'{PK} 1, Aufgabe 5: Befehlssätze', pdf=11, loesung=True),
+          au('a3', 'probeklausur', f'{PK} 1, Aufgabe 6: MMIX', pdf='12–15', loesung=True),
+          au('a4', 'probeklausur', f'{PK} 2, Aufgabe 5: MMIX', pdf='12–15', loesung=True),
+          au('a5', 'probeklausur', f'{PK} 3, Aufgaben 4 bis 6', 'bonus', pdf='11–17', loesung=True),
+          au('a6', 'probeklausur', f'{PK} 4, Aufgaben 4 und 5', 'bonus', pdf='9–15', loesung=True),
+          au('a7', 'karten', 'Berechnungs-Karten und MMIX-Codebeispiele aus dem Lernset Computertechnik', 'bonus'),
+      ], zfLinks=[zl('ct', 7, 'Zusammenfassung S. 7–13 (Kapitel 4 bis 6)')],
+      karten='Lernset Computertechnik, Kapitel „4 Universalrechner“, „5 Befehlssätze und deren Klassifikation“, „6 MMIX-Prozessor“', ablauf=ABLAUF)
+
+block('2027-01-05', 1, 'programmieren', 'Datentypen und Variablen',
+      'Du wählst den richtigen Datentyp und weißt, wie Werte im Speicher liegen.', [
+          th('t1', 'Objekt, Deklaration, Definition', 'Kap. 5.1–5.3'),
+          th('t2', 'Ganzzahl- und Gleitkommatypen', 'Kap. 5.4'),
+          th('t3', 'Literale, Präfixe, Suffixe', 'Kap. 5.6'),
+          th('t4', 'Zeichenketten im Speicher', 'Kap. 5.6'),
+          th('t5', 'Zeichenkodierung (UTF-8, UTF-16)', 'Kap. 5'),
+      ], [
+          au('a1', 'praktikum', 'Programmieraufgabe 05.04: Typspezifizierer', quelle='Skript S. 112–156'),
+          au('a2', 'praktikum', 'Programmieraufgabe 05.05: Bezeichner'),
+          au('a3', 'praktikum', 'Programmieraufgabe 05.06: Literale'),
+      ], zfLinks=[zl('pr5', 1, 'Zusammenfassung Kapitel 5'), zl('praufg', 12, 'Programmieraufgaben 05: was zu tun ist (S. 12–18)')],
+      karten='Lernset Programmierpraktikum, Kapitel 5, dazu „Variablen und Datentypen“ und „Literale und Zeichen“', ablauf=ABLAUF)
+
+# ---------------------------------------------------------------- Analysis 1
+HEFT = 'Heft GOP 1'
+block('2026-12-28', 1, 'analysis', 'Induktion, Supremum, komplexe Zahlen',
+      'Du führst Induktionsbeweise sauber in drei Schritten und rechnest sicher mit komplexen Zahlen.', [
+          th('t1', 'Vollständige Induktion', None, 'Anfang, Annahme und Schritt sauber trennen und die Annahme im Schritt sichtbar benutzen.', [zl('anrez', 3, 'Rezepte 2.1–2.7 (S. 3–5)')]),
+          th('t2', 'Supremum, Infimum, Maximum, Minimum', None, 'Schranken einer Menge bestimmen und begründen, ob sup und inf angenommen werden.', [zl('anrez', 10, 'Rezept 5.1 (S. 10)')]),
+          th('t3', 'Komplexe Zahlen kartesisch und polar', None, 'Zwischen $a+bi$ und $r\\,e^{i\\varphi}$ umrechnen, dabei den Quadranten beachten.', [zl('anrez', 13, 'Rezepte 8.1–8.6 (S. 13–14)')]),
+          th('t4', 'Potenzen und Wurzeln in ℂ', None, 'Hohe Potenzen mit Moivre berechnen und alle $n$ Lösungen von $z^n=w$ angeben.', [zl('anrez', 15, 'Rezepte 8.7–8.9 (S. 15)')]),
+      ], [
+          au('a1', 'altklausur', 'WS 22/23 W, Aufgabe 8', pdf=8, loesung=True, quelle=HEFT, themen=['t1']),
+          au('a2', 'altklausur', 'WS 23/24, Aufgabe 9', pdf=12, loesung=True, quelle=HEFT),
+          au('a3', 'altklausur', 'WS 22/23, Aufgaben 2.1 und 2.2', pdf=4, loesung=True, quelle=HEFT),
+          au('a4', 'altklausur', 'WS 22/23 W, Aufgabe 2.1', pdf=8, loesung=True, quelle=HEFT),
+          au('a5', 'altklausur', 'WS 25/26 W, Aufgaben 7.1 und 7.2', pdf=32, loesung=True, quelle=HEFT),
+          au('a6', 'altklausur', 'WS 23/24 W, Aufgabe 7', 'bonus', pdf=16, loesung=True, quelle=HEFT),
+          au('a7', 'altklausur', 'WS 24/25, Aufgaben 2.1 und 2.2', 'bonus', pdf=20, loesung=True, quelle=HEFT),
+          au('a8', 'zentraluebung', 'Z 2.1, Z 2.2, Z 3.2, Z 4.3 bis 4.6', 'bonus', quelle='Register im Rezeptbuch S. 24'),
+          au('a9', 'tutor', 'Gruppenübung G 2.1, G 2.2, G 3.3, G 4.3 bis 4.6', 'bonus', quelle='Register im Rezeptbuch S. 24'),
+      ], zfLinks=[zl('an12', 1, 'Zusammenfassung Kapitel 1–2, S. 1–12')], ablauf=ABLAUF)
+
+block('2026-12-30', 2, 'analysis', 'Folgen und Reihen',
+      'Du berechnest Grenzwerte und entscheidest mit dem passenden Kriterium, ob eine Reihe konvergiert.', [
+          th('t1', 'Grenzwertbegriff', None, None, [zl('anrez', 16, 'Rezept 9.1 (S. 16)')]),
+          th('t2', 'Grenzwerte berechnen', None, None, [zl('anrez', 16, 'Rezepte 9.2–9.6 (S. 16–17)')]),
+          th('t3', 'Rekursive Folgen', None, None, [zl('anrez', 17, 'Rezept 9.7 (S. 17)')]),
+          th('t4', 'Reihen und Konvergenzkriterien', None, None, [zl('anrez', 19, 'Rezepte 10.1 und 10.2 (S. 19)')]),
+      ], [
+          au('a1', 'altklausur', 'WS 22/23, Aufgaben 4.1, 4.2, 3 und 9', pdf=4, loesung=True, quelle=HEFT),
+          au('a2', 'altklausur', 'WS 25/26 W, Aufgaben 3.1 und 6', pdf=32, loesung=True, quelle=HEFT),
+          au('a3', 'altklausur', 'WS 22/23 W, Aufgaben 2.2, 3.2, 4.2 bis 4.4', 'bonus', pdf=8, loesung=True, quelle=HEFT),
+          au('a4', 'altklausur', 'WS 24/25, Aufgaben 1.2, 1.3 und 3.3', 'bonus', pdf=20, loesung=True, quelle=HEFT),
+          au('a5', 'zentraluebung', 'Z 5.1 bis 5.4', 'bonus', quelle='Register im Rezeptbuch S. 24'),
+          au('a6', 'tutor', 'Gruppenübung G 5.1 bis 5.4', 'bonus', quelle='Register im Rezeptbuch S. 24'),
+      ], zfLinks=[zl('an12', 12, 'Zusammenfassung Kapitel 1–2, S. 12–16'), zl('anrez', 16, 'Rezepte 9.1–9.11 (S. 16–18)')], ablauf=ABLAUF)
+
+block('2027-01-03', 1, 'analysis', 'Stetigkeit und Potenzreihen',
+      'Du begründest Nullstellen mit dem Zwischenwertsatz und bestimmst Konvergenzradien.', [
+          th('t1', 'Funktionsgrenzwerte'),
+          th('t2', 'Stetigkeit und stetige Fortsetzung'),
+          th('t3', 'Zwischenwertsatz'),
+          th('t4', 'Reihen in ℂ und komplexe Exponentialfunktion'),
+          th('t5', 'Potenzreihen und Konvergenzradius'),
+      ], [
+          au('a1', 'altklausur', 'WS 22/23, Aufgaben 1.5 und 2.3', pdf=4, loesung=True, quelle=HEFT),
+          au('a2', 'altklausur', 'WS 22/23 W, Aufgabe 5', pdf=8, loesung=True, quelle=HEFT),
+          au('a3', 'altklausur', 'WS 23/24 W, Aufgabe 5', pdf=16, loesung=True, quelle=HEFT),
+          au('a4', 'altklausur', 'WS 24/25, Aufgabe 9.1', pdf=20, loesung=True, quelle=HEFT),
+          au('a5', 'altklausur', 'WS 24/25, Aufgabe 8', 'bonus', pdf=20, loesung=True, quelle=HEFT),
+          au('a6', 'altklausur', 'WS 24/25 W, Aufgaben 2.3 und 2.4', 'bonus', pdf=24, loesung=True, quelle=HEFT),
+      ], zfLinks=[zl('an34', 1, 'Zusammenfassung Kapitel 3–4, S. 1–8')], ablauf=ABLAUF)
+
+block('2027-01-05', 2, 'analysis', 'Differentialrechnung',
+      'Du leitest sicher ab, findest Extrema und benutzt Mittelwertsatz und L’Hospital.', [
+          th('t1', 'Ableitung und Rechenregeln'),
+          th('t2', 'Extremstellen'),
+          th('t3', 'Mittelwertsatz und Monotonie'),
+          th('t4', 'Umkehrfunktion und Logarithmus'),
+          th('t5', 'Regel von L’Hospital'),
+      ], [
+          au('a1', 'altklausur', 'WS 22/23, Aufgabe 8', pdf=4, loesung=True, quelle=HEFT),
+          au('a2', 'altklausur', 'WS 23/24, Aufgaben 3 und 7', pdf=12, loesung=True, quelle=HEFT),
+          au('a3', 'altklausur', 'WS 24/25, Aufgabe 3.1', pdf=20, loesung=True, quelle=HEFT),
+          au('a4', 'altklausur', 'WS 22/23 W, Aufgabe 7', 'bonus', pdf=8, loesung=True, quelle=HEFT),
+          au('a5', 'altklausur', 'WS 23/24 W, Aufgaben 2 und 6', 'bonus', pdf=16, loesung=True, quelle=HEFT),
+          au('a6', 'altklausur', 'WS 24/25, Aufgabe 5', 'bonus', pdf=20, loesung=True, quelle=HEFT),
+      ], zfLinks=[zl('an5', 1, 'Zusammenfassung Kapitel 5, S. 1–8'), zl('anrez', 20, 'Rezepte 11.1–11.14 (S. 20–23)')], ablauf=ABLAUF)
+
+# ---------------------------------------------------------------- Lineare Algebra
+LA_HINWEIS = 'Bei alten Klausuren gibt es keine offizielle Lösung. Laut Fachschaft sind die abgedruckten Prüfungen nur ein grober Anhaltspunkt, weil der Lehrstuhl gewechselt hat. Übungsblätter und Zentralübung zählen hier mehr.'
+block('2026-12-29', 2, 'linalg', 'Gauß, LGS, lineare Unabhängigkeit',
+      'Du löst jedes lineare Gleichungssystem, auch mit Parameter, und prüfst Vektoren auf Unabhängigkeit.', [
+          th('t1', 'Vektoren und Skalarprodukt', 'Kap. 2–8'),
+          th('t2', 'Gauß-Elimination und Rang', 'Kap. 2–8'),
+          th('t3', 'Lösungsmenge in Parameterform', 'Kap. 2–8'),
+          th('t4', 'LGS mit Parameter', 'Kap. 2–8'),
+          th('t5', 'Lineare Unabhängigkeit', 'Kap. 2–8'),
+      ], [
+          au('a1', 'tutor', 'Übungsblatt 2, Aufgaben 1.1 und 1.2'),
+          au('a2', 'tutor', 'Übungsblatt 3, Aufgaben 1.1 und 1.2'),
+          au('a3', 'altklausur', 'WS 25/26 W, Aufgabe 1 a und b', pdf=72, loesung=True, quelle=HEFT),
+          au('a4', 'altklausur', 'WS 24/25 W, Aufgabe 3', 'bonus', pdf=58, loesung=False, quelle=HEFT),
+          au('a5', 'altklausur', 'WS 24/25, Aufgabe 1 a', 'bonus', pdf=54, loesung=False, quelle=HEFT),
+          au('a6', 'zentraluebung', 'Z2, Aufgaben 1.1 bis 1.4', 'bonus'),
+      ], zfLinks=[zl('la', 2, 'Zusammenfassung S. 2–5'), zl('larez', 4, 'Rezepte 2.1–4.6 (S. 4–9)')], ablauf=ABLAUF + ' ' + LA_HINWEIS)
+
+block('2027-01-03', 2, 'linalg', 'Matrizen, Inverse, Unterräume, Rangsatz',
+      'Du rechnest mit Matrizen und bestimmst Basis und Dimension von Kern und Spaltenraum.', [
+          th('t1', 'Matrizenrechnung', 'Kap. 9–13'),
+          th('t2', 'Inverse mit Gauß-Jordan', 'Kap. 9–13'),
+          th('t3', 'Unterraum prüfen', 'Kap. 9–13'),
+          th('t4', 'Kern, Zeilen- und Spaltenraum', 'Kap. 9–13'),
+          th('t5', 'Rangsatz', 'Kap. 9–13'),
+      ], [
+          au('a1', 'altklausur', 'WS 25/26 W, Aufgabe 2 a', pdf=73, loesung=True, quelle=HEFT),
+          au('a2', 'altklausur', 'WS 25/26 W, Aufgabe 4', pdf=74, loesung=True, quelle=HEFT),
+          au('a3', 'tutor', 'Übungsblatt 4, Aufgabe 4.4'),
+          au('a4', 'tutor', 'Übungsblatt 5, Aufgabe 5.1'),
+          au('a5', 'altklausur', 'WS 22/23 W, Aufgabe 2 a und b', 'bonus', pdf=42, loesung=False, quelle=HEFT),
+          au('a6', 'altklausur', 'WS 23/24, Aufgabe 2', 'bonus', pdf=47, loesung=False, quelle=HEFT),
+          au('a7', 'zentraluebung', 'Z4, Aufgaben 4.1 bis 4.3, und Z5, Aufgaben 5.1 bis 5.4', 'bonus'),
+      ], zfLinks=[zl('la', 5, 'Zusammenfassung S. 5–8'), zl('larez', 9, 'Rezepte 5.1–7.3 (S. 9–14)')], ablauf=ABLAUF + ' ' + LA_HINWEIS)
+
+block('2027-01-06', 1, 'linalg', 'Abbildungen, Basiswechsel, Eigenwerte, Determinanten',
+      'Du stellst Abbildungsmatrizen auf und berechnest Determinanten, Eigenwerte und Eigenvektoren.', [
+          th('t1', 'Lineare Abbildungen, Kern und Bild', 'Kap. 14–18'),
+          th('t2', 'Basiswechsel', 'Kap. 14–18'),
+          th('t3', 'Eigenwerte und Eigenvektoren', 'Kap. 14–18'),
+          th('t4', 'Diagonalisieren und Markov-Ketten', 'Kap. 14–18'),
+          th('t5', 'Determinanten', 'Kap. 14–18'),
+      ], [
+          au('a1', 'altklausur', 'WS 25/26 W, Aufgabe 3', pdf='73–74', loesung=True, quelle=HEFT),
+          au('a2', 'altklausur', 'WS 25/26 W, Aufgabe 2 c', pdf=73, loesung=True, quelle=HEFT),
+          au('a3', 'altklausur', 'WS 25/26 W, Aufgabe 5', pdf=75, loesung=True, quelle=HEFT),
+          au('a4', 'altklausur', 'WS 24/25 W, Aufgabe 2', 'bonus', pdf=58, loesung=False, quelle=HEFT),
+          au('a5', 'altklausur', 'WS 24/25 W, Aufgabe 6 (Markov-Kette)', 'bonus', pdf=59, loesung=False, quelle=HEFT),
+          au('a6', 'zentraluebung', 'Z6, Aufgaben 6.1 bis 6.4', 'bonus'),
+      ], zfLinks=[zl('la', 8, 'Zusammenfassung S. 8–11'), zl('larez', 14, 'Rezepte 8.1–11.4 (S. 14–19)')],
+      ablauf=ABLAUF + ' ' + LA_HINWEIS + ' Singulärwertzerlegung, Differentialgleichungen und Orthonormalbasen kamen in WS 25/26 dran, stehen aber noch nicht im Ferienplan.')
+
+# ---------------------------------------------------------------- Digitaltechnik
+AS = 'Aufgabenskript'
+block('2027-01-04', 2, 'digitaltechnik', 'Boolesche Algebra, Normalformen, Logikminimierung',
+      'Du bringst eine Funktion in Normalform und minimierst sie mit Karnaugh oder Quine-McCluskey.', [
+          th('t1', 'Gesetze der Booleschen Algebra', 'S. 13–15 (PDF S. 23–25)'),
+          th('t2', 'Kofaktoren und Shannon-Expansion', 'S. 16–17 (PDF S. 26–27)'),
+          th('t3', 'KDNF und KKNF', 'S. 17–19 (PDF S. 27–29)'),
+          th('t4', 'Karnaugh-Diagramm, DMF und KMF', 'S. 45–46 (PDF S. 55–56)'),
+          th('t5', 'Quine-McCluskey und Überdeckungstabelle', 'Vorlesung Logikoptimierung Teil 3 (9.11.)'),
+      ], [
+          au('a1', 'altklausur', 'WS 24/25, Aufgabe 1', pdf=2, loesung=True, quelle='dt2425_exam.pdf'),
+          au('a2', 'altklausur', 'WS 24/25, Aufgabe 2', pdf=3, loesung=True, quelle='dt2425_exam.pdf'),
+          au('a3', 'altklausur', 'WS 25/26 W, Aufgabe 2', pdf=3, loesung=True, quelle='dt2526_exam_wdh.pdf'),
+          au('a4', 'zentraluebung', 'ZÜ 5: Quine-McCluskey, Aufgaben 8 bis 10', pdf=18, loesung=True, quelle=AS, themen=['t5'],
+             details='Lösung in der Musterlösung zu ZÜ 5. Deine Mitschrift dazu: Z_05_Mitschrift.'),
+          au('a5', 'altklausur', 'WS 23/24, Aufgaben 1 und 2', 'bonus', pdf='2–3', loesung=True, quelle='dt2324_exam.pdf'),
+          au('a6', 'altklausur', 'WS 25/26 W, Aufgabe 1', 'bonus', pdf=2, loesung=True, quelle='dt2526_exam_wdh.pdf'),
+          au('a7', 'zentraluebung', 'ZÜ 1: De Morgan und Gesetze, Aufgaben 1 und 2', 'bonus', pdf=8, loesung=True, quelle=AS, themen=['t1']),
+          au('a8', 'zentraluebung', 'ZÜ 2: Boolesche Funktionen, Kofaktoren, Expansion, Aufgaben 8 bis 14', 'bonus', pdf='9–10', loesung=True, quelle=AS, themen=['t2']),
+          au('a9', 'zentraluebung', 'ZÜ 3: Entwurf einer Schaltung, KKNF und KDNF, Aufgaben 3 bis 7', 'bonus', pdf='8–9', loesung=True, quelle=AS, themen=['t3']),
+          au('a10', 'zentraluebung', 'ZÜ 4: Nomenklatur und Karnaugh-Diagramm, Aufgaben 1 bis 7', 'bonus', pdf=17, loesung=True, quelle=AS, themen=['t4']),
+          au('a11', 'tutor', 'TÜ 1: Boolesche Algebra, Aufgaben 1 und 2', 'bonus', pdf=30, loesung=True, quelle=AS, themen=['t1']),
+          au('a12', 'tutor', 'TÜ 2 bis 4: Bereichsprüfung einer 4-Bit-Zahl', 'bonus', pdf='30 und 37', loesung=True, quelle=AS, themen=['t3', 't4']),
+          au('a13', 'tutor', 'TÜ 5: Majority Gate', 'bonus', pdf=38, loesung=True, quelle=AS, themen=['t4']),
+          au('a14', 'tutor', 'Extrablätter 1 bis 3: Boole', 'bonus', loesung=True, themen=['t1', 't2', 't3']),
+          au('a15', 'tutor', 'Extrablätter 3 und 4: Minimierung', 'bonus', loesung=True, themen=['t4', 't5']),
+      ], karten='Lernset Digitaltechnik, Kapitel 2.1, 2.2, 2.3 und 4.1', ablauf=ABLAUF + ' Skriptseiten aus dem Skript-Text (Teil II), die PDF-Seite ist jeweils 10 höher.')
+
+block('2027-01-06', 2, 'digitaltechnik', 'MOSFET und CMOS',
+      'Du bestimmst den Arbeitsbereich eines Transistors und entwirfst CMOS-Gatter.', [
+          th('t1', 'Aufbau und Arbeitsbereiche des MOSFET', 'S. 23–30 (PDF S. 33–40)'),
+          th('t2', 'CMOS-Inverter', 'S. 30–33 (PDF S. 40–43)'),
+          th('t3', 'Verlustleistung', 'S. 36–38 (PDF S. 46–48)'),
+          th('t4', 'Pull-Up- und Pull-Down-Netz entwerfen', 'S. 39 (PDF S. 49)'),
+          th('t5', 'Verzögerungszeiten', 'S. 33–35 und 39 (PDF S. 43–45 und 49)'),
+      ], [
+          au('a1', 'altklausur', 'WS 25/26 W, Aufgaben 5 und 6', pdf='8–9', loesung=True, quelle='dt2526_exam_wdh.pdf'),
+          au('a2', 'altklausur', 'WS 24/25, Aufgabe 3', pdf=5, loesung=True, quelle='dt2425_exam.pdf'),
+          au('a3', 'altklausur', 'WS 24/25 W, Aufgabe 3', 'bonus', pdf=6, loesung=True, quelle='dt2425_exam_wdh.pdf'),
+          au('a4', 'altklausur', 'WS 23/24, Aufgabe 6', 'bonus', pdf=8, loesung=True, quelle='dt2324_exam.pdf'),
+          au('a5', 'aufgabenskript', 'Zentralübungsteil 2.1 MOSFET, Aufgaben 1 bis 6', 'bonus', pdf='11–12', themen=['t1'],
+             details='In den Zentralübungen 1 bis 7 kam MOSFET noch nicht dran. Eine Musterlösung zu diesen Aufgaben liegt nicht vor.'),
+          au('a6', 'aufgabenskript', 'Zentralübungsteil 2.2 CMOS-Inverter, Aufgaben 1 bis 9', 'bonus', pdf='13–15', themen=['t2', 't3', 't5']),
+          au('a7', 'aufgabenskript', 'Zentralübungsteil 2.3 CMOS-Gatterentwurf, Aufgaben 1 und 2', 'bonus', pdf=16, themen=['t4']),
+          au('a8', 'aufgabenskript', 'Tutorteil 2.1 bis 2.3: MOSFET, Sourceschaltung, Inverter, Gatterentwurf', 'bonus', pdf='31–36'),
+      ], karten='Lernset Digitaltechnik, Kapitel 3.1, 3.2 und 3.3', ablauf=ABLAUF + ' Skriptseiten aus dem Skript-Text (Teil II), die PDF-Seite ist jeweils 10 höher.')
+
+# ---------------------------------------------------------------- Plan
+SAETZE = {
+    '2026-12-27': 'Der erste Lerntag. Zwei Blöcke, je zwei Stunden.',
+    '2026-12-28': 'Ab heute beginnt jeder Block mit drei kurzen Fragen zum letzten Lerntag.',
+    '2026-12-29': 'Programmieren und Lineare Algebra.',
+    '2026-12-30': 'Der letzte Lerntag des Jahres. Danach zwei Tage frei.',
+    '2027-01-02': 'Zurück aus den freien Tagen. Die Abfrage holt den 30.12. zurück.',
+    '2027-01-03': 'Analysis und Lineare Algebra.',
+    '2027-01-04': 'Analyseverfahren und das erste Mal Digitaltechnik.',
+    '2027-01-05': 'Datentypen und Differentialrechnung.',
+    '2027-01-06': 'Der letzte Tag mit festen Blöcken in den Ferien.',
+}
+FREI = ['2026-12-24', '2026-12-25', '2026-12-26', '2026-12-31', '2027-01-01']
+KLAUSUREN = [
+    ('2027-02-09', ['computertechnik', 'programmieren'], 'Klausur Computertechnik und Programmieren'),
+    ('2027-02-15', ['analysis'], 'Klausur Analysis 1'),
+    ('2027-02-18', ['schaltungstheorie'], 'Klausur Schaltungstheorie'),
+    ('2027-02-23', ['linalg'], 'Klausur Lineare Algebra'),
+    ('2027-02-25', ['digitaltechnik'], 'Klausur Digitaltechnik'),
+]
+PROBEN = [
+    ('2027-01-31', ['schaltungstheorie'], 'Probeklausur Schaltungstheorie WS 25/26'),
+    # Annahme: Die Probeklausur WS 24/25 liegt am 16.2., der 17.2. bleibt für Fehlerliste und CheatSheet
+    ('2027-02-16', ['schaltungstheorie'], 'Probeklausur Schaltungstheorie WS 24/25'),
+]
+ZEITRAEUME = [
+    {'von': '2027-01-07', 'bis': '2027-01-17', 'frei': ['2027-01-09', '2027-01-10'], 'schwerpunkte': [
+        {'fach': 'schaltungstheorie', 'text': 'Kapitel 7.10 (Aufgaben WS 24/25 W A1, WS 23/24 W A1 e–h), Ersatzschaltungen, Dualität'},
+        {'fach': 'computertechnik', 'text': 'Pipelining, Cache'}]},
+    {'von': '2027-01-18', 'bis': '2027-01-31', 'schwerpunkte': [
+        {'fach': 'schaltungstheorie', 'text': 'Reaktanzen, Wechselstromrechnung. 31.1. Probeklausur WS 25/26'},
+        {'fach': 'digitaltechnik', 'text': 'Schaltnetze, Schaltwerke, Speicher'}]},
+    {'von': '2027-02-01', 'bis': '2027-02-08', 'schwerpunkte': [
+        {'fach': 'computertechnik', 'text': 'Computertechnik und Programmieren'},
+        {'fach': 'digitaltechnik', 'text': 'kurz Digitaltechnik'}]},
+    {'von': '2027-02-10', 'bis': '2027-02-14', 'schwerpunkte': [{'fach': 'analysis', 'text': 'Analysis 1'}]},
+    {'von': '2027-02-16', 'bis': '2027-02-17', 'schwerpunkte': [{'fach': 'schaltungstheorie', 'text': 'Probeklausur WS 24/25, Fehlerliste, CheatSheet'}]},
+    {'von': '2027-02-19', 'bis': '2027-02-22', 'schwerpunkte': [
+        {'fach': 'linalg', 'text': 'Lineare Algebra'}, {'fach': 'digitaltechnik', 'text': 'etwas Digitaltechnik'}]},
+    {'von': '2027-02-24', 'bis': '2027-02-24', 'schwerpunkte': [{'fach': 'digitaltechnik', 'text': 'Digitaltechnik'}]},
+]
+
+
+def load_inhalt(bid):
+    path = os.path.join(ROOT, 'tools', 'inhalte', 'b_' + bid.replace('-', '_') + '.py')
+    if not os.path.exists(path):
+        return None
+    spec = importlib.util.spec_from_file_location('inhalt', path)
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    return mod
+
+
+def main():
+    tage = {}
+    for b in B:
+        tage.setdefault(b['datum'], {'datum': b['datum'], 'bloecke': []})['bloecke'].append(b['id'])
+    for d, s in SAETZE.items():
+        tage[d]['satz'] = s
+    tage['2026-12-23']['satz'] = 'Der Start: die erste Altklausur.'
+    for d in FREI:
+        tage[d] = {'datum': d, 'art': 'frei'}
+    for d, f, t in KLAUSUREN:
+        tage[d] = {'datum': d, 'art': 'klausur', 'faecher': f, 'titel': t}
+    for d, f, t in PROBEN:
+        tage[d] = {'datum': d, 'art': 'probe', 'faecher': f, 'titel': t}
+    tage = sorted(tage.values(), key=lambda t: t['datum'])
+
+    # „Gestern“ = letzter Tag mit Blöcken davor. Der 23.12. zählt nicht (Sondertag ohne Abfrage).
+    learn = [t for t in tage if t.get('bloecke') and t['datum'] != '2026-12-23']
+    byid = {b['id']: b for b in B}
+    for i, t in enumerate(learn):
+        if i == 0:
+            continue
+        prev = learn[i - 1]
+        for bid in t['bloecke']:
+            b = byid[bid]
+            src = f"{prev['datum']}-{b['block']}"
+            b['abfrageVon'] = src if src in byid else None
+
+    os.makedirs(os.path.join(OUT, 'bloecke'), exist_ok=True)
+    problems = []
+    for b in B:
+        m = load_inhalt(b['id'])
+        if m:
+            extra = getattr(m, 'THEMEN_EXTRA', {})
+            for t in b['themen']:
+                t.update(extra.get(t['id'], {}))
+            b['folien'] = getattr(m, 'FOLIEN', [])
+            b['fragen'] = getattr(m, 'FRAGEN', [])
+            for k in ('zfLinks',):
+                if hasattr(m, k.upper()):
+                    b[k] = getattr(m, k.upper())
+        # Prüfungen
+        tids = {t['id'] for t in b['themen']}
+        seen = set()
+        for q in b.get('fragen', []):
+            if q['id'] in seen: problems.append(f"{b['id']}: doppelte Frage-ID {q['id']}")
+            seen.add(q['id'])
+            if q['thema'] not in tids: problems.append(f"{b['id']} {q['id']}: unbekanntes Thema {q['thema']}")
+            if q['typ'] == 'auswahl' and not (0 <= q['richtig'] < len(q['optionen'])): problems.append(f"{b['id']} {q['id']}: richtig außerhalb")
+            if q['typ'] not in ('auswahl', 'wahrfalsch', 'zahl', 'reihenfolge'): problems.append(f"{b['id']} {q['id']}: Typ {q['typ']}")
+            if not q.get('erklaerung'): problems.append(f"{b['id']} {q['id']}: keine Erklärung")
+        if b.get('fragen') and len(b['fragen']) < 12: problems.append(f"{b['id']}: nur {len(b['fragen'])} Fragen")
+        with open(os.path.join(OUT, 'bloecke', b['id'] + '.json'), 'w', encoding='utf-8') as f:
+            json.dump(b, f, ensure_ascii=False, indent=1)
+
+    plan = {
+        'version': 1, 'start': '2026-12-23', 'ende': '2027-02-25',
+        'faecher': FAECHER, 'tage': tage, 'zeitraeume': ZEITRAEUME,
+        'zusammenfassungen': [{'id': i, 'fach': f, 'titel': t, 'dir': d, 'seiten': n, 'breite': 1241, 'hoehe': 1754} for i, f, t, d, n in ZF],
+    }
+    with open(os.path.join(OUT, 'plan.json'), 'w', encoding='utf-8') as f:
+        json.dump(plan, f, ensure_ascii=False, indent=1)
+    n = sum(1 for b in B if b['id'] != '2026-12-23-1')
+    print(f'{len(B)} Einträge ({n} Lernblöcke), {sum(len(b.get("fragen", [])) for b in B)} Fragen')
+    if problems:
+        print('PROBLEME:'); print('\n'.join(problems)); sys.exit(1)
+
+
+if __name__ == '__main__':
+    main()

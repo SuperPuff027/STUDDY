@@ -1,0 +1,97 @@
+{
+ "id": "2026-12-29-2",
+ "datum": "2026-12-29",
+ "block": 2,
+ "fach": "linalg",
+ "titel": "Gauß, LGS, lineare Unabhängigkeit",
+ "beschreibung": "Du löst jedes lineare Gleichungssystem, auch mit Parameter, und prüfst Vektoren auf Unabhängigkeit.",
+ "dauerMin": 120,
+ "abfrageVon": "2026-12-28-2",
+ "themen": [
+  {
+   "id": "t1",
+   "titel": "Vektoren und Skalarprodukt",
+   "skript": "Kap. 2–8"
+  },
+  {
+   "id": "t2",
+   "titel": "Gauß-Elimination und Rang",
+   "skript": "Kap. 2–8"
+  },
+  {
+   "id": "t3",
+   "titel": "Lösungsmenge in Parameterform",
+   "skript": "Kap. 2–8"
+  },
+  {
+   "id": "t4",
+   "titel": "LGS mit Parameter",
+   "skript": "Kap. 2–8"
+  },
+  {
+   "id": "t5",
+   "titel": "Lineare Unabhängigkeit",
+   "skript": "Kap. 2–8"
+  }
+ ],
+ "aufgaben": [
+  {
+   "id": "a1",
+   "art": "tutor",
+   "stufe": "kern",
+   "text": "Übungsblatt 2, Aufgaben 1.1 und 1.2"
+  },
+  {
+   "id": "a2",
+   "art": "tutor",
+   "stufe": "kern",
+   "text": "Übungsblatt 3, Aufgaben 1.1 und 1.2"
+  },
+  {
+   "id": "a3",
+   "art": "altklausur",
+   "stufe": "kern",
+   "text": "WS 25/26 W, Aufgabe 1 a und b",
+   "pdfSeite": 72,
+   "loesung": true,
+   "quelle": "Heft GOP 1"
+  },
+  {
+   "id": "a4",
+   "art": "altklausur",
+   "stufe": "bonus",
+   "text": "WS 24/25 W, Aufgabe 3",
+   "pdfSeite": 58,
+   "loesung": false,
+   "quelle": "Heft GOP 1"
+  },
+  {
+   "id": "a5",
+   "art": "altklausur",
+   "stufe": "bonus",
+   "text": "WS 24/25, Aufgabe 1 a",
+   "pdfSeite": 54,
+   "loesung": false,
+   "quelle": "Heft GOP 1"
+  },
+  {
+   "id": "a6",
+   "art": "zentraluebung",
+   "stufe": "bonus",
+   "text": "Z2, Aufgaben 1.1 bis 1.4"
+  }
+ ],
+ "zfLinks": [
+  {
+   "doc": "la",
+   "seite": 2,
+   "text": "Zusammenfassung S. 2–5"
+  },
+  {
+   "doc": "larez",
+   "seite": 4,
+   "text": "Rezepte 2.1–4.6 (S. 4–9)"
+  }
+ ],
+ "ablauf": "5 min Abfrage, 10 min Slideshow, 90 min Themen und Aufgaben, 15 min Abschlussabfrage. Bei alten Klausuren gibt es keine offizielle Lösung. Laut Fachschaft sind die abgedruckten Prüfungen nur ein grober Anhaltspunkt, weil der Lehrstuhl gewechselt hat. Übungsblätter und Zentralübung zählen hier mehr."
+}

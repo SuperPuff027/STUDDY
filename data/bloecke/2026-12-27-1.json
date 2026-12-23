@@ -1,0 +1,91 @@
+{
+ "id": "2026-12-27-1",
+ "datum": "2026-12-27",
+ "block": 1,
+ "fach": "schaltungstheorie",
+ "titel": "Zweitore und Mehrtore",
+ "beschreibung": "Du beschreibst Schaltungen mit zwei oder mehr Toren durch Matrizen und liest daraus ihre Eigenschaften ab.",
+ "dauerMin": 120,
+ "abfrageVon": null,
+ "themen": [
+  {
+   "id": "t1",
+   "titel": "Beschreibungsformen und Messvorschrift",
+   "skript": "S. 53–64",
+   "lernziel": "Zu jeder Beschreibungsform sagen, welche Größen sie aus welchen berechnet, und ein Matrixelement per Messvorschrift bestimmen."
+  },
+  {
+   "id": "t2",
+   "titel": "Eigenschaften: verlustlos, reziprok, umkehrbar",
+   "skript": "S. 69–77",
+   "lernziel": "Reziprozität, Symmetrie und Verlustlosigkeit an der Matrix ablesen."
+  },
+  {
+   "id": "t3",
+   "titel": "Spezielle Zweitore: gesteuerte Quellen, Nullor, Übertrager, Gyrator, NIK",
+   "skript": "S. 77–85",
+   "lernziel": "Matrix und Wirkung jedes Spezialzweitors kennen, vor allem was es aus einem Lastwiderstand macht."
+  },
+  {
+   "id": "t4",
+   "titel": "Zusammenschaltung",
+   "skript": "S. 85–92",
+   "lernziel": "Für Parallel-, Serien- und Kettenschaltung die passende Matrix wählen und verknüpfen."
+  },
+  {
+   "id": "t5",
+   "titel": "Mehrtore",
+   "skript": "S. 117–126",
+   "lernziel": "Beschreibungen von Zweitoren auf n Tore übertragen."
+  }
+ ],
+ "aufgaben": [
+  {
+   "id": "a1",
+   "art": "altklausur",
+   "stufe": "kern",
+   "text": "WS 23/24, Aufgabe 3",
+   "pdfSeite": 8,
+   "loesung": true,
+   "themen": [
+    "t1",
+    "t2",
+    "t4"
+   ]
+  },
+  {
+   "id": "a2",
+   "art": "altklausur",
+   "stufe": "kern",
+   "text": "WS 25/26 W, Aufgabe 3",
+   "pdfSeite": 7,
+   "loesung": true,
+   "themen": [
+    "t1",
+    "t3"
+   ]
+  },
+  {
+   "id": "a3",
+   "art": "altklausur",
+   "stufe": "bonus",
+   "text": "Kurzfragen WS 21/22, Aufgabe 6 a und b",
+   "pdfSeite": 17,
+   "loesung": true
+  }
+ ],
+ "zfLinks": [
+  {
+   "doc": "st",
+   "seite": 17,
+   "text": "Lange Zusammenfassung S. 17–27"
+  },
+  {
+   "doc": "st",
+   "seite": 34,
+   "text": "Lange Zusammenfassung S. 34–37"
+  }
+ ],
+ "karten": "Lernset Schaltungstheorie, Kapitel „4 Resistive Zweitore“ und „6 Resistive Mehrtore“",
+ "ablauf": "5 min Abfrage, 10 min Slideshow, 90 min Themen und Aufgaben, 15 min Abschlussabfrage."
+}

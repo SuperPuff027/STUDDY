@@ -1,0 +1,117 @@
+{
+ "id": "2027-01-06-2",
+ "datum": "2027-01-06",
+ "block": 2,
+ "fach": "digitaltechnik",
+ "titel": "MOSFET und CMOS",
+ "beschreibung": "Du bestimmst den Arbeitsbereich eines Transistors und entwirfst CMOS-Gatter.",
+ "dauerMin": 120,
+ "abfrageVon": "2027-01-05-2",
+ "themen": [
+  {
+   "id": "t1",
+   "titel": "Aufbau und Arbeitsbereiche des MOSFET",
+   "skript": "S. 23–30 (PDF S. 33–40)"
+  },
+  {
+   "id": "t2",
+   "titel": "CMOS-Inverter",
+   "skript": "S. 30–33 (PDF S. 40–43)"
+  },
+  {
+   "id": "t3",
+   "titel": "Verlustleistung",
+   "skript": "S. 36–38 (PDF S. 46–48)"
+  },
+  {
+   "id": "t4",
+   "titel": "Pull-Up- und Pull-Down-Netz entwerfen",
+   "skript": "S. 39 (PDF S. 49)"
+  },
+  {
+   "id": "t5",
+   "titel": "Verzögerungszeiten",
+   "skript": "S. 33–35 und 39 (PDF S. 43–45 und 49)"
+  }
+ ],
+ "aufgaben": [
+  {
+   "id": "a1",
+   "art": "altklausur",
+   "stufe": "kern",
+   "text": "WS 25/26 W, Aufgaben 5 und 6",
+   "pdfSeite": "8–9",
+   "loesung": true,
+   "quelle": "dt2526_exam_wdh.pdf"
+  },
+  {
+   "id": "a2",
+   "art": "altklausur",
+   "stufe": "kern",
+   "text": "WS 24/25, Aufgabe 3",
+   "pdfSeite": 5,
+   "loesung": true,
+   "quelle": "dt2425_exam.pdf"
+  },
+  {
+   "id": "a3",
+   "art": "altklausur",
+   "stufe": "bonus",
+   "text": "WS 24/25 W, Aufgabe 3",
+   "pdfSeite": 6,
+   "loesung": true,
+   "quelle": "dt2425_exam_wdh.pdf"
+  },
+  {
+   "id": "a4",
+   "art": "altklausur",
+   "stufe": "bonus",
+   "text": "WS 23/24, Aufgabe 6",
+   "pdfSeite": 8,
+   "loesung": true,
+   "quelle": "dt2324_exam.pdf"
+  },
+  {
+   "id": "a5",
+   "art": "aufgabenskript",
+   "stufe": "bonus",
+   "text": "Zentralübungsteil 2.1 MOSFET, Aufgaben 1 bis 6",
+   "pdfSeite": "11–12",
+   "themen": [
+    "t1"
+   ],
+   "details": "In den Zentralübungen 1 bis 7 kam MOSFET noch nicht dran. Eine Musterlösung zu diesen Aufgaben liegt nicht vor."
+  },
+  {
+   "id": "a6",
+   "art": "aufgabenskript",
+   "stufe": "bonus",
+   "text": "Zentralübungsteil 2.2 CMOS-Inverter, Aufgaben 1 bis 9",
+   "pdfSeite": "13–15",
+   "themen": [
+    "t2",
+    "t3",
+    "t5"
+   ]
+  },
+  {
+   "id": "a7",
+   "art": "aufgabenskript",
+   "stufe": "bonus",
+   "text": "Zentralübungsteil 2.3 CMOS-Gatterentwurf, Aufgaben 1 und 2",
+   "pdfSeite": 16,
+   "themen": [
+    "t4"
+   ]
+  },
+  {
+   "id": "a8",
+   "art": "aufgabenskript",
+   "stufe": "bonus",
+   "text": "Tutorteil 2.1 bis 2.3: MOSFET, Sourceschaltung, Inverter, Gatterentwurf",
+   "pdfSeite": "31–36"
+  }
+ ],
+ "karten": "Lernset Digitaltechnik, Kapitel 3.1, 3.2 und 3.3",
+ "ablauf": "5 min Abfrage, 10 min Slideshow, 90 min Themen und Aufgaben, 15 min Abschlussabfrage. Skriptseiten aus dem Skript-Text (Teil II), die PDF-Seite ist jeweils 10 höher."
+}

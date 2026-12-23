@@ -1,0 +1,397 @@
+{
+ "version": 1,
+ "start": "2026-12-23",
+ "ende": "2027-02-25",
+ "faecher": {
+  "schaltungstheorie": {
+   "name": "Schaltungstheorie",
+   "kurz": "Schaltung",
+   "farbe": "#FFB31A"
+  },
+  "analysis": {
+   "name": "Analysis 1",
+   "kurz": "Analysis",
+   "farbe": "#FF6F61"
+  },
+  "linalg": {
+   "name": "Lineare Algebra",
+   "kurz": "LinAlg",
+   "farbe": "#8F7BFF"
+  },
+  "digitaltechnik": {
+   "name": "Digitaltechnik",
+   "kurz": "Digital",
+   "farbe": "#2CC98A"
+  },
+  "computertechnik": {
+   "name": "Computertechnik",
+   "kurz": "CT",
+   "farbe": "#38A8F5"
+  },
+  "programmieren": {
+   "name": "Programmieren",
+   "kurz": "Programmieren",
+   "farbe": "#FF85C2"
+  }
+ },
+ "tage": [
+  {
+   "datum": "2026-12-23",
+   "bloecke": [
+    "2026-12-23-1"
+   ],
+   "satz": "Der Start: die erste Altklausur."
+  },
+  {
+   "datum": "2026-12-24",
+   "art": "frei"
+  },
+  {
+   "datum": "2026-12-25",
+   "art": "frei"
+  },
+  {
+   "datum": "2026-12-26",
+   "art": "frei"
+  },
+  {
+   "datum": "2026-12-27",
+   "bloecke": [
+    "2026-12-27-1",
+    "2026-12-27-2"
+   ],
+   "satz": "Der erste Lerntag. Zwei Blöcke, je zwei Stunden."
+  },
+  {
+   "datum": "2026-12-28",
+   "bloecke": [
+    "2026-12-28-2",
+    "2026-12-28-1"
+   ],
+   "satz": "Ab heute beginnt jeder Block mit drei kurzen Fragen zum letzten Lerntag."
+  },
+  {
+   "datum": "2026-12-29",
+   "bloecke": [
+    "2026-12-29-1",
+    "2026-12-29-2"
+   ],
+   "satz": "Programmieren und Lineare Algebra."
+  },
+  {
+   "datum": "2026-12-30",
+   "bloecke": [
+    "2026-12-30-1",
+    "2026-12-30-2"
+   ],
+   "satz": "Der letzte Lerntag des Jahres. Danach zwei Tage frei."
+  },
+  {
+   "datum": "2026-12-31",
+   "art": "frei"
+  },
+  {
+   "datum": "2027-01-01",
+   "art": "frei"
+  },
+  {
+   "datum": "2027-01-02",
+   "bloecke": [
+    "2027-01-02-2",
+    "2027-01-02-1"
+   ],
+   "satz": "Zurück aus den freien Tagen. Die Abfrage holt den 30.12. zurück."
+  },
+  {
+   "datum": "2027-01-03",
+   "bloecke": [
+    "2027-01-03-1",
+    "2027-01-03-2"
+   ],
+   "satz": "Analysis und Lineare Algebra."
+  },
+  {
+   "datum": "2027-01-04",
+   "bloecke": [
+    "2027-01-04-1",
+    "2027-01-04-2"
+   ],
+   "satz": "Analyseverfahren und das erste Mal Digitaltechnik."
+  },
+  {
+   "datum": "2027-01-05",
+   "bloecke": [
+    "2027-01-05-1",
+    "2027-01-05-2"
+   ],
+   "satz": "Datentypen und Differentialrechnung."
+  },
+  {
+   "datum": "2027-01-06",
+   "bloecke": [
+    "2027-01-06-1",
+    "2027-01-06-2"
+   ],
+   "satz": "Der letzte Tag mit festen Blöcken in den Ferien."
+  },
+  {
+   "datum": "2027-01-31",
+   "art": "probe",
+   "faecher": [
+    "schaltungstheorie"
+   ],
+   "titel": "Probeklausur Schaltungstheorie WS 25/26"
+  },
+  {
+   "datum": "2027-02-09",
+   "art": "klausur",
+   "faecher": [
+    "computertechnik",
+    "programmieren"
+   ],
+   "titel": "Klausur Computertechnik und Programmieren"
+  },
+  {
+   "datum": "2027-02-15",
+   "art": "klausur",
+   "faecher": [
+    "analysis"
+   ],
+   "titel": "Klausur Analysis 1"
+  },
+  {
+   "datum": "2027-02-16",
+   "art": "probe",
+   "faecher": [
+    "schaltungstheorie"
+   ],
+   "titel": "Probeklausur Schaltungstheorie WS 24/25"
+  },
+  {
+   "datum": "2027-02-18",
+   "art": "klausur",
+   "faecher": [
+    "schaltungstheorie"
+   ],
+   "titel": "Klausur Schaltungstheorie"
+  },
+  {
+   "datum": "2027-02-23",
+   "art": "klausur",
+   "faecher": [
+    "linalg"
+   ],
+   "titel": "Klausur Lineare Algebra"
+  },
+  {
+   "datum": "2027-02-25",
+   "art": "klausur",
+   "faecher": [
+    "digitaltechnik"
+   ],
+   "titel": "Klausur Digitaltechnik"
+  }
+ ],
+ "zeitraeume": [
+  {
+   "von": "2027-01-07",
+   "bis": "2027-01-17",
+   "frei": [
+    "2027-01-09",
+    "2027-01-10"
+   ],
+   "schwerpunkte": [
+    {
+     "fach": "schaltungstheorie",
+     "text": "Kapitel 7.10 (Aufgaben WS 24/25 W A1, WS 23/24 W A1 e–h), Ersatzschaltungen, Dualität"
+    },
+    {
+     "fach": "computertechnik",
+     "text": "Pipelining, Cache"
+    }
+   ]
+  },
+  {
+   "von": "2027-01-18",
+   "bis": "2027-01-31",
+   "schwerpunkte": [
+    {
+     "fach": "schaltungstheorie",
+     "text": "Reaktanzen, Wechselstromrechnung. 31.1. Probeklausur WS 25/26"
+    },
+    {
+     "fach": "digitaltechnik",
+     "text": "Schaltnetze, Schaltwerke, Speicher"
+    }
+   ]
+  },
+  {
+   "von": "2027-02-01",
+   "bis": "2027-02-08",
+   "schwerpunkte": [
+    {
+     "fach": "computertechnik",
+     "text": "Computertechnik und Programmieren"
+    },
+    {
+     "fach": "digitaltechnik",
+     "text": "kurz Digitaltechnik"
+    }
+   ]
+  },
+  {
+   "von": "2027-02-10",
+   "bis": "2027-02-14",
+   "schwerpunkte": [
+    {
+     "fach": "analysis",
+     "text": "Analysis 1"
+    }
+   ]
+  },
+  {
+   "von": "2027-02-16",
+   "bis": "2027-02-17",
+   "schwerpunkte": [
+    {
+     "fach": "schaltungstheorie",
+     "text": "Probeklausur WS 24/25, Fehlerliste, CheatSheet"
+    }
+   ]
+  },
+  {
+   "von": "2027-02-19",
+   "bis": "2027-02-22",
+   "schwerpunkte": [
+    {
+     "fach": "linalg",
+     "text": "Lineare Algebra"
+    },
+    {
+     "fach": "digitaltechnik",
+     "text": "etwas Digitaltechnik"
+    }
+   ]
+  },
+  {
+   "von": "2027-02-24",
+   "bis": "2027-02-24",
+   "schwerpunkte": [
+    {
+     "fach": "digitaltechnik",
+     "text": "Digitaltechnik"
+    }
+   ]
+  }
+ ],
+ "zusammenfassungen": [
+  {
+   "id": "st",
+   "fach": "schaltungstheorie",
+   "titel": "Schaltungstheorie: Zusammenfassung",
+   "dir": "zf/schaltungstheorie/",
+   "seiten": 58,
+   "breite": 1241,
+   "hoehe": 1754
+  },
+  {
+   "id": "an12",
+   "fach": "analysis",
+   "titel": "Analysis 1: Zusammenfassung Kapitel 1–2",
+   "dir": "zf/analysis1/zusammenfassung/",
+   "seiten": 18,
+   "breite": 1241,
+   "hoehe": 1754
+  },
+  {
+   "id": "an34",
+   "fach": "analysis",
+   "titel": "Analysis 1: Zusammenfassung Kapitel 3–4",
+   "dir": "zf/analysis1/kapitel3-4/",
+   "seiten": 8,
+   "breite": 1241,
+   "hoehe": 1754
+  },
+  {
+   "id": "an5",
+   "fach": "analysis",
+   "titel": "Analysis 1: Zusammenfassung Kapitel 5",
+   "dir": "zf/analysis1/kapitel5/",
+   "seiten": 8,
+   "breite": 1241,
+   "hoehe": 1754
+  },
+  {
+   "id": "anrez",
+   "fach": "analysis",
+   "titel": "Analysis 1 in Rezepten",
+   "dir": "zf/analysis1/rezepte/",
+   "seiten": 24,
+   "breite": 1241,
+   "hoehe": 1754
+  },
+  {
+   "id": "la",
+   "fach": "linalg",
+   "titel": "Lineare Algebra: Zusammenfassung Kapitel 1–18",
+   "dir": "zf/linalg/zusammenfassung/",
+   "seiten": 11,
+   "breite": 1241,
+   "hoehe": 1754
+  },
+  {
+   "id": "larez",
+   "fach": "linalg",
+   "titel": "Lineare Algebra in Rezepten",
+   "dir": "zf/linalg/rezepte/",
+   "seiten": 20,
+   "breite": 1241,
+   "hoehe": 1754
+  },
+  {
+   "id": "ct",
+   "fach": "computertechnik",
+   "titel": "Computertechnik: Zusammenfassung Kapitel 1–8",
+   "dir": "zf/computertechnik/zusammenfassung/",
+   "seiten": 17,
+   "breite": 1241,
+   "hoehe": 1754
+  },
+  {
+   "id": "pr24",
+   "fach": "programmieren",
+   "titel": "Programmieren: Zusammenfassung Kapitel 2–4",
+   "dir": "zf/programmieren/zusammenfassung/",
+   "seiten": 13,
+   "breite": 1241,
+   "hoehe": 1754
+  },
+  {
+   "id": "pr5",
+   "fach": "programmieren",
+   "titel": "Programmieren: Zusammenfassung Kapitel 5",
+   "dir": "zf/programmieren/kapitel5/",
+   "seiten": 8,
+   "breite": 1241,
+   "hoehe": 1754
+  },
+  {
+   "id": "prsyn",
+   "fach": "programmieren",
+   "titel": "C-Syntax-Überblick",
+   "dir": "zf/programmieren/c-syntax/",
+   "seiten": 14,
+   "breite": 1241,
+   "hoehe": 1754
+  },
+  {
+   "id": "praufg",
+   "fach": "programmieren",
+   "titel": "Programmieraufgaben 04 und 05",
+   "dir": "zf/programmieren/aufgaben/",
+   "seiten": 19,
+   "breite": 1241,
+   "hoehe": 1754
+  }
+ ]
+}

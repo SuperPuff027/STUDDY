@@ -1,0 +1,107 @@
+{
+ "id": "2027-01-02-1",
+ "datum": "2027-01-02",
+ "block": 1,
+ "fach": "computertechnik",
+ "titel": "Universalrechner, Befehlssätze und MMIX",
+ "beschreibung": "Du liest und schreibst kurze MMIX-Programme und weißt, was der Prozessor dabei tut.",
+ "dauerMin": 120,
+ "abfrageVon": "2026-12-30-1",
+ "themen": [
+  {
+   "id": "t1",
+   "titel": "Universalrechner und Befehlsablauf",
+   "skript": "Kap. 4, S. 119–142"
+  },
+  {
+   "id": "t2",
+   "titel": "Befehlssatz-Klassen: CISC, RISC, Adressmaschinen",
+   "skript": "Kap. 5, S. 143–145"
+  },
+  {
+   "id": "t3",
+   "titel": "MMIX-Register und Speicher",
+   "skript": "Kap. 6.1–6.3, S. 146–174"
+  },
+  {
+   "id": "t4",
+   "titel": "Lade-, Speicher- und Rechenbefehle",
+   "skript": "Kap. 6.5, S. 193–235"
+  },
+  {
+   "id": "t5",
+   "titel": "Verzweigungen",
+   "skript": "Kap. 6.5, S. 236–246"
+  },
+  {
+   "id": "t6",
+   "titel": "Funktionsaufruf und Stack",
+   "skript": "Kap. 6.5–6.6, S. 247–280"
+  }
+ ],
+ "aufgaben": [
+  {
+   "id": "a1",
+   "art": "probeklausur",
+   "stufe": "kern",
+   "text": "Probeklausur 1, Aufgabe 4: Universalrechner",
+   "pdfSeite": 10,
+   "loesung": true
+  },
+  {
+   "id": "a2",
+   "art": "probeklausur",
+   "stufe": "kern",
+   "text": "Probeklausur 1, Aufgabe 5: Befehlssätze",
+   "pdfSeite": 11,
+   "loesung": true
+  },
+  {
+   "id": "a3",
+   "art": "probeklausur",
+   "stufe": "kern",
+   "text": "Probeklausur 1, Aufgabe 6: MMIX",
+   "pdfSeite": "12–15",
+   "loesung": true
+  },
+  {
+   "id": "a4",
+   "art": "probeklausur",
+   "stufe": "kern",
+   "text": "Probeklausur 2, Aufgabe 5: MMIX",
+   "pdfSeite": "12–15",
+   "loesung": true
+  },
+  {
+   "id": "a5",
+   "art": "probeklausur",
+   "stufe": "bonus",
+   "text": "Probeklausur 3, Aufgaben 4 bis 6",
+   "pdfSeite": "11–17",
+   "loesung": true
+  },
+  {
+   "id": "a6",
+   "art": "probeklausur",
+   "stufe": "bonus",
+   "text": "Probeklausur 4, Aufgaben 4 und 5",
+   "pdfSeite": "9–15",
+   "loesung": true
+  },
+  {
+   "id": "a7",
+   "art": "karten",
+   "stufe": "bonus",
+   "text": "Berechnungs-Karten und MMIX-Codebeispiele aus dem Lernset Computertechnik"
+  }
+ ],
+ "zfLinks": [
+  {
+   "doc": "ct",
+   "seite": 7,
+   "text": "Zusammenfassung S. 7–13 (Kapitel 4 bis 6)"
+  }
+ ],
+ "karten": "Lernset Computertechnik, Kapitel „4 Universalrechner“, „5 Befehlssätze und deren Klassifikation“, „6 MMIX-Prozessor“",
+ "ablauf": "5 min Abfrage, 10 min Slideshow, 90 min Themen und Aufgaben, 15 min Abschlussabfrage."
+}

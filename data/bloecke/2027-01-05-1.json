@@ -1,0 +1,72 @@
+{
+ "id": "2027-01-05-1",
+ "datum": "2027-01-05",
+ "block": 1,
+ "fach": "programmieren",
+ "titel": "Datentypen und Variablen",
+ "beschreibung": "Du wählst den richtigen Datentyp und weißt, wie Werte im Speicher liegen.",
+ "dauerMin": 120,
+ "abfrageVon": "2027-01-04-1",
+ "themen": [
+  {
+   "id": "t1",
+   "titel": "Objekt, Deklaration, Definition",
+   "skript": "Kap. 5.1–5.3"
+  },
+  {
+   "id": "t2",
+   "titel": "Ganzzahl- und Gleitkommatypen",
+   "skript": "Kap. 5.4"
+  },
+  {
+   "id": "t3",
+   "titel": "Literale, Präfixe, Suffixe",
+   "skript": "Kap. 5.6"
+  },
+  {
+   "id": "t4",
+   "titel": "Zeichenketten im Speicher",
+   "skript": "Kap. 5.6"
+  },
+  {
+   "id": "t5",
+   "titel": "Zeichenkodierung (UTF-8, UTF-16)",
+   "skript": "Kap. 5"
+  }
+ ],
+ "aufgaben": [
+  {
+   "id": "a1",
+   "art": "praktikum",
+   "stufe": "kern",
+   "text": "Programmieraufgabe 05.04: Typspezifizierer",
+   "quelle": "Skript S. 112–156"
+  },
+  {
+   "id": "a2",
+   "art": "praktikum",
+   "stufe": "kern",
+   "text": "Programmieraufgabe 05.05: Bezeichner"
+  },
+  {
+   "id": "a3",
+   "art": "praktikum",
+   "stufe": "kern",
+   "text": "Programmieraufgabe 05.06: Literale"
+  }
+ ],
+ "zfLinks": [
+  {
+   "doc": "pr5",
+   "seite": 1,
+   "text": "Zusammenfassung Kapitel 5"
+  },
+  {
+   "doc": "praufg",
+   "seite": 12,
+   "text": "Programmieraufgaben 05: was zu tun ist (S. 12–18)"
+  }
+ ],
+ "karten": "Lernset Programmierpraktikum, Kapitel 5, dazu „Variablen und Datentypen“ und „Literale und Zeichen“",
+ "ablauf": "5 min Abfrage, 10 min Slideshow, 90 min Themen und Aufgaben, 15 min Abschlussabfrage."
+}

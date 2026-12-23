@@ -1,0 +1,150 @@
+{
+ "id": "2026-12-28-1",
+ "datum": "2026-12-28",
+ "block": 1,
+ "fach": "analysis",
+ "titel": "Induktion, Supremum, komplexe Zahlen",
+ "beschreibung": "Du führst Induktionsbeweise sauber in drei Schritten und rechnest sicher mit komplexen Zahlen.",
+ "dauerMin": 120,
+ "abfrageVon": "2026-12-27-1",
+ "themen": [
+  {
+   "id": "t1",
+   "titel": "Vollständige Induktion",
+   "lernziel": "Anfang, Annahme und Schritt sauber trennen und die Annahme im Schritt sichtbar benutzen.",
+   "zfLinks": [
+    {
+     "doc": "anrez",
+     "seite": 3,
+     "text": "Rezepte 2.1–2.7 (S. 3–5)"
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "titel": "Supremum, Infimum, Maximum, Minimum",
+   "lernziel": "Schranken einer Menge bestimmen und begründen, ob sup und inf angenommen werden.",
+   "zfLinks": [
+    {
+     "doc": "anrez",
+     "seite": 10,
+     "text": "Rezept 5.1 (S. 10)"
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "titel": "Komplexe Zahlen kartesisch und polar",
+   "lernziel": "Zwischen $a+bi$ und $r\\,e^{i\\varphi}$ umrechnen, dabei den Quadranten beachten.",
+   "zfLinks": [
+    {
+     "doc": "anrez",
+     "seite": 13,
+     "text": "Rezepte 8.1–8.6 (S. 13–14)"
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "titel": "Potenzen und Wurzeln in ℂ",
+   "lernziel": "Hohe Potenzen mit Moivre berechnen und alle $n$ Lösungen von $z^n=w$ angeben.",
+   "zfLinks": [
+    {
+     "doc": "anrez",
+     "seite": 15,
+     "text": "Rezepte 8.7–8.9 (S. 15)"
+    }
+   ]
+  }
+ ],
+ "aufgaben": [
+  {
+   "id": "a1",
+   "art": "altklausur",
+   "stufe": "kern",
+   "text": "WS 22/23 W, Aufgabe 8",
+   "pdfSeite": 8,
+   "loesung": true,
+   "themen": [
+    "t1"
+   ],
+   "quelle": "Heft GOP 1"
+  },
+  {
+   "id": "a2",
+   "art": "altklausur",
+   "stufe": "kern",
+   "text": "WS 23/24, Aufgabe 9",
+   "pdfSeite": 12,
+   "loesung": true,
+   "quelle": "Heft GOP 1"
+  },
+  {
+   "id": "a3",
+   "art": "altklausur",
+   "stufe": "kern",
+   "text": "WS 22/23, Aufgaben 2.1 und 2.2",
+   "pdfSeite": 4,
+   "loesung": true,
+   "quelle": "Heft GOP 1"
+  },
+  {
+   "id": "a4",
+   "art": "altklausur",
+   "stufe": "kern",
+   "text": "WS 22/23 W, Aufgabe 2.1",
+   "pdfSeite": 8,
+   "loesung": true,
+   "quelle": "Heft GOP 1"
+  },
+  {
+   "id": "a5",
+   "art": "altklausur",
+   "stufe": "kern",
+   "text": "WS 25/26 W, Aufgaben 7.1 und 7.2",
+   "pdfSeite": 32,
+   "loesung": true,
+   "quelle": "Heft GOP 1"
+  },
+  {
+   "id": "a6",
+   "art": "altklausur",
+   "stufe": "bonus",
+   "text": "WS 23/24 W, Aufgabe 7",
+   "pdfSeite": 16,
+   "loesung": true,
+   "quelle": "Heft GOP 1"
+  },
+  {
+   "id": "a7",
+   "art": "altklausur",
+   "stufe": "bonus",
+   "text": "WS 24/25, Aufgaben 2.1 und 2.2",
+   "pdfSeite": 20,
+   "loesung": true,
+   "quelle": "Heft GOP 1"
+  },
+  {
+   "id": "a8",
+   "art": "zentraluebung",
+   "stufe": "bonus",
+   "text": "Z 2.1, Z 2.2, Z 3.2, Z 4.3 bis 4.6",
+   "quelle": "Register im Rezeptbuch S. 24"
+  },
+  {
+   "id": "a9",
+   "art": "tutor",
+   "stufe": "bonus",
+   "text": "Gruppenübung G 2.1, G 2.2, G 3.3, G 4.3 bis 4.6",
+   "quelle": "Register im Rezeptbuch S. 24"
+  }
+ ],
+ "zfLinks": [
+  {
+   "doc": "an12",
+   "seite": 1,
+   "text": "Zusammenfassung Kapitel 1–2, S. 1–12"
+  }
+ ],
+ "ablauf": "5 min Abfrage, 10 min Slideshow, 90 min Themen und Aufgaben, 15 min Abschlussabfrage."
+}

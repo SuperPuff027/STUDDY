@@ -1,0 +1,62 @@
+{
+ "id": "2027-01-04-1",
+ "datum": "2027-01-04",
+ "block": 1,
+ "fach": "schaltungstheorie",
+ "titel": "Reduzierte Knotenspannungsanalyse",
+ "beschreibung": "Du schreibst die Knotenleitwertsmatrix direkt aus dem Schaltplan hin. Das Thema Analyseverfahren kam in allen 16 Altklausuren vor.",
+ "dauerMin": 120,
+ "abfrageVon": "2027-01-03-1",
+ "themen": [
+  {
+   "id": "t1",
+   "titel": "Reduzierte Knotenspannungsanalyse",
+   "skript": "S. 150–153"
+  },
+  {
+   "id": "t2",
+   "titel": "Direktes Aufstellen der Knotenleitwertsmatrix",
+   "skript": "S. 153–155"
+  }
+ ],
+ "aufgaben": [
+  {
+   "id": "a1",
+   "art": "altklausur",
+   "stufe": "kern",
+   "text": "WS 23/24, Aufgabe 1",
+   "pdfSeite": 2,
+   "loesung": true
+  },
+  {
+   "id": "a2",
+   "art": "altklausur",
+   "stufe": "kern",
+   "text": "WS 21/22 W, Aufgabe 1 a bis d und f",
+   "pdfSeite": 2,
+   "loesung": true
+  },
+  {
+   "id": "a3",
+   "art": "altklausur",
+   "stufe": "bonus",
+   "text": "Kurzfragen WS 23/24, Aufgabe 6 ohne f, g und h",
+   "pdfSeite": 15,
+   "loesung": true
+  }
+ ],
+ "zfLinks": [
+  {
+   "doc": "st",
+   "seite": 41,
+   "text": "Lange Zusammenfassung S. 41–43"
+  },
+  {
+   "doc": "st",
+   "seite": 57,
+   "text": "Rezept S. 57"
+  }
+ ],
+ "karten": "Lernset Schaltungstheorie, Kapitel „7 Allgemeine Analyseverfahren“",
+ "ablauf": "5 min Abfrage, 10 min Slideshow, 90 min Themen und Aufgaben, 15 min Abschlussabfrage. Kapitel 7.10 (Quellenumwandlung, Dualwandlung, Nulloreinbau) gehört nicht zu diesem Block."
+}

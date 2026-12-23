@@ -1,0 +1,103 @@
+{
+ "id": "2027-01-06-1",
+ "datum": "2027-01-06",
+ "block": 1,
+ "fach": "linalg",
+ "titel": "Abbildungen, Basiswechsel, Eigenwerte, Determinanten",
+ "beschreibung": "Du stellst Abbildungsmatrizen auf und berechnest Determinanten, Eigenwerte und Eigenvektoren.",
+ "dauerMin": 120,
+ "abfrageVon": "2027-01-05-1",
+ "themen": [
+  {
+   "id": "t1",
+   "titel": "Lineare Abbildungen, Kern und Bild",
+   "skript": "Kap. 14–18"
+  },
+  {
+   "id": "t2",
+   "titel": "Basiswechsel",
+   "skript": "Kap. 14–18"
+  },
+  {
+   "id": "t3",
+   "titel": "Eigenwerte und Eigenvektoren",
+   "skript": "Kap. 14–18"
+  },
+  {
+   "id": "t4",
+   "titel": "Diagonalisieren und Markov-Ketten",
+   "skript": "Kap. 14–18"
+  },
+  {
+   "id": "t5",
+   "titel": "Determinanten",
+   "skript": "Kap. 14–18"
+  }
+ ],
+ "aufgaben": [
+  {
+   "id": "a1",
+   "art": "altklausur",
+   "stufe": "kern",
+   "text": "WS 25/26 W, Aufgabe 3",
+   "pdfSeite": "73–74",
+   "loesung": true,
+   "quelle": "Heft GOP 1"
+  },
+  {
+   "id": "a2",
+   "art": "altklausur",
+   "stufe": "kern",
+   "text": "WS 25/26 W, Aufgabe 2 c",
+   "pdfSeite": 73,
+   "loesung": true,
+   "quelle": "Heft GOP 1"
+  },
+  {
+   "id": "a3",
+   "art": "altklausur",
+   "stufe": "kern",
+   "text": "WS 25/26 W, Aufgabe 5",
+   "pdfSeite": 75,
+   "loesung": true,
+   "quelle": "Heft GOP 1"
+  },
+  {
+   "id": "a4",
+   "art": "altklausur",
+   "stufe": "bonus",
+   "text": "WS 24/25 W, Aufgabe 2",
+   "pdfSeite": 58,
+   "loesung": false,
+   "quelle": "Heft GOP 1"
+  },
+  {
+   "id": "a5",
+   "art": "altklausur",
+   "stufe": "bonus",
+   "text": "WS 24/25 W, Aufgabe 6 (Markov-Kette)",
+   "pdfSeite": 59,
+   "loesung": false,
+   "quelle": "Heft GOP 1"
+  },
+  {
+   "id": "a6",
+   "art": "zentraluebung",
+   "stufe": "bonus",
+   "text": "Z6, Aufgaben 6.1 bis 6.4"
+  }
+ ],
+ "zfLinks": [
+  {
+   "doc": "la",
+   "seite": 8,
+   "text": "Zusammenfassung S. 8–11"
+  },
+  {
+   "doc": "larez",
+   "seite": 14,
+   "text": "Rezepte 8.1–11.4 (S. 14–19)"
+  }
+ ],
+ "ablauf": "5 min Abfrage, 10 min Slideshow, 90 min Themen und Aufgaben, 15 min Abschlussabfrage. Bei alten Klausuren gibt es keine offizielle Lösung. Laut Fachschaft sind die abgedruckten Prüfungen nur ein grober Anhaltspunkt, weil der Lehrstuhl gewechselt hat. Übungsblätter und Zentralübung zählen hier mehr. Singulärwertzerlegung, Differentialgleichungen und Orthonormalbasen kamen in WS 25/26 dran, stehen aber noch nicht im Ferienplan."
+}

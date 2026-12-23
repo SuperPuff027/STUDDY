@@ -1,0 +1,135 @@
+{
+ "id": "2026-12-27-2",
+ "datum": "2026-12-27",
+ "block": 2,
+ "fach": "computertechnik",
+ "titel": "Zahlendarstellung und arithmetische Schaltungen",
+ "beschreibung": "Du rechnest sicher zwischen Zahlensystemen um und verstehst, wie Hardware addiert und multipliziert.",
+ "dauerMin": 120,
+ "abfrageVon": null,
+ "themen": [
+  {
+   "id": "t1",
+   "titel": "Zahlensysteme und Zeichen",
+   "skript": "Kap. 2.1–2.3, S. 16–25",
+   "lernziel": "Zwischen Binär, Hexadezimal, Oktal und Dezimal umrechnen, auch mit Nachkommastellen."
+  },
+  {
+   "id": "t2",
+   "titel": "Zweierkomplement und Überlauf",
+   "skript": "Kap. 2.4, S. 26–46",
+   "lernziel": "Negative Zahlen im Zweierkomplement darstellen und Überlauf bei Addition erkennen."
+  },
+  {
+   "id": "t3",
+   "titel": "Gleitkommazahlen nach IEEE 754",
+   "skript": "Kap. 2.5, S. 46–54",
+   "lernziel": "Eine Dezimalzahl in das 32-Bit-Format kodieren und zurückrechnen."
+  },
+  {
+   "id": "t4",
+   "titel": "Addierer: Ripple-Carry und Carry-Look-Ahead",
+   "skript": "Kap. 3.2–3.5, S. 66–81",
+   "lernziel": "Halb- und Volladdierer aufbauen und die Übertragsformeln des Carry-Look-Ahead aufstellen."
+  },
+  {
+   "id": "t5",
+   "titel": "Multiplizierer und Flipflops",
+   "skript": "Kap. 3.1 und 3.7–3.8, S. 55–65 und 82–98",
+   "lernziel": "Multiplexer, Flipflops und Register kennen und den kombinatorischen Multiplizierer nachvollziehen."
+  }
+ ],
+ "aufgaben": [
+  {
+   "id": "a1",
+   "art": "probeklausur",
+   "stufe": "kern",
+   "text": "Probeklausur 1, Aufgabe 2: Darstellung von Zahlen und Zeichen",
+   "pdfSeite": 3,
+   "loesung": true,
+   "themen": [
+    "t2",
+    "t3"
+   ]
+  },
+  {
+   "id": "a2",
+   "art": "probeklausur",
+   "stufe": "kern",
+   "text": "Probeklausur 1, Aufgabe 3: Arithmetische Schaltungen",
+   "pdfSeite": "4–9",
+   "loesung": true,
+   "themen": [
+    "t4",
+    "t5"
+   ]
+  },
+  {
+   "id": "a3",
+   "art": "probeklausur",
+   "stufe": "kern",
+   "text": "Probeklausur 2, Aufgabe 2: Darstellung von Zahlen und Zeichen",
+   "pdfSeite": 3,
+   "loesung": true,
+   "themen": [
+    "t1",
+    "t2",
+    "t3"
+   ]
+  },
+  {
+   "id": "a4",
+   "art": "probeklausur",
+   "stufe": "bonus",
+   "text": "Probeklausur 2, Aufgabe 3: Arithmetische Schaltungen",
+   "pdfSeite": "4–10",
+   "loesung": true,
+   "themen": [
+    "t4",
+    "t5"
+   ]
+  },
+  {
+   "id": "a5",
+   "art": "probeklausur",
+   "stufe": "bonus",
+   "text": "Probeklausur 3, Aufgabe 2 und 3",
+   "pdfSeite": "3–10",
+   "loesung": true
+  },
+  {
+   "id": "a6",
+   "art": "karten",
+   "stufe": "bonus",
+   "text": "Berechnungs-Karten zu Zweierkomplement, IEEE 754 und Carry-Look-Ahead (Lernset Computertechnik)"
+  },
+  {
+   "id": "a7",
+   "art": "altklausur",
+   "stufe": "bonus",
+   "text": "Digitaltechnik WS 12/13 W, Aufgabe 1 (Zweierkomplement, IEEE 754)",
+   "quelle": "gleicher Stoff wie hier"
+  },
+  {
+   "id": "a8",
+   "art": "altklausur",
+   "stufe": "bonus",
+   "text": "Digitaltechnik WS 11/12 W, Aufgabe 1",
+   "quelle": "gleicher Stoff wie hier"
+  }
+ ],
+ "zfLinks": [
+  {
+   "doc": "ct",
+   "seite": 2,
+   "text": "Zusammenfassung S. 2–7 (Kapitel 2 und 3)"
+  },
+  {
+   "doc": "ct",
+   "seite": 16,
+   "text": "Spickzettel S. 16"
+  }
+ ],
+ "karten": "Lernset Computertechnik, Kapitel „2 Darstellung von Zahlen und Zeichen“ und „3 Arithmetische Schaltungen“",
+ "ablauf": "5 min Abfrage, 10 min Slideshow, 90 min Themen und Aufgaben, 15 min Abschlussabfrage. Probeklausur 5 bleibt für Februar als frische Generalprobe übrig."
+}

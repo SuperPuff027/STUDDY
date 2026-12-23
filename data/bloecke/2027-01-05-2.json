@@ -1,0 +1,101 @@
+{
+ "id": "2027-01-05-2",
+ "datum": "2027-01-05",
+ "block": 2,
+ "fach": "analysis",
+ "titel": "Differentialrechnung",
+ "beschreibung": "Du leitest sicher ab, findest Extrema und benutzt Mittelwertsatz und L’Hospital.",
+ "dauerMin": 120,
+ "abfrageVon": "2027-01-04-2",
+ "themen": [
+  {
+   "id": "t1",
+   "titel": "Ableitung und Rechenregeln"
+  },
+  {
+   "id": "t2",
+   "titel": "Extremstellen"
+  },
+  {
+   "id": "t3",
+   "titel": "Mittelwertsatz und Monotonie"
+  },
+  {
+   "id": "t4",
+   "titel": "Umkehrfunktion und Logarithmus"
+  },
+  {
+   "id": "t5",
+   "titel": "Regel von L’Hospital"
+  }
+ ],
+ "aufgaben": [
+  {
+   "id": "a1",
+   "art": "altklausur",
+   "stufe": "kern",
+   "text": "WS 22/23, Aufgabe 8",
+   "pdfSeite": 4,
+   "loesung": true,
+   "quelle": "Heft GOP 1"
+  },
+  {
+   "id": "a2",
+   "art": "altklausur",
+   "stufe": "kern",
+   "text": "WS 23/24, Aufgaben 3 und 7",
+   "pdfSeite": 12,
+   "loesung": true,
+   "quelle": "Heft GOP 1"
+  },
+  {
+   "id": "a3",
+   "art": "altklausur",
+   "stufe": "kern",
+   "text": "WS 24/25, Aufgabe 3.1",
+   "pdfSeite": 20,
+   "loesung": true,
+   "quelle": "Heft GOP 1"
+  },
+  {
+   "id": "a4",
+   "art": "altklausur",
+   "stufe": "bonus",
+   "text": "WS 22/23 W, Aufgabe 7",
+   "pdfSeite": 8,
+   "loesung": true,
+   "quelle": "Heft GOP 1"
+  },
+  {
+   "id": "a5",
+   "art": "altklausur",
+   "stufe": "bonus",
+   "text": "WS 23/24 W, Aufgaben 2 und 6",
+   "pdfSeite": 16,
+   "loesung": true,
+   "quelle": "Heft GOP 1"
+  },
+  {
+   "id": "a6",
+   "art": "altklausur",
+   "stufe": "bonus",
+   "text": "WS 24/25, Aufgabe 5",
+   "pdfSeite": 20,
+   "loesung": true,
+   "quelle": "Heft GOP 1"
+  }
+ ],
+ "zfLinks": [
+  {
+   "doc": "an5",
+   "seite": 1,
+   "text": "Zusammenfassung Kapitel 5, S. 1–8"
+  },
+  {
+   "doc": "anrez",
+   "seite": 20,
+   "text": "Rezepte 11.1–11.14 (S. 20–23)"
+  }
+ ],
+ "ablauf": "5 min Abfrage, 10 min Slideshow, 90 min Themen und Aufgaben, 15 min Abschlussabfrage."
+}

@@ -1,0 +1,85 @@
+{
+ "id": "2026-12-30-1",
+ "datum": "2026-12-30",
+ "block": 1,
+ "fach": "schaltungstheorie",
+ "titel": "Operationsverstärker",
+ "beschreibung": "Du analysierst OpAmp-Schaltungen im linearen Bereich und in beiden Sättigungen.",
+ "dauerMin": 120,
+ "abfrageVon": "2026-12-29-1",
+ "themen": [
+  {
+   "id": "t1",
+   "titel": "Modell und drei Bereiche",
+   "skript": "S. 94–98"
+  },
+  {
+   "id": "t2",
+   "titel": "Nullormodell",
+   "skript": "S. 98–99"
+  },
+  {
+   "id": "t3",
+   "titel": "Grundschaltungen",
+   "skript": "S. 99–105"
+  },
+  {
+   "id": "t4",
+   "titel": "Stückweise lineare Widerstände",
+   "skript": "S. 105–108"
+  },
+  {
+   "id": "t5",
+   "titel": "Lineare OpAmp-Schaltungen",
+   "skript": "S. 108–116"
+  }
+ ],
+ "aufgaben": [
+  {
+   "id": "a1",
+   "art": "altklausur",
+   "stufe": "kern",
+   "text": "WS 21/22, Aufgabe 4",
+   "pdfSeite": 13,
+   "loesung": true
+  },
+  {
+   "id": "a2",
+   "art": "altklausur",
+   "stufe": "kern",
+   "text": "WS 23/24 W, Aufgabe 4",
+   "pdfSeite": 10,
+   "loesung": true
+  },
+  {
+   "id": "a3",
+   "art": "altklausur",
+   "stufe": "bonus",
+   "text": "WS 21/22 W, Aufgabe 3 a bis d",
+   "pdfSeite": 8,
+   "loesung": true
+  },
+  {
+   "id": "a4",
+   "art": "altklausur",
+   "stufe": "bonus",
+   "text": "Kurzfragen WS 22/23, Aufgabe 7 ohne d",
+   "pdfSeite": 14,
+   "loesung": true
+  }
+ ],
+ "zfLinks": [
+  {
+   "doc": "st",
+   "seite": 27,
+   "text": "Lange Zusammenfassung S. 27–33"
+  },
+  {
+   "doc": "st",
+   "seite": 57,
+   "text": "Rezept S. 57"
+  }
+ ],
+ "karten": "Lernset Schaltungstheorie, Kapitel „5 Operationsverstärker“",
+ "ablauf": "5 min Abfrage, 10 min Slideshow, 90 min Themen und Aufgaben, 15 min Abschlussabfrage."
+}

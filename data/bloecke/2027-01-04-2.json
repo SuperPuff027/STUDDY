@@ -1,0 +1,207 @@
+{
+ "id": "2027-01-04-2",
+ "datum": "2027-01-04",
+ "block": 2,
+ "fach": "digitaltechnik",
+ "titel": "Boolesche Algebra, Normalformen, Logikminimierung",
+ "beschreibung": "Du bringst eine Funktion in Normalform und minimierst sie mit Karnaugh oder Quine-McCluskey.",
+ "dauerMin": 120,
+ "abfrageVon": "2027-01-03-2",
+ "themen": [
+  {
+   "id": "t1",
+   "titel": "Gesetze der Booleschen Algebra",
+   "skript": "S. 13–15 (PDF S. 23–25)"
+  },
+  {
+   "id": "t2",
+   "titel": "Kofaktoren und Shannon-Expansion",
+   "skript": "S. 16–17 (PDF S. 26–27)"
+  },
+  {
+   "id": "t3",
+   "titel": "KDNF und KKNF",
+   "skript": "S. 17–19 (PDF S. 27–29)"
+  },
+  {
+   "id": "t4",
+   "titel": "Karnaugh-Diagramm, DMF und KMF",
+   "skript": "S. 45–46 (PDF S. 55–56)"
+  },
+  {
+   "id": "t5",
+   "titel": "Quine-McCluskey und Überdeckungstabelle",
+   "skript": "Vorlesung Logikoptimierung Teil 3 (9.11.)"
+  }
+ ],
+ "aufgaben": [
+  {
+   "id": "a1",
+   "art": "altklausur",
+   "stufe": "kern",
+   "text": "WS 24/25, Aufgabe 1",
+   "pdfSeite": 2,
+   "loesung": true,
+   "quelle": "dt2425_exam.pdf"
+  },
+  {
+   "id": "a2",
+   "art": "altklausur",
+   "stufe": "kern",
+   "text": "WS 24/25, Aufgabe 2",
+   "pdfSeite": 3,
+   "loesung": true,
+   "quelle": "dt2425_exam.pdf"
+  },
+  {
+   "id": "a3",
+   "art": "altklausur",
+   "stufe": "kern",
+   "text": "WS 25/26 W, Aufgabe 2",
+   "pdfSeite": 3,
+   "loesung": true,
+   "quelle": "dt2526_exam_wdh.pdf"
+  },
+  {
+   "id": "a4",
+   "art": "zentraluebung",
+   "stufe": "kern",
+   "text": "ZÜ 5: Quine-McCluskey, Aufgaben 8 bis 10",
+   "pdfSeite": 18,
+   "loesung": true,
+   "themen": [
+    "t5"
+   ],
+   "quelle": "Aufgabenskript",
+   "details": "Lösung in der Musterlösung zu ZÜ 5. Deine Mitschrift dazu: Z_05_Mitschrift."
+  },
+  {
+   "id": "a5",
+   "art": "altklausur",
+   "stufe": "bonus",
+   "text": "WS 23/24, Aufgaben 1 und 2",
+   "pdfSeite": "2–3",
+   "loesung": true,
+   "quelle": "dt2324_exam.pdf"
+  },
+  {
+   "id": "a6",
+   "art": "altklausur",
+   "stufe": "bonus",
+   "text": "WS 25/26 W, Aufgabe 1",
+   "pdfSeite": 2,
+   "loesung": true,
+   "quelle": "dt2526_exam_wdh.pdf"
+  },
+  {
+   "id": "a7",
+   "art": "zentraluebung",
+   "stufe": "bonus",
+   "text": "ZÜ 1: De Morgan und Gesetze, Aufgaben 1 und 2",
+   "pdfSeite": 8,
+   "loesung": true,
+   "themen": [
+    "t1"
+   ],
+   "quelle": "Aufgabenskript"
+  },
+  {
+   "id": "a8",
+   "art": "zentraluebung",
+   "stufe": "bonus",
+   "text": "ZÜ 2: Boolesche Funktionen, Kofaktoren, Expansion, Aufgaben 8 bis 14",
+   "pdfSeite": "9–10",
+   "loesung": true,
+   "themen": [
+    "t2"
+   ],
+   "quelle": "Aufgabenskript"
+  },
+  {
+   "id": "a9",
+   "art": "zentraluebung",
+   "stufe": "bonus",
+   "text": "ZÜ 3: Entwurf einer Schaltung, KKNF und KDNF, Aufgaben 3 bis 7",
+   "pdfSeite": "8–9",
+   "loesung": true,
+   "themen": [
+    "t3"
+   ],
+   "quelle": "Aufgabenskript"
+  },
+  {
+   "id": "a10",
+   "art": "zentraluebung",
+   "stufe": "bonus",
+   "text": "ZÜ 4: Nomenklatur und Karnaugh-Diagramm, Aufgaben 1 bis 7",
+   "pdfSeite": 17,
+   "loesung": true,
+   "themen": [
+    "t4"
+   ],
+   "quelle": "Aufgabenskript"
+  },
+  {
+   "id": "a11",
+   "art": "tutor",
+   "stufe": "bonus",
+   "text": "TÜ 1: Boolesche Algebra, Aufgaben 1 und 2",
+   "pdfSeite": 30,
+   "loesung": true,
+   "themen": [
+    "t1"
+   ],
+   "quelle": "Aufgabenskript"
+  },
+  {
+   "id": "a12",
+   "art": "tutor",
+   "stufe": "bonus",
+   "text": "TÜ 2 bis 4: Bereichsprüfung einer 4-Bit-Zahl",
+   "pdfSeite": "30 und 37",
+   "loesung": true,
+   "themen": [
+    "t3",
+    "t4"
+   ],
+   "quelle": "Aufgabenskript"
+  },
+  {
+   "id": "a13",
+   "art": "tutor",
+   "stufe": "bonus",
+   "text": "TÜ 5: Majority Gate",
+   "pdfSeite": 38,
+   "loesung": true,
+   "themen": [
+    "t4"
+   ],
+   "quelle": "Aufgabenskript"
+  },
+  {
+   "id": "a14",
+   "art": "tutor",
+   "stufe": "bonus",
+   "text": "Extrablätter 1 bis 3: Boole",
+   "loesung": true,
+   "themen": [
+    "t1",
+    "t2",
+    "t3"
+   ]
+  },
+  {
+   "id": "a15",
+   "art": "tutor",
+   "stufe": "bonus",
+   "text": "Extrablätter 3 und 4: Minimierung",
+   "loesung": true,
+   "themen": [
+    "t4",
+    "t5"
+   ]
+  }
+ ],
+ "karten": "Lernset Digitaltechnik, Kapitel 2.1, 2.2, 2.3 und 4.1",
+ "ablauf": "5 min Abfrage, 10 min Slideshow, 90 min Themen und Aufgaben, 15 min Abschlussabfrage. Skriptseiten aus dem Skript-Text (Teil II), die PDF-Seite ist jeweils 10 höher."
+}

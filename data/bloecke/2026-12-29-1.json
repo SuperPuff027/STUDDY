@@ -1,0 +1,77 @@
+{
+ "id": "2026-12-29-1",
+ "datum": "2026-12-29",
+ "block": 1,
+ "fach": "programmieren",
+ "titel": "Funktionen und Programmaufbau",
+ "beschreibung": "Du verstehst den Weg vom Quellcode zum laufenden Programm und schreibst eigene Funktionen in C.",
+ "dauerMin": 120,
+ "abfrageVon": "2026-12-28-1",
+ "themen": [
+  {
+   "id": "t1",
+   "titel": "Programmausführung und Speicher",
+   "skript": "Kap. 2"
+  },
+  {
+   "id": "t2",
+   "titel": "Toolchain: Präprozessor, Compiler, Linker",
+   "skript": "Kap. 3"
+  },
+  {
+   "id": "t3",
+   "titel": "Shell und git",
+   "skript": "Kap. 3"
+  },
+  {
+   "id": "t4",
+   "titel": "Funktionen, Parameter, Rückgabewert",
+   "skript": "Kap. 4"
+  },
+  {
+   "id": "t5",
+   "titel": "`printf` und Formatangaben",
+   "skript": "Kap. 4"
+  }
+ ],
+ "aufgaben": [
+  {
+   "id": "a1",
+   "art": "praktikum",
+   "stufe": "kern",
+   "text": "Programmieraufgabe 04.05: Die Haupt-Funktion `main`",
+   "quelle": "Skript ab S. 69"
+  },
+  {
+   "id": "a2",
+   "art": "praktikum",
+   "stufe": "kern",
+   "text": "Programmieraufgabe 04.06: Die Funktion `printf`"
+  },
+  {
+   "id": "a3",
+   "art": "praktikum",
+   "stufe": "kern",
+   "text": "Programmieraufgaben 04.07 Escaping und 04.08 Kommentare"
+  }
+ ],
+ "zfLinks": [
+  {
+   "doc": "pr24",
+   "seite": 1,
+   "text": "Zusammenfassung Kapitel 2–4"
+  },
+  {
+   "doc": "praufg",
+   "seite": 3,
+   "text": "Programmieraufgaben 04: was zu tun ist (S. 3–11)"
+  },
+  {
+   "doc": "prsyn",
+   "seite": 6,
+   "text": "C-Syntax: printf (S. 6)"
+  }
+ ],
+ "karten": "Lernset Programmierpraktikum, Kapitel 2 bis 4, dazu „Funktionen, Arrays, Zeiger, Strukturen“",
+ "ablauf": "5 min Abfrage, 10 min Slideshow, 90 min Themen und Aufgaben, 15 min Abschlussabfrage."
+}

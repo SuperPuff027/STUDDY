@@ -1,0 +1,33 @@
+{
+ "id": "2026-12-23-1",
+ "datum": "2026-12-23",
+ "block": 1,
+ "fach": "schaltungstheorie",
+ "titel": "Altklausur Schaltungstheorie WS 18/19",
+ "beschreibung": "Die erste Altklausur: gerechnet bis Aufgabe 2 e, der Rest ist noch offen.",
+ "dauerMin": 120,
+ "abfrageVon": null,
+ "themen": [],
+ "aufgaben": [
+  {
+   "id": "a1",
+   "art": "altklausur",
+   "stufe": "kern",
+   "text": "WS 18/19, Aufgabe 1",
+   "erledigt": true
+  },
+  {
+   "id": "a2",
+   "art": "altklausur",
+   "stufe": "kern",
+   "text": "WS 18/19, Aufgabe 2 a bis e",
+   "erledigt": true
+  },
+  {
+   "id": "a3",
+   "art": "altklausur",
+   "stufe": "kern",
+   "text": "WS 18/19, Rest ab Aufgabe 2 f"
+  }
+ ]
+}

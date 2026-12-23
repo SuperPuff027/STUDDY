@@ -1,0 +1,96 @@
+{
+ "id": "2027-01-03-1",
+ "datum": "2027-01-03",
+ "block": 1,
+ "fach": "analysis",
+ "titel": "Stetigkeit und Potenzreihen",
+ "beschreibung": "Du begründest Nullstellen mit dem Zwischenwertsatz und bestimmst Konvergenzradien.",
+ "dauerMin": 120,
+ "abfrageVon": "2027-01-02-1",
+ "themen": [
+  {
+   "id": "t1",
+   "titel": "Funktionsgrenzwerte"
+  },
+  {
+   "id": "t2",
+   "titel": "Stetigkeit und stetige Fortsetzung"
+  },
+  {
+   "id": "t3",
+   "titel": "Zwischenwertsatz"
+  },
+  {
+   "id": "t4",
+   "titel": "Reihen in ℂ und komplexe Exponentialfunktion"
+  },
+  {
+   "id": "t5",
+   "titel": "Potenzreihen und Konvergenzradius"
+  }
+ ],
+ "aufgaben": [
+  {
+   "id": "a1",
+   "art": "altklausur",
+   "stufe": "kern",
+   "text": "WS 22/23, Aufgaben 1.5 und 2.3",
+   "pdfSeite": 4,
+   "loesung": true,
+   "quelle": "Heft GOP 1"
+  },
+  {
+   "id": "a2",
+   "art": "altklausur",
+   "stufe": "kern",
+   "text": "WS 22/23 W, Aufgabe 5",
+   "pdfSeite": 8,
+   "loesung": true,
+   "quelle": "Heft GOP 1"
+  },
+  {
+   "id": "a3",
+   "art": "altklausur",
+   "stufe": "kern",
+   "text": "WS 23/24 W, Aufgabe 5",
+   "pdfSeite": 16,
+   "loesung": true,
+   "quelle": "Heft GOP 1"
+  },
+  {
+   "id": "a4",
+   "art": "altklausur",
+   "stufe": "kern",
+   "text": "WS 24/25, Aufgabe 9.1",
+   "pdfSeite": 20,
+   "loesung": true,
+   "quelle": "Heft GOP 1"
+  },
+  {
+   "id": "a5",
+   "art": "altklausur",
+   "stufe": "bonus",
+   "text": "WS 24/25, Aufgabe 8",
+   "pdfSeite": 20,
+   "loesung": true,
+   "quelle": "Heft GOP 1"
+  },
+  {
+   "id": "a6",
+   "art": "altklausur",
+   "stufe": "bonus",
+   "text": "WS 24/25 W, Aufgaben 2.3 und 2.4",
+   "pdfSeite": 24,
+   "loesung": true,
+   "quelle": "Heft GOP 1"
+  }
+ ],
+ "zfLinks": [
+  {
+   "doc": "an34",
+   "seite": 1,
+   "text": "Zusammenfassung Kapitel 3–4, S. 1–8"
+  }
+ ],
+ "ablauf": "5 min Abfrage, 10 min Slideshow, 90 min Themen und Aufgaben, 15 min Abschlussabfrage."
+}

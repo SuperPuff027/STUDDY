@@ -1,0 +1,97 @@
+{
+ "id": "2026-12-28-2",
+ "datum": "2026-12-28",
+ "block": 2,
+ "fach": "schaltungstheorie",
+ "titel": "Linearisierung und Kleinsignal",
+ "beschreibung": "Du findest den Arbeitspunkt einer nichtlinearen Schaltung und ersetzt sie dort durch eine lineare.",
+ "dauerMin": 120,
+ "abfrageVon": "2026-12-27-2",
+ "themen": [
+  {
+   "id": "t1",
+   "titel": "Arbeitspunkt",
+   "skript": "S. 41–43",
+   "lernziel": "Den Arbeitspunkt grafisch als Schnittpunkt zweier Kennlinien und rechnerisch bestimmen."
+  },
+  {
+   "id": "t2",
+   "titel": "Großsignalanalyse",
+   "skript": "S. 43–46",
+   "lernziel": "Mit stückweise linearen Kennlinien Bereiche durchprobieren und den gültigen finden."
+  },
+  {
+   "id": "t3",
+   "titel": "Linearisierung von Eintoren",
+   "skript": "S. 46–49",
+   "lernziel": "Die Tangente im Arbeitspunkt aufstellen und den differentiellen Widerstand berechnen."
+  },
+  {
+   "id": "t4",
+   "titel": "Kleinsignalanalyse",
+   "skript": "S. 49–52",
+   "lernziel": "Großsignal- und Kleinsignalanteil trennen und das Kleinsignal-Ersatzschaltbild zeichnen."
+  },
+  {
+   "id": "t5",
+   "titel": "Linearisierung von Zweitoren",
+   "skript": "S. 65–68",
+   "lernziel": "Die Jacobi-Matrix eines nichtlinearen Zweitors im Arbeitspunkt bilden."
+  }
+ ],
+ "aufgaben": [
+  {
+   "id": "a1",
+   "art": "altklausur",
+   "stufe": "kern",
+   "text": "WS 25/26 W, Aufgabe 2",
+   "pdfSeite": 4,
+   "loesung": true,
+   "themen": [
+    "t1",
+    "t3",
+    "t4"
+   ]
+  },
+  {
+   "id": "a2",
+   "art": "altklausur",
+   "stufe": "kern",
+   "text": "WS 24/25 W, Aufgabe 4",
+   "pdfSeite": 8,
+   "loesung": true,
+   "themen": [
+    "t1",
+    "t2",
+    "t5"
+   ]
+  },
+  {
+   "id": "a3",
+   "art": "altklausur",
+   "stufe": "bonus",
+   "text": "Kurzfragen WS 21/22 W, Aufgabe 7",
+   "pdfSeite": 17,
+   "loesung": true
+  }
+ ],
+ "zfLinks": [
+  {
+   "doc": "st",
+   "seite": 14,
+   "text": "Lange Zusammenfassung S. 14–16"
+  },
+  {
+   "doc": "st",
+   "seite": 20,
+   "text": "Lange Zusammenfassung S. 20"
+  },
+  {
+   "doc": "st",
+   "seite": 57,
+   "text": "Rezept S. 57"
+  }
+ ],
+ "karten": "Lernset Schaltungstheorie, Kapitel „3 Resistive Eintore“ und „4 Resistive Zweitore“",
+ "ablauf": "5 min Abfrage, 10 min Slideshow, 90 min Themen und Aufgaben, 15 min Abschlussabfrage."
+}
