@@ -153,6 +153,8 @@ pre code { background: none; padding: 0; color: inherit; }
 .show.dark .bars i { background: rgba(255,255,255,.25); }
 .show.dark .bars i.on { background: rgba(255,255,255,.9); }
 .show .x { position: absolute; top: calc(22px + var(--safe-t)); right: 10px; z-index: 4; width: 44px; height: 44px; display: grid; place-items: center; border-radius: 14px; }
+.show.dark .x, .show.dark .skip { color: #fff; }
+.show.dark .skip { background: rgba(255,255,255,.15); }
 .show .skip { position: absolute; top: calc(26px + var(--safe-t)); left: 14px; z-index: 4; font: 800 13px var(--head); padding: 8px 12px; border-radius: 99px; background: rgba(255,255,255,.4); }
 .slide { position: absolute; inset: 0; padding: calc(78px + var(--safe-t)) 26px calc(40px + var(--safe-b)); display: flex; flex-direction: column; justify-content: center; transition: transform .55s cubic-bezier(.22,1,.36,1), opacity .4s; background: var(--sbg); color: var(--sfg); }
 .slide .wrap { max-width: 620px; width: 100%; margin: 0 auto; }

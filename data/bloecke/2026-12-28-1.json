@@ -18,6 +18,25 @@
      "seite": 3,
      "text": "Rezepte 2.1–2.7 (S. 3–5)"
     }
+   ],
+   "zusammenfassung": "Drei Teile, sauber getrennt:\n\n- **Induktionsanfang:** Aussage für das kleinste $n$ nachrechnen\n- **Induktionsannahme:** Aussage gilt für ein festes $n$\n- **Induktionsschritt:** linke Seite für $n + 1$ hinschreiben, auf den Fall $n$ zurückführen, Annahme einsetzen, bis die rechte Seite für $n + 1$ dasteht\n\nBeispiel: $\\sum_{k=1}^{n}(2k-1) = n^2$. Schritt: $\\sum_{k=1}^{n+1}(2k-1) = n^2 + (2n+1) = (n+1)^2$.\n\n**Teilbarkeit:** $A(n+1) = c \\cdot A(n) + \\text{Rest}$, und der Rest ist durch $m$ teilbar.\n\n**Zweistufige Rekursion:** zwei Anfangswerte prüfen, Annahme für $n-1$ und $n$.\n\nDer Schritt muss für jedes $n$ ab dem Anfang funktionieren, auch für das kleinste.",
+   "karten": [
+    {
+     "term": "Vollständige Induktion",
+     "def": "Beweisverfahren für Aussagen über alle natürlichen Zahlen, beruht auf dem Induktionsaxiom."
+    },
+    {
+     "term": "Teilbarkeit per Induktion",
+     "def": "Beweis, dass ein Ausdruck $A(n)$ für alle $n$ durch $m$ teilbar ist, z. B. $4^{2n+1} + 3^{n+2}$ durch 13."
+    },
+    {
+     "term": "Induktion bei zweistufiger Rekursion",
+     "def": "Für Folgen wie $$x_n = -3x_{n-1} - 2x_{n-2}$$ hängt jedes Glied von **zwei** Vorgängern ab."
+    },
+    {
+     "term": "Typischer Induktionsfehler",
+     "def": "Der Induktionsschritt muss für **jedes** $n$ funktionieren – auch für den kleinsten.\n- Beispiel „alle Tiere sind Elefanten“: von $n = 1$ auf $n = 2$ überlappen „die ersten $n$“ und „die letzten $n$“ Tiere nicht\n- daher bricht die Kette schon bei $1 \\to 2$"
+    }
    ]
   },
   {
@@ -29,6 +48,21 @@
      "doc": "anrez",
      "seite": 10,
      "text": "Rezept 5.1 (S. 10)"
+    }
+   ],
+   "zusammenfassung": "- **Obere Schranke:** $s \\ge x$ für alle $x \\in M$\n- **Supremum** $\\sup M$: die kleinste obere Schranke. Jede nichtleere, nach oben beschränkte Menge in $\\mathbb R$ hat eines.\n- **Maximum:** $\\max M = \\sup M$, falls $\\sup M \\in M$\n- Infimum und Minimum entsprechend nach unten\n\n**Vorgehen:**\n1. Kandidaten raten (Intervallgrenzen, Grenzwerte, erste Glieder)\n2. zeigen, dass er eine Schranke ist\n3. zeigen, dass es keine bessere gibt, oft per Widerspruch\n4. prüfen, ob er in $M$ liegt\n\nBeispiel: $M = (0, 1]$ hat $\\max M = 1$ und $\\inf M = 0$, aber kein Minimum.",
+   "karten": [
+    {
+     "term": "Supremum und Maximum",
+     "def": "- **Supremum** $\\sup M$: kleinste obere Schranke (existiert für jede nach oben beschränkte Menge)\n- **Maximum:** $\\max M = \\sup M$, falls $\\sup M \\in M$"
+    },
+    {
+     "term": "Infimum und Minimum",
+     "def": "- **Infimum** $\\inf M$: größte untere Schranke\n- **Minimum:** $\\min M = \\inf M$, falls $\\inf M \\in M$"
+    },
+    {
+     "term": "Beschränkte Menge",
+     "def": "- **nach oben beschränkt:** es gibt $b$ mit $x \\le b$ für alle $x \\in M$ ($b$: obere Schranke)\n- **nach unten beschränkt:** es gibt $a$ mit $x \\ge a$ für alle $x \\in M$ ($a$: untere Schranke)\n- **beschränkt:** beides"
     }
    ]
   },
@@ -42,6 +76,28 @@
      "seite": 13,
      "text": "Rezepte 8.1–8.6 (S. 13–14)"
     }
+   ],
+   "zusammenfassung": "Für $z = a + bi$:\n\n- $\\operatorname{Re} z = a$, $\\operatorname{Im} z = b$ (ohne $i$), $\\bar z = a - bi$\n- $|z| = \\sqrt{a^2 + b^2}$, $z\\bar z = |z|^2$\n- Teilen: $\\frac{z}{w} = \\frac{z\\bar w}{|w|^2}$\n- Beträge: $|zw| = |z|\\,|w|$, $\\left|\\frac zw\\right| = \\frac{|z|}{|w|}$\n\n**Polar:** $z = r e^{i\\varphi}$ mit $r = |z|$ und $\\varphi \\in (-\\pi, \\pi]$:\n\n$$\\varphi = \\arccos\\frac{a}{r} \\text{ für } b \\ge 0, \\qquad \\varphi = -\\arccos\\frac{a}{r} \\text{ für } b < 0$$\n\nZurück: $a = r\\cos\\varphi$, $b = r\\sin\\varphi$. Beispiel: $2e^{i\\pi/3} = 1 + \\sqrt3\\, i$.",
+   "bilder": [
+    "schaltbilder/an-polardarstellung.svg"
+   ],
+   "karten": [
+    {
+     "term": "Realteil, Imaginärteil, Konjugation, Betrag",
+     "def": "Für $z = a + bi$:\n- $\\text{Re}(z) = a$\n- $\\text{Im}(z) = b$\n- $\\bar z = a - bi$\n- $|z| = \\sqrt{a^2 + b^2}$, $\\;z \\bar z = |z|^2$"
+    },
+    {
+     "term": "Division komplexer Zahlen",
+     "def": "$$\\frac{z}{w} = \\frac{z \\bar w}{|w|^2} = \\frac{ac + bd}{c^2 + d^2} + \\frac{bc - ad}{c^2 + d^2}\\,i$$"
+    },
+    {
+     "term": "Polardarstellung",
+     "def": "$z = r(\\cos\\varphi + i\\sin\\varphi) = r e^{i\\varphi}$\n- $r = |z|$: Betrag\n- $\\varphi = \\arg z \\in (-\\pi, \\pi]$: Argument (Winkel zur positiven reellen Achse)"
+    },
+    {
+     "term": "Betrag eines Quotienten",
+     "def": "$$\\left|\\frac{z}{w}\\right| = \\frac{|z|}{|w|}, \\qquad |z w| = |z|\\,|w|$$ Spart bei Ungleichungen wie $\\left|\\frac{a + 3i}{i - 1}\\right| > 1$ das Ausrechnen des Bruchs."
+    }
    ]
   },
   {
@@ -53,6 +109,25 @@
      "doc": "anrez",
      "seite": 15,
      "text": "Rezepte 8.7–8.9 (S. 15)"
+    }
+   ],
+   "zusammenfassung": "**Multiplizieren:** Beträge multiplizieren, Winkel addieren.\n\n**Potenz (Moivre):**\n$$\\big(r e^{i\\varphi}\\big)^n = r^n e^{in\\varphi}$$\nBeispiel: $(1-i)^6 = (\\sqrt2)^6 e^{-i\\,6\\pi/4} = 8\\,e^{-i\\,3\\pi/2} = 8i$.\n\n**Wurzeln:** $z^n = w = |w|\\,e^{i\\varphi}$ hat die $n$ Lösungen\n$$z_k = \\sqrt[n]{|w|}\\; e^{\\,i\\frac{\\varphi + 2\\pi k}{n}}, \\quad k = 0, \\ldots, n-1$$\nSie bilden ein regelmäßiges $n$-Eck. Für $n \\ge 2$ ist ihre Summe 0.\n\nEinheitswurzeln für $n = 4$: $1, i, -1, -i$.",
+   "karten": [
+    {
+     "term": "Multiplikation in Polardarstellung",
+     "def": "- Beträge multiplizieren\n- Argumente addieren\n\n$z w = |z||w|\\,e^{i(\\varphi + \\psi)}$; $\\;\\frac{1}{z} = \\frac{1}{r} e^{-i\\varphi}$"
+    },
+    {
+     "term": "Potenz einer komplexen Zahl",
+     "def": "**In Worten:** Eine komplexe Zahl in Polardarstellung potenziert man, indem man den Betrag potenziert und das Argument mit $n$ multipliziert (Formel von de Moivre).\n\n**Formal:** $$\\begin{aligned} &\\big(r(\\cos\\varphi + i\\sin\\varphi)\\big)^n \\\\ &= r^n\\big(\\cos(n\\varphi) + i\\sin(n\\varphi)\\big) \\end{aligned}$$ für alle $n \\in \\mathbb{N}$"
+    },
+    {
+     "term": "Einheitswurzeln",
+     "def": "Die Lösungen von $z^n = 1$ in $\\mathbb{C}$: $$z_k = e^{2\\pi i k/n}, \\quad k = 0, 1, \\ldots, n - 1$$\n- liegen als regelmäßiges $n$-Eck auf dem Einheitskreis\n- ihre Summe ist 0 (für $n \\ge 2$), z. B. Drehstrom: $1 + e^{2\\pi i/3} + e^{4\\pi i/3} = 0$"
+    },
+    {
+     "term": "Quadratische Gleichung",
+     "def": "$ax^2 + bx + c = 0$ hat in $\\mathbb{C}$ immer zwei (evtl. gleiche) Lösungen; Diskriminante $D = b^2 - 4ac$."
     }
    ]
   }
@@ -146,5 +221,314 @@
    "text": "Zusammenfassung Kapitel 1–2, S. 1–12"
   }
  ],
- "ablauf": "5 min Abfrage, 10 min Slideshow, 90 min Themen und Aufgaben, 15 min Abschlussabfrage."
+ "ablauf": "5 min Abfrage, 10 min Slideshow, 90 min Themen und Aufgaben, 15 min Abschlussabfrage.",
+ "folien": [
+  {
+   "titel": "Induktion ist eine Dominokette",
+   "teile": [
+    {
+     "liste": [
+      "**Anfang:** Die Aussage stimmt für $n = 1$.",
+      "**Annahme:** Sie stimmt für ein festes $n$.",
+      "**Schritt:** Daraus folgt sie für $n + 1$."
+     ]
+    },
+    {
+     "big": "Im Schritt muss die Annahme sichtbar vorkommen."
+    }
+   ]
+  },
+  {
+   "titel": "Ein Schritt zum Mitlesen",
+   "teile": [
+    {
+     "formel": "\\sum_{k=1}^{n} (2k-1) = n^2"
+    },
+    {
+     "formel": "\\sum_{k=1}^{n+1} (2k-1) = \\underbrace{n^2}_{\\text{Annahme}} + (2n+1) = (n+1)^2"
+    },
+    {
+     "text": "Summe für $n+1$ aufspalten: die ersten $n$ Glieder plus das neue. Dann die Annahme einsetzen."
+    }
+   ]
+  },
+  {
+   "titel": "Supremum: die kleinste obere Schranke",
+   "teile": [
+    {
+     "formel": "M = \\Big\\{1 - \\tfrac1n : n \\in \\mathbb N\\Big\\}"
+    },
+    {
+     "text": "$\\sup M = 1$, aber $1 \\notin M$. Also gibt es kein Maximum."
+    },
+    {
+     "text": "$\\inf M = 0 = \\min M$, denn $n = 1$ liefert die $0$."
+    },
+    {
+     "big": "Liegt das Supremum in der Menge, ist es das Maximum."
+    }
+   ]
+  },
+  {
+   "titel": "Komplexe Zahlen zwei Mal",
+   "teile": [
+    {
+     "bild": "schaltbilder/an-polardarstellung.svg",
+     "alt": "Polardarstellung"
+    },
+    {
+     "formel": "z = a + bi = r\\,e^{i\\varphi}, \\quad r = \\sqrt{a^2+b^2}"
+    },
+    {
+     "text": "Addieren geht kartesisch, Multiplizieren und Potenzieren polar."
+    }
+   ]
+  },
+  {
+   "titel": "Rechnen",
+   "teile": [
+    {
+     "formel": "(2+i)(1-3i) = 2 - 6i + i - 3i^2 = 5 - 5i"
+    },
+    {
+     "formel": "\\frac{z}{w} = \\frac{z\\,\\bar w}{|w|^2}"
+    },
+    {
+     "text": "Beim Teilen mit dem konjugierten Nenner erweitern. Dann ist der Nenner reell."
+    }
+   ]
+  },
+  {
+   "titel": "Potenzen und Wurzeln",
+   "teile": [
+    {
+     "formel": "\\big(r e^{i\\varphi}\\big)^n = r^n e^{in\\varphi}"
+    },
+    {
+     "formel": "(1+i)^8 = (\\sqrt2)^8\\, e^{i\\,2\\pi} = 16"
+    },
+    {
+     "text": "$z^n = w$ hat für $w \\ne 0$ genau $n$ Lösungen. Sie liegen als regelmäßiges $n$-Eck auf einem Kreis."
+    },
+    {
+     "formel": "z_k = \\sqrt[n]{|w|}\\; e^{\\,i\\frac{\\varphi + 2\\pi k}{n}}, \\quad k = 0, \\ldots, n-1"
+    }
+   ]
+  },
+  {
+   "typ": "falle",
+   "titel": "arctan kennt den Quadranten nicht",
+   "teile": [
+    {
+     "formel": "\\arg(-1+i) = \\tfrac{3\\pi}{4}, \\;\\text{nicht}\\; \\arctan(-1) = -\\tfrac{\\pi}{4}"
+    },
+    {
+     "big": "Erst die Zahl skizzieren, dann den Winkel ablesen."
+    },
+    {
+     "text": "Mit $\\varphi = \\pm\\arccos\\frac{a}{r}$ (Vorzeichen von $b$) bist du auf der sicheren Seite."
+    }
+   ]
+  }
+ ],
+ "fragen": [
+  {
+   "id": "f1",
+   "thema": "t1",
+   "typ": "reihenfolge",
+   "frage": "Bring die Teile eines Induktionsbeweises in die richtige Reihenfolge.",
+   "schritte": [
+    "Aussage für $n = 1$ nachrechnen",
+    "Annehmen, dass die Aussage für ein festes $n$ gilt",
+    "Linke Seite für $n + 1$ hinschreiben und auf den Fall $n$ zurückführen",
+    "Annahme einsetzen und zur rechten Seite für $n + 1$ umformen"
+   ],
+   "erklaerung": "Anfang, Annahme, Schritt. Im Schritt wird die Annahme benutzt, sonst ist es kein Induktionsbeweis."
+  },
+  {
+   "id": "f2",
+   "thema": "t1",
+   "typ": "auswahl",
+   "frage": "Du zeigst $\\sum_{k=1}^{n}(2k-1) = n^2$. Was kommt im Schritt $n \\to n+1$ zur Summe dazu?",
+   "optionen": [
+    "$2n + 1$",
+    "$2n - 1$",
+    "$2n + 3$",
+    "$n + 1$"
+   ],
+   "richtig": 0,
+   "erklaerung": "Das neue Glied ist $2(n+1) - 1 = 2n + 1$. Mit der Annahme: $n^2 + 2n + 1 = (n+1)^2$."
+  },
+  {
+   "id": "f3",
+   "thema": "t1",
+   "typ": "zahl",
+   "frage": "Wie groß ist $\\sum_{k=1}^{7}(2k-1)$?",
+   "richtig": 49,
+   "toleranz": 0,
+   "erklaerung": "$1 + 3 + 5 + 7 + 9 + 11 + 13 = 49 = 7^2$."
+  },
+  {
+   "id": "f4",
+   "thema": "t1",
+   "typ": "wahrfalsch",
+   "frage": "Beim „Alle Tiere sind Elefanten“-Beweis versagt der Induktionsschritt von $n = 1$ auf $n = 2$.",
+   "richtig": true,
+   "erklaerung": "Bei zwei Tieren überlappen „die ersten $n$“ und „die letzten $n$“ nicht. Der Schritt muss auch für das kleinste $n$ funktionieren."
+  },
+  {
+   "id": "f5",
+   "thema": "t2",
+   "typ": "auswahl",
+   "frage": "Was gilt für $M = \\{1 - \\frac1n : n \\in \\mathbb N\\}$?",
+   "optionen": [
+    "$\\sup M = 1$, kein Maximum",
+    "$\\max M = 1$",
+    "$\\sup M = 1$ und $\\inf M$ existiert nicht",
+    "$M$ ist nach oben unbeschränkt"
+   ],
+   "richtig": 0,
+   "erklaerung": "Alle Glieder sind kleiner als 1 und kommen 1 beliebig nahe. Also $\\sup M = 1 \\notin M$. Das Infimum ist $0 = \\min M$ (bei $n = 1$)."
+  },
+  {
+   "id": "f6",
+   "thema": "t2",
+   "typ": "auswahl",
+   "frage": "Welche Aussage stimmt für $M = (0, 1]$?",
+   "optionen": [
+    "$\\max M = 1$, $\\inf M = 0$, kein Minimum",
+    "$\\max M = 1$, $\\min M = 0$",
+    "kein Maximum, $\\inf M = 0$",
+    "$\\sup M = 1$, kein Maximum"
+   ],
+   "richtig": 0,
+   "erklaerung": "$1$ gehört zu $M$, ist also Maximum. $0$ ist die größte untere Schranke, gehört aber nicht dazu."
+  },
+  {
+   "id": "f7",
+   "thema": "t2",
+   "typ": "wahrfalsch",
+   "frage": "Jede nichtleere, nach oben beschränkte Teilmenge von $\\mathbb R$ hat ein Supremum in $\\mathbb R$.",
+   "richtig": true,
+   "erklaerung": "Das ist die Vollständigkeit von $\\mathbb R$. In $\\mathbb Q$ gilt das nicht: $\\{x \\in \\mathbb Q : x^2 < 2\\}$ hat dort kein Supremum."
+  },
+  {
+   "id": "f8",
+   "thema": "t2",
+   "typ": "wahrfalsch",
+   "frage": "Jede nach oben beschränkte Menge hat ein Maximum.",
+   "richtig": false,
+   "erklaerung": "Nur das Supremum existiert immer. Ein Maximum gibt es nur, wenn es in der Menge liegt, siehe $(0, 1)$."
+  },
+  {
+   "id": "f9",
+   "thema": "t3",
+   "typ": "auswahl",
+   "frage": "Wie viel ist $(2+i)(1-3i)$?",
+   "optionen": [
+    "$5 - 5i$",
+    "$-1 - 5i$",
+    "$2 - 3i$",
+    "$5 + 5i$"
+   ],
+   "richtig": 0,
+   "erklaerung": "$2 - 6i + i - 3i^2 = 2 - 5i + 3 = 5 - 5i$, denn $i^2 = -1$."
+  },
+  {
+   "id": "f10",
+   "thema": "t3",
+   "typ": "zahl",
+   "frage": "Wie groß ist $|-5 + 12i|$?",
+   "richtig": 13,
+   "toleranz": 0,
+   "erklaerung": "$\\sqrt{25 + 144} = \\sqrt{169} = 13$."
+  },
+  {
+   "id": "f11",
+   "thema": "t3",
+   "typ": "zahl",
+   "frage": "Wie groß ist $\\operatorname{Im}\\dfrac{2+3i}{1-i}$?",
+   "richtig": 2.5,
+   "toleranz": 0.001,
+   "erklaerung": "Mit $1 + i$ erweitern: $\\frac{(2+3i)(1+i)}{2} = \\frac{2 + 2i + 3i - 3}{2} = \\frac{-1 + 5i}{2}$. Imaginärteil $2{,}5$, ohne $i$."
+  },
+  {
+   "id": "f12",
+   "thema": "t3",
+   "typ": "auswahl",
+   "frage": "Welches Argument in $(-\\pi, \\pi]$ hat $z = -1 + i$?",
+   "optionen": [
+    "$\\frac{3\\pi}{4}$",
+    "$-\\frac{\\pi}{4}$",
+    "$\\frac{\\pi}{4}$",
+    "$-\\frac{3\\pi}{4}$"
+   ],
+   "richtig": 0,
+   "erklaerung": "$z$ liegt im zweiten Quadranten. $\\arctan(-1) = -\\frac\\pi4$ wäre der falsche Quadrant. Mit $\\arccos\\frac{-1}{\\sqrt2} = \\frac{3\\pi}{4}$ und $b > 0$ passt es."
+  },
+  {
+   "id": "f13",
+   "thema": "t3",
+   "typ": "zahl",
+   "frage": "Schreib $2e^{i\\pi/3}$ kartesisch. Wie groß ist der Imaginärteil? (auf 2 Nachkommastellen)",
+   "richtig": 1.732,
+   "toleranz": 0.01,
+   "erklaerung": "$2\\cos\\frac\\pi3 + 2i\\sin\\frac\\pi3 = 1 + \\sqrt3\\, i$. $\\sqrt3 \\approx 1{,}73$."
+  },
+  {
+   "id": "f14",
+   "thema": "t4",
+   "typ": "zahl",
+   "frage": "Wie viel ist $(1+i)^8$?",
+   "richtig": 16,
+   "toleranz": 0,
+   "erklaerung": "$1 + i = \\sqrt2\\, e^{i\\pi/4}$. Also $(\\sqrt2)^8 e^{i\\,2\\pi} = 16 \\cdot 1 = 16$."
+  },
+  {
+   "id": "f15",
+   "thema": "t4",
+   "typ": "zahl",
+   "frage": "Wie groß ist $\\operatorname{Im}\\big((1-i)^6\\big)$?",
+   "richtig": 8,
+   "toleranz": 0,
+   "erklaerung": "$1 - i = \\sqrt2\\, e^{-i\\pi/4}$. $(\\sqrt2)^6 = 8$, Winkel $-\\frac{6\\pi}{4} = -\\frac{3\\pi}{2}$, das entspricht $\\frac\\pi2$. Ergebnis $8i$."
+  },
+  {
+   "id": "f16",
+   "thema": "t4",
+   "typ": "zahl",
+   "frage": "Wie viele verschiedene Lösungen hat $z^5 = 1 + i$ in $\\mathbb C$?",
+   "richtig": 5,
+   "toleranz": 0,
+   "erklaerung": "$z^n = w$ mit $w \\ne 0$ hat genau $n$ Lösungen. Sie liegen als regelmäßiges Fünfeck auf dem Kreis mit Radius $\\sqrt[10]{2}$."
+  },
+  {
+   "id": "f17",
+   "thema": "t4",
+   "typ": "auswahl",
+   "frage": "Was ist die Summe aller Lösungen von $z^3 = 8$?",
+   "optionen": [
+    "$0$",
+    "$2$",
+    "$6$",
+    "$8$"
+   ],
+   "richtig": 0,
+   "erklaerung": "Die Lösungen $2,\\; 2e^{2\\pi i/3},\\; 2e^{4\\pi i/3}$ bilden ein gleichseitiges Dreieck um den Ursprung. Ihre Summe ist 0."
+  },
+  {
+   "id": "f18",
+   "thema": "t4",
+   "typ": "auswahl",
+   "frage": "Was passiert beim Multiplizieren zweier komplexer Zahlen in Polardarstellung?",
+   "optionen": [
+    "Beträge multiplizieren, Winkel addieren",
+    "Beträge addieren, Winkel multiplizieren",
+    "Beträge und Winkel multiplizieren",
+    "Beträge multiplizieren, Winkel bleiben gleich"
+   ],
+   "richtig": 0,
+   "erklaerung": "$r e^{i\\varphi} \\cdot s e^{i\\psi} = rs\\, e^{i(\\varphi + \\psi)}$. Deshalb sind Potenzen polar so einfach."
+  }
+ ]
 }

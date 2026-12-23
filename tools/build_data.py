@@ -9,7 +9,7 @@ gleichen Schema in data/bloecke/ legen und in plan.json eintragen.
 
 Aufruf:  python3 tools/build_data.py
 """
-import importlib.util, json, os, sys
+import importlib.util, json, os, re, shutil, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, 'data')
@@ -428,6 +428,11 @@ ZEITRAEUME = [
 ]
 
 
+KK = os.path.join(ROOT, '..', 'karteikarten')
+with open(os.path.join(ROOT, 'tools', 'karten.json'), encoding='utf-8') as _f:
+    KARTEN = json.load(_f)
+
+
 def load_inhalt(bid):
     path = os.path.join(ROOT, 'tools', 'inhalte', 'b_' + bid.replace('-', '_') + '.py')
     if not os.path.exists(path):
@@ -442,6 +447,8 @@ def main():
     tage = {}
     for b in B:
         tage.setdefault(b['datum'], {'datum': b['datum'], 'bloecke': []})['bloecke'].append(b['id'])
+    for t in tage.values():
+        t['bloecke'].sort(key=lambda bid: int(bid.rsplit('-', 1)[1]))
     for d, s in SAETZE.items():
         tage[d]['satz'] = s
     tage['2026-12-23']['satz'] = 'Der Start: die erste Altklausur.'
@@ -478,6 +485,19 @@ def main():
             for k in ('zfLinks',):
                 if hasattr(m, k.upper()):
                     b[k] = getattr(m, k.upper())
+        # Karten-Verweise (deck, term) in {term, def} auflösen
+        for t in b['themen']:
+            if t.get('karten'):
+                res = []
+                for deck, term in t['karten']:
+                    hits = [c for c in KARTEN.get(deck, []) if c['term'] == term]
+                    if not hits:
+                        problems.append(f"{b['id']} {t['id']}: Karte nicht gefunden: {deck} / {term}"); continue
+                    c = next((h for h in hits if not h.get('img')), hits[0])
+                    k = {'term': c['term'], 'def': c.get('def', '')}
+                    if c.get('img'): k['img'] = c['img']
+                    res.append(k)
+                t['karten'] = res
         # Prüfungen
         tids = {t['id'] for t in b['themen']}
         seen = set()
@@ -487,8 +507,21 @@ def main():
             if q['thema'] not in tids: problems.append(f"{b['id']} {q['id']}: unbekanntes Thema {q['thema']}")
             if q['typ'] == 'auswahl' and not (0 <= q['richtig'] < len(q['optionen'])): problems.append(f"{b['id']} {q['id']}: richtig außerhalb")
             if q['typ'] not in ('auswahl', 'wahrfalsch', 'zahl', 'reihenfolge'): problems.append(f"{b['id']} {q['id']}: Typ {q['typ']}")
+            if q['typ'] == 'wahrfalsch' and not isinstance(q['richtig'], bool): problems.append(f"{b['id']} {q['id']}: wahrfalsch braucht bool")
+            if q['typ'] == 'zahl' and not isinstance(q['richtig'], (int, float)): problems.append(f"{b['id']} {q['id']}: zahl braucht Zahl")
+            if q['typ'] == 'reihenfolge' and len(q.get('schritte', [])) < 3: problems.append(f"{b['id']} {q['id']}: zu wenige Schritte")
             if not q.get('erklaerung'): problems.append(f"{b['id']} {q['id']}: keine Erklärung")
         if b.get('fragen') and len(b['fragen']) < 12: problems.append(f"{b['id']}: nur {len(b['fragen'])} Fragen")
+        # Bilder: aus dem Karteikarten-Repo kopieren, wenn sie fehlen
+        blob = json.dumps(b, ensure_ascii=False)
+        for img in sorted(set(re.findall(r'schaltbilder/[\w.-]+\.svg', blob))):
+            dst = os.path.join(ROOT, img)
+            if not os.path.exists(dst):
+                src = os.path.join(KK, img)
+                if os.path.exists(src):
+                    os.makedirs(os.path.dirname(dst), exist_ok=True); shutil.copy(src, dst)
+                else:
+                    problems.append(f"{b['id']}: Bild fehlt: {img}")
         with open(os.path.join(OUT, 'bloecke', b['id'] + '.json'), 'w', encoding='utf-8') as f:
             json.dump(b, f, ensure_ascii=False, indent=1)
 

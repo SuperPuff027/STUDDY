@@ -41,11 +41,16 @@
     return parts.map((p, i) => i % 2 ? '<pre><code>' + esc(p.replace(/^\w*\n/, '')) + '</code></pre>' : richPlain(p)).join('');
   }
   function richPlain(src) {
+    const kind = l => /^\s*[-•]\s+/.test(l) ? 'ul' : /^\s*\d+[.)]\s+/.test(l) ? 'ol' : 'p';
     return src.trim().split(/\n\s*\n/).filter(Boolean).map(b => {
-      const lines = b.split('\n');
-      if (lines.every(l => /^\s*[-•]\s+/.test(l))) return '<ul>' + lines.map(l => '<li>' + fmt(l.replace(/^\s*[-•]\s+/, '')) + '</li>').join('') + '</ul>';
-      if (lines.every(l => /^\s*\d+[.)]\s+/.test(l))) return '<ol>' + lines.map(l => '<li>' + fmt(l.replace(/^\s*\d+[.)]\s+/, '')) + '</li>').join('') + '</ol>';
-      return '<p>' + lines.map(fmt).join('<br>') + '</p>';
+      // Zeilen in Gruppen gleicher Art (Absatz, Aufzählung, Nummerierung) teilen
+      const groups = [];
+      for (const l of b.split('\n')) {
+        const k = kind(l), g = groups[groups.length - 1];
+        if (g && g.k === k) g.lines.push(l); else groups.push({ k, lines: [l] });
+      }
+      return groups.map(g => g.k === 'p' ? '<p>' + g.lines.map(fmt).join('<br>') + '</p>'
+        : `<${g.k}>` + g.lines.map(l => '<li>' + fmt(l.replace(/^\s*(?:[-•]|\d+[.)])\s+/, '')) + '</li>').join('') + `</${g.k}>`).join('');
     }).join('');
   }
   // Formeln brechen nie um. Zu breite Formeln werden verkleinert (bis 60 %), danach notfalls quer scrollbar.
@@ -336,7 +341,7 @@
           ${t.lernziel ? `<div class="k">Lernziel</div><p>${fmt(t.lernziel)}</p>` : ''}
           ${t.skript ? `<div class="k">Skript</div><p>${fmt(t.skript)}</p>` : ''}
           ${t.zusammenfassung || (t.zfLinks || []).length ? `<div class="k">Zusammenfassung</div>${t.zusammenfassung ? `<a class="zflink" href="#kz/${esc(b.id)}/${esc(t.id)}">Kurz-Zusammenfassung ${ICON.go}</a><br>` : ''}${(t.zfLinks || []).map(zfLink).join('<br>')}` : ''}
-          ${(t.karten || []).length ? `<div class="k">Karten zum Antippen</div><div class="cards">${t.karten.map(k => `<button class="kk" data-flip><div class="q">${fmt(k.term)}</div><div class="hint">Antippen zum Umdrehen</div><div class="a rich">${rich(k.def)}</div></button>`).join('')}</div>` : ''}
+          ${(t.karten || []).length ? `<div class="k">Karten zum Antippen</div><div class="cards">${t.karten.map(k => `<button class="kk" data-flip><div class="q">${fmt(k.term)}</div><div class="hint">Antippen zum Umdrehen</div><div class="a rich">${rich(k.def)}${k.img ? `<img src="${esc(k.img)}" alt="" style="display:block;max-width:100%;margin:6px auto 0;background:#fff;border-radius:8px">` : ''}</div></button>`).join('')}</div>` : ''}
           ${t.kartenSet ? `<div class="k">Lernset</div><p>${fmt(t.kartenSet)} in der <a href="https://superpuff027.github.io/karteikarten/" target="_blank" rel="noopener">Karteikarten-App</a></p>` : ''}
         </div>
       </div>`).join('')}</div>${b.karten ? `<p class="note">Karten: ${fmt(b.karten)} in der <a href="https://superpuff027.github.io/karteikarten/" target="_blank" rel="noopener">Karteikarten-App</a>.</p>` : ''}`;
@@ -521,6 +526,7 @@
         <div class="qhead"><div class="bar"><i style="width:${Math.round(i / list.length * 100)}%"></i></div><span class="cnt">${i + 1} / ${list.length}</span>${timerHtml()}</div>`;
     }
     function render() {
+      document.body.dataset.q = list[i] ? list[i].id : "";
       const q = list[i];
       const th = (b.themen || []).find(t => t.id === q.thema);
       let input = '';
