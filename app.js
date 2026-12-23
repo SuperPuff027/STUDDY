@@ -214,6 +214,7 @@
     else if (a === 'zf') renderZfList();
     else if (a === 'kz' && blocks[b]) renderShort(blocks[b]);
     else if (a === 'set') renderSettings();
+    else if (a === 'prog') renderPrognose();
     else renderToday();
     if (!c) scrollTo(0, 0);
     refit();
@@ -284,7 +285,7 @@
       ${towerHtml()}
       <div class="tabs" role="tablist"><button role="tab" class="${menuTab === 'vor' ? 'on' : ''}" data-tab="vor">Vor mir</button><button role="tab" class="${menuTab === 'hinter' ? 'on' : ''}" data-tab="hinter">Hinter mir</button></div>
       <div id="daylist">${menuTab === 'vor' ? listAhead() : listBehind()}</div>
-      <div class="links"><button data-go="#zf">Zusammenfassungen</button><button data-go="#set">Einstellungen</button><button data-go="#set/daten">Daten sichern</button></div>
+      <div class="links"><button data-go="#zf">Zusammenfassungen</button><button data-go="#prog">Prognose</button><button data-go="#set">Einstellungen</button><button data-go="#set/daten">Daten sichern</button></div>
     </div></div>`);
   }
   function towerHtml() {
@@ -350,6 +351,7 @@
         <h1>${fmt(b.titel)}</h1><p>${fmt(b.beschreibung)}</p><div class="bar"><i style="width:${Math.round(p * 100)}%"></i></div></div>
       ${!hasFolien && !hasFragen && (b.themen || []).length ? '<p class="note">Folien, Kurz-Zusammenfassung und Fragen für diesen Block kommen noch. Themen und Aufgaben stehen schon.</p>' : ''}
       ${steps.length ? `<div class="steps">${steps.map((x, i) => x.replace('§', i + 1)).join('')}</div>` : ''}
+      ${progLink(b)}
       ${b.ablauf ? `<p class="note">${fmt(b.ablauf)}</p>` : ''}
       ${themenHtml(b)}
       ${aufgabenHtml(b)}
@@ -743,6 +745,41 @@
   const themeLink = (b, t) => t.zusammenfassung ? `<a href="#kz/${esc(b.id)}/${esc(t.id)}">${fmt(t.titel)}</a>` : `<b>${fmt(t.titel)}</b>`;
 
   /* ---------- Zusammenfassungen ---------- */
+  /* ---------- Prognose ---------- */
+  let prog = null;
+  function loadProg() {
+    if (prog) return Promise.resolve(prog);
+    return fetch('data/prognose.json').then(r => { if (!r.ok) throw new Error(r.status); return r.json(); }).then(d => (prog = d));
+  }
+  function progLink(b) {
+    if (!prog) { loadProg().then(() => { if (location.hash.startsWith('#b/' + b.id)) { const el = $('#proglink'); if (el) el.outerHTML = progLink(b); } }).catch(() => {}); return '<div id="proglink"></div>'; }
+    const hits = [];
+    for (const f of prog.faecher) for (const a of f.aufgaben) if (a.block === b.id) hits.push({ f, a });
+    if (!hits.length) return '';
+    return `<button class="next" data-go="#prog" style="display:block;width:100%;text-align:left;margin-top:14px"><div class="k">Prognose</div>${hits.map(({ f, a }) => `<div style="margin-top:6px"><b>${fmt(a.titel)}</b>: im Schnitt ${String(a.schnitt).replace('.', ',')} Punkte, ${a.anteil} % der Klausur. Sicherster Aufgabentyp: ${fmt(a.typen[0].text)} (${a.typen[0].k} von ${f.n}).</div>`).join('')}</button>`;
+  }
+  function renderPrognose() {
+    app.innerHTML = topbar(backBtn('#menu'), 'Prognose', menuBtn) + '<p class="note" style="text-align:center;margin-top:30px">Lädt …</p>';
+    loadProg().then(d => {
+      if (!location.hash.startsWith('#prog')) return;
+      const bar = p => `<span class="pbar"><i style="width:${p}%"></i></span>`;
+      let html = topbar(backBtn('#menu'), 'Prognose', menuBtn);
+      for (const f of d.faecher) {
+        const uncovered = f.aufgaben.filter(a => !a.block);
+        html += `<div class="hero fade-in" style="${fc(f.fach)}"><div class="k">${sym(f.fach)}${esc(fach(f.fach).name)}</div><h1>Was kommt dran?</h1><p>Ausgewertet: ${esc(f.quelle)}. Gesamtpunkte: ${f.gesamt.join(', ')}.</p></div>`;
+        if (uncovered.length) html += `<div class="box" style="background:#FFF1C9;margin-top:12px"><p><b>Lücke im Plan:</b> ${uncovered.map(a => `${fmt(a.titel)} (${a.anteil} %)`).join(', ')} ${uncovered.length === 1 ? 'hat' : 'haben'} bis zum 6.1. keinen eigenen Block. Zusammen sind das ${uncovered.reduce((x, a) => x + a.anteil, 0)} % der Punkte.</p></div>`;
+        html += `<div class="sec">Punkte pro Aufgabe</div><div class="list prog">${f.aufgaben.map(a => `<div class="prow"><div class="pt"><b>${fmt(a.titel)}</b><span>${String(a.schnitt).replace('.', ',')} P · ${a.anteil} %</span></div>${bar(Math.min(100, a.anteil * 3))}<div class="pk">${a.punkte.map((x, i) => `<span title="${esc(f.klausuren[i])}">${x || '–'}</span>`).join('')}</div></div>`).join('')}</div>`;
+        for (const a of f.aufgaben) {
+          html += `<div class="sec">${fmt(a.titel)}${a.block && blocks[a.block] ? ` · <a href="#b/${esc(a.block)}">Block ${esc(shortDate(blocks[a.block].datum))}</a>` : ''}</div><div class="list prog">${a.typen.map(t => `<div class="prow"><div class="pt"><span>${fmt(t.text)}</span><b>${t.p} %</b></div>${bar(t.p)}<div class="pin">${f.klausuren.map((k, i) => `<span class="${t.in.includes(i + 1) ? 'on' : ''}">${esc(k)}</span>`).join('')}${t.pkt ? `<em>${esc(t.pkt)} P</em>` : ''}</div></div>`).join('')}</div>`;
+        }
+        html += `<p class="note">${fmt(f.hinweis)}</p>`;
+      }
+      html += `<div class="sec">So ist gerechnet</div><div class="list" style="padding:16px"><div class="rich">${rich(d.methode)}</div></div>`;
+      html += `<div class="sec">Noch keine Prognose</div><div class="list">${d.fehlt.map(x => `<div class="prow"><div class="pt"><b>${esc(fach(x.fach).name)}</b></div><p style="margin:4px 0 0">${fmt(x.text)}${x.brauche ? ` Für eine Prognose brauche ich ${esc(x.brauche)}.` : ''}</p></div>`).join('')}</div>`;
+      app.innerHTML = html; refit();
+    }).catch(() => { app.innerHTML = topbar(backBtn('#menu'), 'Prognose', menuBtn) + '<div class="calm"><h2>Nicht geladen</h2><p>Öffne STUDDY einmal mit Internet.</p></div>'; });
+  }
+
   function renderZfList() {
     const order = Object.keys(plan.faecher);
     let html = topbar(backBtn('#menu'), 'Zusammenfassungen', menuBtn);

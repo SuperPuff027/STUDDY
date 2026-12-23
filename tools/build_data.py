@@ -532,6 +532,30 @@ def main():
     }
     with open(os.path.join(OUT, 'plan.json'), 'w', encoding='utf-8') as f:
         json.dump(plan, f, ensure_ascii=False, indent=1)
+    # Prognose
+    import importlib
+    sys.path.insert(0, os.path.join(ROOT, 'tools'))
+    pg = importlib.import_module('prognose')
+    faecher = []
+    for F in [pg.CT]:
+        n = len(F['klausuren'])
+        auf = []
+        for a in F['aufgaben']:
+            if a.get('block') and a['block'] not in byid: problems.append(f"Prognose: Block {a['block']} unbekannt")
+            typen = []
+            for t in a['typen']:
+                if not set(t['in']) <= set(range(1, n + 1)): problems.append(f"Prognose: {t['text']} – Klausurnummer außerhalb")
+                k = len(t['in'])
+                typen.append(dict(t, k=k, p=round((k + 1) / (n + 2) * 100)))
+            typen.sort(key=lambda t: -t['k'])
+            auf.append(dict(a, typen=typen, schnitt=round(sum(a['punkte']) / n, 1), anteil=None))
+        summe = [sum(a['punkte'][i] for a in F['aufgaben']) for i in range(n)]
+        for a in auf:
+            a['anteil'] = round(sum(a['punkte']) / sum(summe) * 100)
+        auf.sort(key=lambda a: -a['schnitt'])
+        faecher.append({'fach': F['fach'], 'quelle': F['quelle'], 'hinweis': F['hinweis'], 'klausuren': F['klausuren'], 'n': n, 'gesamt': summe, 'aufgaben': auf})
+    with open(os.path.join(OUT, 'prognose.json'), 'w', encoding='utf-8') as f:
+        json.dump({'methode': pg.METHODE, 'faecher': faecher, 'fehlt': pg.FEHLT}, f, ensure_ascii=False, indent=1)
     n = sum(1 for b in B if b['id'] != '2026-12-23-1')
     print(f'{len(B)} Einträge ({n} Lernblöcke), {sum(len(b.get("fragen", [])) for b in B)} Fragen')
     if problems:
