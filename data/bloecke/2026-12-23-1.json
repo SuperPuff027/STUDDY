@@ -27,7 +27,25 @@
    "id": "a3",
    "art": "altklausur",
    "stufe": "kern",
-   "text": "WS 18/19, Rest ab Aufgabe 2 f"
+   "text": "WS 18/19, Aufgabe 2 f bis j (Tableaugleichungen, Rest)"
+  },
+  {
+   "id": "a4",
+   "art": "altklausur",
+   "stufe": "kern",
+   "text": "WS 18/19, Aufgabe 3: Newton-Raphson-Verfahren (26 Punkte)"
+  },
+  {
+   "id": "a5",
+   "art": "altklausur",
+   "stufe": "kern",
+   "text": "WS 18/19, Aufgabe 4: Nichtlineare Induktivität (11 Punkte)"
+  },
+  {
+   "id": "a6",
+   "art": "altklausur",
+   "stufe": "kern",
+   "text": "WS 18/19, Aufgabe 5: Komplexe Wechselstromrechnung (12 Punkte)"
   }
  ]
 }

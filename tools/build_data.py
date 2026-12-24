@@ -78,7 +78,10 @@ block('2026-12-23', 1, 'schaltungstheorie', 'Altklausur Schaltungstheorie WS 18/
       'Die erste Altklausur: gerechnet bis Aufgabe 2 e, der Rest ist noch offen.', [], [
           au('a1', 'altklausur', 'WS 18/19, Aufgabe 1', erledigt=True),
           au('a2', 'altklausur', 'WS 18/19, Aufgabe 2 a bis e', erledigt=True),
-          au('a3', 'altklausur', 'WS 18/19, Rest ab Aufgabe 2 f'),
+          au('a3', 'altklausur', 'WS 18/19, Aufgabe 2 f bis j (Tableaugleichungen, Rest)'),
+          au('a4', 'altklausur', 'WS 18/19, Aufgabe 3: Newton-Raphson-Verfahren (26 Punkte)'),
+          au('a5', 'altklausur', 'WS 18/19, Aufgabe 4: Nichtlineare Induktivität (11 Punkte)'),
+          au('a6', 'altklausur', 'WS 18/19, Aufgabe 5: Komplexe Wechselstromrechnung (12 Punkte)'),
       ])
 
 # ---------------------------------------------------------------- Schaltungstheorie
@@ -537,23 +540,43 @@ def main():
     sys.path.insert(0, os.path.join(ROOT, 'tools'))
     pg = importlib.import_module('prognose')
     faecher = []
-    for F in [pg.CT]:
+    lap = lambda k, n: round((k + 1) / (n + 2) * 100)
+    for F in [pg.CT, pg.ST, pg.DT]:
         n = len(F['klausuren'])
+        fe = F.get('fenster')
         auf = []
         for a in F['aufgaben']:
-            if a.get('block') and a['block'] not in byid: problems.append(f"Prognose: Block {a['block']} unbekannt")
+            if len(a['punkte']) != n: problems.append(f"Prognose: {a['titel']} – {len(a['punkte'])} Punktwerte statt {n}")
+            bl = a['block'] if isinstance(a.get('block'), list) else ([a['block']] if a.get('block') else [])
+            for b in bl:
+                if b not in byid: problems.append(f"Prognose: Block {b} unbekannt")
             typen = []
             for t in a['typen']:
                 if not set(t['in']) <= set(range(1, n + 1)): problems.append(f"Prognose: {t['text']} – Klausurnummer außerhalb")
                 k = len(t['in'])
-                typen.append(dict(t, k=k, p=round((k + 1) / (n + 2) * 100)))
+                x = dict(t, k=k, p=lap(k, n))
+                if fe:
+                    nf = n - fe['ab'] + 1; kf = sum(1 for i in t['in'] if i >= fe['ab'])
+                    x.update(kf=kf, nf=nf, pf=lap(kf, nf))
+                typen.append(x)
             typen.sort(key=lambda t: -t['k'])
-            auf.append(dict(a, typen=typen, schnitt=round(sum(a['punkte']) / n, 1), anteil=None))
+            auf.append(dict(a, block=bl or None, typen=typen, schnitt=round(sum(a['punkte']) / n, 1), anteil=None))
         summe = [sum(a['punkte'][i] for a in F['aufgaben']) for i in range(n)]
         for a in auf:
             a['anteil'] = round(sum(a['punkte']) / sum(summe) * 100)
         auf.sort(key=lambda a: -a['schnitt'])
-        faecher.append({'fach': F['fach'], 'quelle': F['quelle'], 'hinweis': F['hinweis'], 'klausuren': F['klausuren'], 'n': n, 'gesamt': summe, 'aufgaben': auf})
+        e = {'fach': F['fach'], 'quelle': F['quelle'], 'hinweis': F['hinweis'], 'klausuren': F['klausuren'], 'n': n, 'gesamt': summe, 'aufgaben': auf}
+        if fe: e['fenster'] = fe['text']
+        if F.get('langzeit'):
+            L = F['langzeit']; N = L['n']; nn = N - L['neu'] + 1
+            th = []
+            for t in L['themen']:
+                if not set(t['in']) <= set(range(1, N + 1)): problems.append(f"Prognose: {t['text']} – Klausurnummer außerhalb")
+                k = len(t['in']); kn = sum(1 for i in t['in'] if i >= L['neu'])
+                th.append(dict(text=t['text'], k=k, p=lap(k, N), kn=kn, nn=nn))
+            th.sort(key=lambda t: -t['k'])
+            e['langzeit'] = {'text': L['text'], 'n': N, 'themen': th}
+        faecher.append(e)
     with open(os.path.join(OUT, 'prognose.json'), 'w', encoding='utf-8') as f:
         json.dump({'methode': pg.METHODE, 'faecher': faecher, 'fehlt': pg.FEHLT}, f, ensure_ascii=False, indent=1)
     n = sum(1 for b in B if b['id'] != '2026-12-23-1')

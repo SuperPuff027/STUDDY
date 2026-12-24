@@ -30,7 +30,9 @@
       28,
       34
      ],
-     "block": "2027-01-02-1",
+     "block": [
+      "2027-01-02-1"
+     ],
      "typen": [
       {
        "text": "Assembler- und Loaderbefehle: LOC, Datenworte anlegen, Namensraum (PREFIX), IS",
@@ -121,7 +123,9 @@
       25,
       25
      ],
-     "block": "2026-12-27-2",
+     "block": [
+      "2026-12-27-2"
+     ],
      "typen": [
       {
        "text": "Moore-Automat erweitern, der einen gegebenen Datenpfad steuert",
@@ -286,7 +290,9 @@
       9,
       9
      ],
-     "block": "2027-01-02-1",
+     "block": [
+      "2027-01-02-1"
+     ],
      "typen": [
       {
        "text": "Speicherinhalt (Steuerwörter) binär für eine Formel eintragen, z. B. $3a - b$",
@@ -376,7 +382,9 @@
       5,
       5
      ],
-     "block": "2026-12-27-2",
+     "block": [
+      "2026-12-27-2"
+     ],
      "typen": [
       {
        "text": "IEEE 754 kodieren oder dekodieren (32 oder 64 Bit)",
@@ -511,7 +519,9 @@
       0,
       0
      ],
-     "block": "2027-01-02-1",
+     "block": [
+      "2027-01-02-1"
+     ],
      "typen": [
       {
        "text": "Load/Store, Register-Register, Ein-/Zwei-/Dreiadressmaschine, CISC gegen RISC",
@@ -528,19 +538,1628 @@
      "anteil": 1
     }
    ]
-  }
- ],
- "fehlt": [
+  },
   {
    "fach": "schaltungstheorie",
-   "text": "Die 16 Altklausuren mit Lösungen liegen mir nicht vor. Bekannt ist nur aus deinem Plan: Analyseverfahren kam in allen 16 vor.",
-   "brauche": "die 16 Altklausuren (PDF)"
+   "quelle": "16 Altklausuren WS 18/19 bis WS 25/26, jeweils Klausur und Wiederholung (W)",
+   "hinweis": "Aufgabentypen zähle ich in der ganzen Klausur, auch wenn sie nur als Kurzfrage vorkommen. Die Punkte pro Aufgabe zählen nur die Hauptaufgaben. Kurzfragen gibt es seit WS 21/22. Seit WS 24/25 hat die Klausur 75 statt 90 Punkte. WS 19/20 W hatte zusätzlich 1 Punkt „Verhaltenskodex“, der hier fehlt. Die Zuordnung „Zweitor mit nichtlinearem Element“ (21/22) und „Nicht-lineares Zweitor“ (24/25) zu Zweitore ist meine Entscheidung; beide enthalten auch Linearisierung.",
+   "klausuren": [
+    "18/19",
+    "18/19 W",
+    "19/20",
+    "19/20 W",
+    "20/21",
+    "20/21 W",
+    "21/22",
+    "21/22 W",
+    "22/23",
+    "22/23 W",
+    "23/24",
+    "23/24 W",
+    "24/25",
+    "24/25 W",
+    "25/26",
+    "25/26 W"
+   ],
+   "n": 16,
+   "gesamt": [
+    90,
+    90,
+    90,
+    79,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    90,
+    75,
+    75,
+    75,
+    75
+   ],
+   "aufgaben": [
+    {
+     "titel": "Analyseverfahren: Netzwerkgraph, KCL/KVL, Tableau, reduzierte KSA",
+     "punkte": [
+      25,
+      31,
+      18,
+      12,
+      37,
+      22,
+      19,
+      20,
+      18,
+      15,
+      18,
+      20,
+      15,
+      15,
+      15,
+      12
+     ],
+     "block": [
+      "2027-01-02-2",
+      "2027-01-04-1"
+     ],
+     "typen": [
+      {
+       "text": "Knoteninzidenzmatrix $A$ oder Maschenmatrix $B$ aufstellen (KCL, KVL in Nullraum- oder Bildraumdarstellung)",
+       "in": [
+        1,
+        2,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+       ],
+       "k": 14,
+       "p": 83,
+       "kf": 8,
+       "nf": 8,
+       "pf": 90
+      },
+      {
+       "text": "Schaltung für die reduzierte Knotenspannungsanalyse vorbereiten und Gleichungssystem aufstellen",
+       "in": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+       ],
+       "k": 14,
+       "p": 83,
+       "kf": 7,
+       "nf": 8,
+       "pf": 80
+      },
+      {
+       "text": "Netzwerkgraph zeichnen, Knoten $n$ und Zweige $b$ zählen oder Schaltung aus dem Graphen zeichnen",
+       "in": [
+        1,
+        2,
+        4,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        16
+       ],
+       "k": 13,
+       "p": 78,
+       "kf": 7,
+       "nf": 8,
+       "pf": 80
+      },
+      {
+       "text": "Nullor, Nullator oder Norator berücksichtigen (meist in der KSA)",
+       "in": [
+        2,
+        4,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        15
+       ],
+       "k": 10,
+       "p": 61,
+       "kf": 6,
+       "nf": 8,
+       "pf": 70
+      },
+      {
+       "text": "Baumkonzept: Baum wählen, KCL/KVL zum Baum, Zusammenhang von $A$ und $B$",
+       "in": [
+        1,
+        5,
+        7,
+        10,
+        11,
+        12,
+        15,
+        16
+       ],
+       "k": 8,
+       "p": 50,
+       "kf": 5,
+       "nf": 8,
+       "pf": 60
+      },
+      {
+       "text": "Superpositionsprinzip anwenden oder begründen",
+       "in": [
+        1,
+        3,
+        5,
+        11
+       ],
+       "k": 4,
+       "p": 28,
+       "kf": 1,
+       "nf": 8,
+       "pf": 20
+      },
+      {
+       "text": "Prüfen, ob ein Strom- oder Spannungsvektor ein Betriebspunkt ist",
+       "in": [
+        8,
+        11
+       ],
+       "k": 2,
+       "p": 17,
+       "kf": 1,
+       "nf": 8,
+       "pf": 20
+      }
+     ],
+     "schnitt": 19.5,
+     "anteil": 23
+    },
+    {
+     "titel": "Zweitore und Mehrtore",
+     "punkte": [
+      16,
+      18,
+      22,
+      21,
+      29,
+      42,
+      24,
+      19,
+      22,
+      14,
+      14,
+      11,
+      14,
+      12,
+      13,
+      11
+     ],
+     "block": [
+      "2026-12-27-1"
+     ],
+     "typen": [
+      {
+       "text": "Zweitorbeschreibung aufstellen ($R$, $G$, $H$, $H'$ oder $A$)",
+       "in": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+       ],
+       "k": 16,
+       "p": 94,
+       "kf": 8,
+       "nf": 8,
+       "pf": 90
+      },
+      {
+       "text": "Eigenschaft begründen: verlustlos, quellenfrei, passiv oder aktiv",
+       "in": [
+        1,
+        2,
+        3,
+        7,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+       ],
+       "k": 12,
+       "p": 72,
+       "kf": 8,
+       "nf": 8,
+       "pf": 90
+      },
+      {
+       "text": "Reziprozität prüfen oder Bedingung dafür angeben",
+       "in": [
+        1,
+        5,
+        7,
+        8,
+        9,
+        11,
+        12,
+        14,
+        15,
+        16
+       ],
+       "k": 10,
+       "p": 61,
+       "kf": 6,
+       "nf": 8,
+       "pf": 70
+      },
+      {
+       "text": "Spezielles Zwei- oder Mehrtor oder Eintorverhalten erkennen (Gyrator, Zirkulator, Übertrager, Nullor …)",
+       "in": [
+        6,
+        8,
+        10,
+        11,
+        13,
+        14,
+        15
+       ],
+       "k": 7,
+       "p": 44,
+       "kf": 5,
+       "nf": 8,
+       "pf": 60
+      },
+      {
+       "text": "Parametrische Beschreibung oder Messungen dafür",
+       "in": [
+        2,
+        3,
+        8,
+        11,
+        12,
+        15
+       ],
+       "k": 6,
+       "p": 39,
+       "kf": 3,
+       "nf": 8,
+       "pf": 40
+      },
+      {
+       "text": "Zusammenschaltung: Art der Verschaltung, Gesamtmatrix",
+       "in": [
+        8,
+        11,
+        13
+       ],
+       "k": 3,
+       "p": 22,
+       "kf": 2,
+       "nf": 8,
+       "pf": 30
+      },
+      {
+       "text": "Umkehrbarkeit prüfen",
+       "in": [
+        8,
+        11,
+        14
+       ],
+       "k": 3,
+       "p": 22,
+       "kf": 2,
+       "nf": 8,
+       "pf": 30
+      }
+     ],
+     "schnitt": 18.9,
+     "anteil": 22
+    },
+    {
+     "titel": "Komplexe Wechselstromrechnung",
+     "punkte": [
+      12,
+      12,
+      14,
+      19,
+      13,
+      12,
+      12,
+      12,
+      12,
+      14,
+      14,
+      17,
+      11,
+      0,
+      10,
+      12
+     ],
+     "block": null,
+     "typen": [
+      {
+       "text": "Zeiger aufstellen und über die Bauteile umrechnen",
+       "in": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        15,
+        16
+       ],
+       "k": 15,
+       "p": 89,
+       "kf": 7,
+       "nf": 8,
+       "pf": 80
+      },
+      {
+       "text": "Steady-State-Antwort im Zeitbereich angeben",
+       "in": [
+        1,
+        2,
+        3,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        15,
+        16
+       ],
+       "k": 13,
+       "p": 78,
+       "kf": 7,
+       "nf": 8,
+       "pf": 80
+      },
+      {
+       "text": "Komplexe Leistung, Wirk- und Blindleistung",
+       "in": [
+        2,
+        4,
+        5,
+        7,
+        8,
+        10,
+        11,
+        12,
+        15
+       ],
+       "k": 9,
+       "p": 56,
+       "kf": 4,
+       "nf": 8,
+       "pf": 50
+      },
+      {
+       "text": "Zwei Quellen mit verschiedenen Kreisfrequenzen überlagern",
+       "in": [
+        3,
+        9,
+        11,
+        16
+       ],
+       "k": 4,
+       "p": 28,
+       "kf": 3,
+       "nf": 8,
+       "pf": 40
+      }
+     ],
+     "schnitt": 12.2,
+     "anteil": 14
+    },
+    {
+     "titel": "Reaktanzen: nichtlineare $L$ und $C$, Memristor, reaktive Zweitore",
+     "punkte": [
+      11,
+      0,
+      13,
+      0,
+      0,
+      14,
+      0,
+      11,
+      16,
+      16,
+      11,
+      0,
+      0,
+      15,
+      0,
+      15
+     ],
+     "block": null,
+     "typen": [
+      {
+       "text": "Arbeit oder Energie berechnen",
+       "in": [
+        1,
+        3,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+       ],
+       "k": 10,
+       "p": 61,
+       "kf": 5,
+       "nf": 8,
+       "pf": 60
+      },
+      {
+       "text": "Eigenschaft bestimmen: kapazitiv, induktiv, memristiv, ladungs- oder flussgesteuert",
+       "in": [
+        3,
+        6,
+        7,
+        8,
+        11,
+        12,
+        14,
+        16
+       ],
+       "k": 8,
+       "p": 50,
+       "kf": 4,
+       "nf": 8,
+       "pf": 50
+      },
+      {
+       "text": "Zeitverlauf von Ladung, Fluss, Strom oder Spannung bestimmen",
+       "in": [
+        3,
+        6,
+        8,
+        9,
+        10,
+        11
+       ],
+       "k": 6,
+       "p": 39,
+       "kf": 3,
+       "nf": 8,
+       "pf": 40
+      },
+      {
+       "text": "Reaktives Zweitor beschreiben (Fluss oder Ladung statt Strom und Spannung)",
+       "in": [
+        14,
+        16
+       ],
+       "k": 2,
+       "p": 17,
+       "kf": 2,
+       "nf": 8,
+       "pf": 30
+      }
+     ],
+     "schnitt": 7.6,
+     "anteil": 9
+    },
+    {
+     "titel": "Eintore, Zweipolersatzschaltung, Kennlinien",
+     "punkte": [
+      0,
+      29,
+      23,
+      0,
+      0,
+      0,
+      18,
+      8,
+      0,
+      0,
+      0,
+      0,
+      27,
+      11,
+      0,
+      0
+     ],
+     "block": null,
+     "typen": [
+      {
+       "text": "Dualwandlung: duales Eintor oder Netzwerk zeichnen",
+       "in": [
+        1,
+        2,
+        3,
+        5,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        16
+       ],
+       "k": 12,
+       "p": 72,
+       "kf": 6,
+       "nf": 8,
+       "pf": 70
+      },
+      {
+       "text": "Zweipolersatzschaltung: Leerlaufspannung, Kurzschlussstrom, Innenwiderstand, Thévenin oder Norton",
+       "in": [
+        1,
+        2,
+        3,
+        5,
+        7,
+        8,
+        9,
+        11,
+        12,
+        14,
+        16
+       ],
+       "k": 11,
+       "p": 67,
+       "kf": 5,
+       "nf": 8,
+       "pf": 60
+      },
+      {
+       "text": "Kennlinie graphisch: Kennlinienaddition, Diodenkennlinie, Quellkennlinie eintragen",
+       "in": [
+        1,
+        2,
+        3,
+        7,
+        8,
+        11,
+        13,
+        14,
+        15,
+        16
+       ],
+       "k": 10,
+       "p": 61,
+       "kf": 5,
+       "nf": 8,
+       "pf": 60
+      }
+     ],
+     "schnitt": 7.2,
+     "anteil": 8
+    },
+    {
+     "titel": "Kurzfragen",
+     "punkte": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      9,
+      8,
+      14,
+      18,
+      17,
+      15,
+      8,
+      8,
+      9,
+      10
+     ],
+     "block": null,
+     "typen": [
+      {
+       "text": "Eigene Aufgabe mit Ankreuz- und Kurzrechenfragen, Themen gemischt",
+       "in": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+       ],
+       "k": 10,
+       "p": 61,
+       "kf": 8,
+       "nf": 8,
+       "pf": 90
+      }
+     ],
+     "schnitt": 7.2,
+     "anteil": 8
+    },
+    {
+     "titel": "Arbeitspunkt, Linearisierung, Newton-Raphson",
+     "punkte": [
+      26,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      16,
+      16,
+      0,
+      14,
+      15,
+      15
+     ],
+     "block": [
+      "2026-12-28-2"
+     ],
+     "typen": [
+      {
+       "text": "Nichtlineares Element im Arbeitspunkt linearisieren",
+       "in": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+       ],
+       "k": 16,
+       "p": 94,
+       "kf": 8,
+       "nf": 8,
+       "pf": 90
+      },
+      {
+       "text": "Arbeitspunkt bestimmen, graphisch oder rechnerisch",
+       "in": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        13,
+        14,
+        15,
+        16
+       ],
+       "k": 15,
+       "p": 89,
+       "kf": 7,
+       "nf": 8,
+       "pf": 80
+      },
+      {
+       "text": "Kleinsignal-Ersatzschaltbild zeichnen",
+       "in": [
+        4,
+        7,
+        8,
+        9,
+        13,
+        14,
+        16
+       ],
+       "k": 7,
+       "p": 44,
+       "kf": 4,
+       "nf": 8,
+       "pf": 50
+      },
+      {
+       "text": "Newton-Raphson: Jacobimatrix, ein Iterationsschritt",
+       "in": [
+        1,
+        4,
+        11,
+        12
+       ],
+       "k": 4,
+       "p": 28,
+       "kf": 2,
+       "nf": 8,
+       "pf": 30
+      }
+     ],
+     "schnitt": 6.4,
+     "anteil": 7
+    },
+    {
+     "titel": "Operationsverstärker",
+     "punkte": [
+      0,
+      0,
+      0,
+      27,
+      11,
+      0,
+      8,
+      12,
+      8,
+      13,
+      0,
+      11,
+      0,
+      0,
+      13,
+      0
+     ],
+     "block": [
+      "2026-12-30-1"
+     ],
+     "typen": [
+      {
+       "text": "Operationsverstärker kommt vor (Hauptaufgabe oder Kurzfrage)",
+       "in": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        14,
+        15
+       ],
+       "k": 12,
+       "p": 72,
+       "kf": 6,
+       "nf": 8,
+       "pf": 70
+      },
+      {
+       "text": "Bereich bestimmen: linear, positive oder negative Sättigung, Geltungsbereich der Eingangsspannung",
+       "in": [
+        4,
+        5,
+        7,
+        8,
+        10,
+        11,
+        12,
+        14,
+        15
+       ],
+       "k": 9,
+       "p": 56,
+       "kf": 5,
+       "nf": 8,
+       "pf": 60
+      },
+      {
+       "text": "Ersatzschaltbild für die Sättigung oder Übertragungskennlinie zeichnen",
+       "in": [
+        5,
+        7,
+        8,
+        12,
+        15
+       ],
+       "k": 5,
+       "p": 33,
+       "kf": 2,
+       "nf": 8,
+       "pf": 30
+      }
+     ],
+     "schnitt": 6.4,
+     "anteil": 8
+    }
+   ],
+   "fenster": "seit 22/23"
   },
   {
    "fach": "digitaltechnik",
-   "text": "Die 34 Altklausuren (WS 08/09 bis WS 25/26) liegen mir nicht vor. Zentral- und Tutorübungen habe ich, die zählen aber nicht als Klausuren.",
-   "brauche": "die 34 Altklausuren (PDF)"
-  },
+   "quelle": "die 10 Klausuren der letzten 5 Jahre, WS 21/22 bis WS 25/26 (je Klausur und Wiederholung W), alle 60 Punkte",
+   "hinweis": "Aufgabentypen zähle ich in der ganzen Klausur. Gemischte Aufgaben habe ich nach ihrem Schwerpunkt einsortiert: „Schaltungsentwurf“ mit CMOS-Teil steht bei Kombinatorik, „Realisierung“ (MOSFET und Inverter) bei MOSFET. „Basics“ 22/23 W und „Allgemeine Fragen“ 25/26 sind Ankreuzfragen.",
+   "klausuren": [
+    "21/22",
+    "21/22 W",
+    "22/23",
+    "22/23 W",
+    "23/24",
+    "23/24 W",
+    "24/25",
+    "24/25 W",
+    "25/26",
+    "25/26 W"
+   ],
+   "n": 10,
+   "gesamt": [
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60,
+    60
+   ],
+   "aufgaben": [
+    {
+     "titel": "Logikminimierung: Karnaugh, Quine, McCluskey",
+     "punkte": [
+      13,
+      23,
+      11,
+      9,
+      15,
+      16,
+      16,
+      16,
+      12,
+      11
+     ],
+     "block": [
+      "2027-01-04-2"
+     ],
+     "typen": [
+      {
+       "text": "Karnaugh-Diagramm zu DMF oder KMF",
+       "in": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+       ],
+       "k": 10,
+       "p": 92
+      },
+      {
+       "text": "Quine-Tabelle: Primimplikanten oder Primimplikate bestimmen",
+       "in": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        8,
+        9
+       ],
+       "k": 8,
+       "p": 75
+      },
+      {
+       "text": "McCluskey-Überdeckungstabelle: Kerne, Dominanzen, Kosten",
+       "in": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        8,
+        9,
+        10
+       ],
+       "k": 8,
+       "p": 75
+      },
+      {
+       "text": "Kernprimimplikant gegen Primimplikant erklären oder bestimmen",
+       "in": [
+        1,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+       ],
+       "k": 7,
+       "p": 67
+      },
+      {
+       "text": "Don’t-Cares bei der Minimierung",
+       "in": [
+        8
+       ],
+       "k": 1,
+       "p": 17
+      }
+     ],
+     "schnitt": 14.2,
+     "anteil": 24
+    },
+    {
+     "titel": "Boolesche Algebra",
+     "punkte": [
+      8,
+      12,
+      7,
+      12,
+      13,
+      14,
+      10,
+      11,
+      9,
+      8
+     ],
+     "block": [
+      "2027-01-04-2"
+     ],
+     "typen": [
+      {
+       "text": "Normalform aufstellen oder benennen (DNF, KNF, KDNF, KKNF, Min- oder Maxterme)",
+       "in": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+       ],
+       "k": 10,
+       "p": 92
+      },
+      {
+       "text": "Gatterschaltbild zu einer Funktion zeichnen",
+       "in": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+       ],
+       "k": 7,
+       "p": 67
+      },
+      {
+       "text": "Kofaktoren bilden oder Shannon-Aussage prüfen",
+       "in": [
+        1,
+        2,
+        4,
+        5,
+        9,
+        10
+       ],
+       "k": 6,
+       "p": 58
+      },
+      {
+       "text": "Aussage zeigen oder widerlegen: gilt nicht allgemein, tautologisch, kontradiktorisch, abhängig von einer Variablen",
+       "in": [
+        4,
+        5,
+        6,
+        9,
+        10
+       ],
+       "k": 5,
+       "p": 50
+      },
+      {
+       "text": "Algebraisch vereinfachen",
+       "in": [
+        1,
+        3,
+        4,
+        9
+       ],
+       "k": 4,
+       "p": 42
+      },
+      {
+       "text": "Venn-Diagramm",
+       "in": [
+        1,
+        3,
+        8,
+        10
+       ],
+       "k": 4,
+       "p": 42
+      },
+      {
+       "text": "Literallänge angeben",
+       "in": [
+        5,
+        7,
+        9
+       ],
+       "k": 3,
+       "p": 33
+      }
+     ],
+     "schnitt": 10.4,
+     "anteil": 17
+    },
+    {
+     "titel": "Sequentielle Schaltungen: Timing und Pipelining",
+     "punkte": [
+      5,
+      11,
+      13,
+      9,
+      8,
+      7,
+      10,
+      10,
+      12,
+      13
+     ],
+     "block": null,
+     "typen": [
+      {
+       "text": "Längsten Pfad markieren und maximale Taktfrequenz berechnen",
+       "in": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+       ],
+       "k": 10,
+       "p": 92
+      },
+      {
+       "text": "Latenz und Durchsatz angeben",
+       "in": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+       ],
+       "k": 10,
+       "p": 92
+      },
+      {
+       "text": "Hold-Bedingung prüfen (kürzester Pfad)",
+       "in": [
+        1,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+       ],
+       "k": 9,
+       "p": 83
+      },
+      {
+       "text": "Pipelineregister einfügen oder Platzierung bewerten",
+       "in": [
+        1,
+        2,
+        3,
+        6,
+        7,
+        8,
+        9,
+        10
+       ],
+       "k": 8,
+       "p": 75
+      },
+      {
+       "text": "Registertyp R1 oder R2 für die Pipelinestufe wählen",
+       "in": [
+        7,
+        10
+       ],
+       "k": 2,
+       "p": 25
+      }
+     ],
+     "schnitt": 9.8,
+     "anteil": 16
+    },
+    {
+     "titel": "CMOS-Logik",
+     "punkte": [
+      15,
+      9,
+      0,
+      19,
+      0,
+      0,
+      9,
+      9,
+      8,
+      11
+     ],
+     "block": [
+      "2027-01-06-2"
+     ],
+     "typen": [
+      {
+       "text": "Transistorschaltung zu einer Funktion zeichnen oder Pull-Up-/Pull-Down-Netz ergänzen",
+       "in": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+       ],
+       "k": 10,
+       "p": 92
+      },
+      {
+       "text": "Verzögerungszeiten oder Zeitdiagramm mit Flanken",
+       "in": [
+        1,
+        2,
+        4,
+        5,
+        6,
+        9,
+        10
+       ],
+       "k": 7,
+       "p": 67
+      },
+      {
+       "text": "Logikfunktion aus der Transistorschaltung ablesen",
+       "in": [
+        1,
+        4,
+        6,
+        7,
+        10
+       ],
+       "k": 5,
+       "p": 50
+      },
+      {
+       "text": "Transistorweiten für symmetrisches Schalten dimensionieren",
+       "in": [
+        1,
+        2,
+        4,
+        6,
+        9
+       ],
+       "k": 5,
+       "p": 50
+      },
+      {
+       "text": "Verlustleistung: kapazitiv oder Kurzschluss",
+       "in": [
+        1,
+        2,
+        4,
+        5,
+        10
+       ],
+       "k": 5,
+       "p": 50
+      },
+      {
+       "text": "Funktion umformen, damit weniger Transistoren nötig sind",
+       "in": [
+        3,
+        8,
+        10
+       ],
+       "k": 3,
+       "p": 33
+      }
+     ],
+     "schnitt": 8.0,
+     "anteil": 13
+    },
+    {
+     "titel": "Kombinatorischer Schaltungsentwurf",
+     "punkte": [
+      15,
+      0,
+      20,
+      0,
+      8,
+      9,
+      0,
+      0,
+      8,
+      10
+     ],
+     "block": null,
+     "typen": [
+      {
+       "text": "Multiplexer auf Gatterebene oder Funktion mit Multiplexern realisieren",
+       "in": [
+        2,
+        4,
+        5,
+        10
+       ],
+       "k": 4,
+       "p": 42
+      },
+      {
+       "text": "Wahrheitstabelle für eine beschriebene Schaltung aufstellen (Zähler, Komparator, Parity)",
+       "in": [
+        1,
+        2,
+        3
+       ],
+       "k": 3,
+       "p": 33
+      },
+      {
+       "text": "Addierer: Propagate und Generate, Verzögerung bis zum Ergebnis",
+       "in": [
+        1,
+        3,
+        9
+       ],
+       "k": 3,
+       "p": 33
+      }
+     ],
+     "schnitt": 7.0,
+     "anteil": 12
+    },
+    {
+     "titel": "MOSFET",
+     "punkte": [
+      4,
+      5,
+      9,
+      0,
+      10,
+      8,
+      5,
+      8,
+      7,
+      7
+     ],
+     "block": [
+      "2027-01-06-2"
+     ],
+     "typen": [
+      {
+       "text": "Aufbau: Anschlüsse, Dotierung, Typ, Ladungsträger",
+       "in": [
+        1,
+        2,
+        3,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+       ],
+       "k": 9,
+       "p": 83
+      },
+      {
+       "text": "Arbeitsbereich bestimmen und begründen",
+       "in": [
+        2,
+        3,
+        4,
+        6,
+        7,
+        8,
+        9
+       ],
+       "k": 7,
+       "p": 67
+      },
+      {
+       "text": "Kanal einzeichnen",
+       "in": [
+        5,
+        7,
+        8,
+        9
+       ],
+       "k": 4,
+       "p": 42
+      },
+      {
+       "text": "Kennlinie zeichnen oder zuordnen",
+       "in": [
+        1,
+        2,
+        5,
+        10
+       ],
+       "k": 4,
+       "p": 42
+      }
+     ],
+     "schnitt": 6.3,
+     "anteil": 10
+    },
+    {
+     "titel": "Zustandsautomaten (FSM)",
+     "punkte": [
+      0,
+      0,
+      0,
+      0,
+      6,
+      6,
+      10,
+      6,
+      0,
+      0
+     ],
+     "block": null,
+     "typen": [
+      {
+       "text": "Moore oder Mealy bestimmen oder umwandeln",
+       "in": [
+        5,
+        6,
+        7,
+        8
+       ],
+       "k": 4,
+       "p": 42
+      },
+      {
+       "text": "Zustandsübergangsdiagramm zeichnen",
+       "in": [
+        5,
+        6,
+        7
+       ],
+       "k": 3,
+       "p": 33
+      },
+      {
+       "text": "Zeitdiagramm einer FSM vervollständigen",
+       "in": [
+        6,
+        8
+       ],
+       "k": 2,
+       "p": 25
+      }
+     ],
+     "schnitt": 2.8,
+     "anteil": 5
+    },
+    {
+     "titel": "Ankreuzfragen gemischt",
+     "punkte": [
+      0,
+      0,
+      0,
+      11,
+      0,
+      0,
+      0,
+      0,
+      4,
+      0
+     ],
+     "block": null,
+     "typen": [
+      {
+       "text": "Eigene Aufgabe mit Ankreuzfragen",
+       "in": [
+        4,
+        9
+       ],
+       "k": 2,
+       "p": 25
+      }
+     ],
+     "schnitt": 1.5,
+     "anteil": 2
+    }
+   ],
+   "langzeit": {
+    "text": "Alle 34 Klausuren WS 08/09 bis WS 25/26. Gezählt ist, ob das Stichwort in der Klausur vorkommt. Das ist gröber als oben.",
+    "n": 34,
+    "themen": [
+     {
+      "text": "Timing: Setup, Hold, Taktfrequenz",
+      "k": 34,
+      "p": 97,
+      "kn": 10,
+      "nn": 10
+     },
+     {
+      "text": "Karnaugh-Diagramm",
+      "k": 32,
+      "p": 92,
+      "kn": 10,
+      "nn": 10
+     },
+     {
+      "text": "CMOS-Transistorschaltung",
+      "k": 32,
+      "p": 92,
+      "kn": 10,
+      "nn": 10
+     },
+     {
+      "text": "Normalformen, Min- und Maxterme, Kofaktoren",
+      "k": 30,
+      "p": 86,
+      "kn": 10,
+      "nn": 10
+     },
+     {
+      "text": "MOSFET",
+      "k": 28,
+      "p": 81,
+      "kn": 10,
+      "nn": 10
+     },
+     {
+      "text": "Zustandsautomat (FSM)",
+      "k": 25,
+      "p": 72,
+      "kn": 4,
+      "nn": 10
+     },
+     {
+      "text": "Quine oder McCluskey (erst ab WS 13/14)",
+      "k": 23,
+      "p": 67,
+      "kn": 10,
+      "nn": 10
+     },
+     {
+      "text": "Pipelining",
+      "k": 17,
+      "p": 50,
+      "kn": 7,
+      "nn": 10
+     },
+     {
+      "text": "Zahlendarstellung",
+      "k": 17,
+      "p": 50,
+      "kn": 1,
+      "nn": 10
+     },
+     {
+      "text": "Addierer (Ripple-Carry, Halb-, Volladdierer)",
+      "k": 12,
+      "p": 36,
+      "kn": 6,
+      "nn": 10
+     },
+     {
+      "text": "Multiplexer",
+      "k": 11,
+      "p": 33,
+      "kn": 5,
+      "nn": 10
+     },
+     {
+      "text": "Speicher (SRAM, DRAM)",
+      "k": 7,
+      "p": 22,
+      "kn": 0,
+      "nn": 10
+     },
+     {
+      "text": "Flip-Flop oder Latch",
+      "k": 5,
+      "p": 17,
+      "kn": 0,
+      "nn": 10
+     }
+    ]
+   }
+  }
+ ],
+ "fehlt": [
   {
    "fach": "analysis",
    "text": "Das Altklausurenheft liegt mir nicht vor.",
