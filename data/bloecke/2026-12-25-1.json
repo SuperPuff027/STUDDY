@@ -1,0 +1,48 @@
+{
+ "id": "2026-12-25-1",
+ "datum": "2026-12-25",
+ "block": 1,
+ "fach": "schaltungstheorie",
+ "titel": "Altklausur Schaltungstheorie WS 19/20",
+ "beschreibung": "Die Teile, die mit dem Stoff bis Kapitel 7.9 gehen. Wechselstromrechnung und Reaktanzen kommen später.",
+ "dauerMin": 120,
+ "abfrageVon": null,
+ "themen": [],
+ "aufgaben": [
+  {
+   "id": "a1",
+   "art": "altklausur",
+   "stufe": "kern",
+   "text": "WS 19/20, Aufgabe 3: Zweitore (22 Punkte)",
+   "pdfSeite": "6–8",
+   "loesung": true
+  },
+  {
+   "id": "a2",
+   "art": "altklausur",
+   "stufe": "kern",
+   "text": "WS 19/20, Aufgabe 4: Eintorschaltung (23 Punkte)",
+   "pdfSeite": "9–12",
+   "loesung": true,
+   "details": "In d nur das Ersatzschaltbild zeichnen. Den Namen der Ersatzschaltung lernst du erst in Kapitel 8.3.2."
+  },
+  {
+   "id": "a3",
+   "art": "altklausur",
+   "stufe": "kern",
+   "text": "WS 19/20, Aufgabe 1 a und d bis g (9 Punkte)",
+   "pdfSeite": "2–3",
+   "loesung": true,
+   "details": "d und f gehen ohne b und c, weil die Gleichung dazu in der Angabe steht."
+  },
+  {
+   "id": "a4",
+   "art": "altklausur",
+   "stufe": "bonus",
+   "text": "WS 19/20, Aufgabe 1 b und c (9 Punkte)",
+   "pdfSeite": 2,
+   "loesung": true,
+   "details": "Braucht die Quellenumwandlung und die Umwandlung der stromgesteuerten Quelle aus Kapitel 7.10. Sonst am 7.1."
+  }
+ ]
+}

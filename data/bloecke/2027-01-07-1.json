@@ -73,6 +73,18 @@
     "t3",
     "t4"
    ]
+  },
+  {
+   "id": "a5",
+   "art": "altklausur",
+   "stufe": "bonus",
+   "text": "WS 19/20, Aufgabe 1 b und c, falls am 25.12. offen geblieben",
+   "pdfSeite": 2,
+   "loesung": true,
+   "themen": [
+    "t1",
+    "t2"
+   ]
   }
  ],
  "zfLinks": [

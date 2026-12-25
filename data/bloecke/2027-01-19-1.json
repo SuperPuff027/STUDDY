@@ -83,6 +83,18 @@
    ]
   },
   {
+   "id": "a8",
+   "art": "altklausur",
+   "stufe": "kern",
+   "text": "WS 19/20, Aufgabe 2 (14 Punkte), der Rest der Klausur vom 25.12.",
+   "pdfSeite": "4–5",
+   "loesung": true,
+   "themen": [
+    "t1",
+    "t2"
+   ]
+  },
+  {
    "id": "a6",
    "art": "uebung",
    "stufe": "bonus",

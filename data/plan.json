@@ -48,7 +48,10 @@
   },
   {
    "datum": "2026-12-25",
-   "art": "frei"
+   "bloecke": [
+    "2026-12-25-1"
+   ],
+   "satz": "Zweite Altklausur, nur mit dem Stoff bis Kapitel 7.9."
   },
   {
    "datum": "2026-12-26",

@@ -121,6 +121,19 @@
    ],
    "quelle": "Übungsskript WS 26/27",
    "details": "Das Übungsskript enthält keine Lösungen."
+  },
+  {
+   "id": "a8",
+   "art": "altklausur",
+   "stufe": "kern",
+   "text": "WS 19/20, Aufgabe 5: Reaktives Eintor (13 Punkte), der Rest der Klausur vom 25.12.",
+   "pdfSeite": "13–14",
+   "loesung": true,
+   "themen": [
+    "t1",
+    "t3",
+    "t4"
+   ]
   }
  ],
  "zfLinks": [

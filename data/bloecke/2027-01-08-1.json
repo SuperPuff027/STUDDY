@@ -91,18 +91,6 @@
    ]
   },
   {
-   "id": "a5",
-   "art": "altklausur",
-   "stufe": "bonus",
-   "text": "WS 19/20, Aufgabe 4: Eintorschaltung",
-   "pdfSeite": 9,
-   "loesung": true,
-   "themen": [
-    "t2",
-    "t4"
-   ]
-  },
-  {
    "id": "a6",
    "art": "uebung",
    "stufe": "bonus",

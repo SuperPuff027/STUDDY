@@ -5,7 +5,7 @@
  * Deshalb füllt die App beim Start (Nachricht „warm“) den Cache neu, wenn er fehlt.
  * Fortschritt liegt nie im Cache, sondern im localStorage.
  */
-const CACHE = 'studdy-v6';
+const CACHE = 'studdy-v7';
 const SHELL = [
   './', 'index.html', 'style.css', 'app.js', 'manifest.webmanifest', 'data/plan.json', 'data/prognose.json',
   'katex/katex.min.js', 'katex/katex.min.css',

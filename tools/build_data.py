@@ -84,6 +84,17 @@ block('2026-12-23', 1, 'schaltungstheorie', 'Altklausur Schaltungstheorie WS 18/
           au('a6', 'altklausur', 'WS 18/19, Aufgabe 5: Komplexe Wechselstromrechnung (12 Punkte)'),
       ])
 
+block('2026-12-25', 1, 'schaltungstheorie', 'Altklausur Schaltungstheorie WS 19/20',
+      'Die Teile, die mit dem Stoff bis Kapitel 7.9 gehen. Wechselstromrechnung und Reaktanzen kommen später.', [], [
+          au('a1', 'altklausur', 'WS 19/20, Aufgabe 3: Zweitore (22 Punkte)', pdf='6–8', loesung=True),
+          au('a2', 'altklausur', 'WS 19/20, Aufgabe 4: Eintorschaltung (23 Punkte)', pdf='9–12', loesung=True,
+             details='In d nur das Ersatzschaltbild zeichnen. Den Namen der Ersatzschaltung lernst du erst in Kapitel 8.3.2.'),
+          au('a3', 'altklausur', 'WS 19/20, Aufgabe 1 a und d bis g (9 Punkte)', pdf='2–3', loesung=True,
+             details='d und f gehen ohne b und c, weil die Gleichung dazu in der Angabe steht.'),
+          au('a4', 'altklausur', 'WS 19/20, Aufgabe 1 b und c (9 Punkte)', 'bonus', pdf=2, loesung=True,
+             details='Braucht die Quellenumwandlung und die Umwandlung der stromgesteuerten Quelle aus Kapitel 7.10. Sonst am 7.1.'),
+      ])
+
 # ---------------------------------------------------------------- Schaltungstheorie
 block('2026-12-27', 1, 'schaltungstheorie', 'Zweitore und Mehrtore',
       'Du beschreibst Schaltungen mit zwei oder mehr Toren durch Matrizen und liest daraus ihre Eigenschaften ab.', [
@@ -403,6 +414,7 @@ block('2027-01-07', 1, 'schaltungstheorie', 'Nicht spannungsgesteuerte Elemente 
           au('a2', 'altklausur', 'WS 23/24 W, Aufgabe 1 e bis h', pdf='3–4', loesung=True),
           au('a3', 'altklausur', 'WS 21/22, Aufgabe 1 g und h', 'bonus', pdf=4, loesung=True, themen=['t4']),
           au('a4', 'altklausur', 'WS 22/23, Aufgabe 1 e bis g', 'bonus', pdf='3–4', loesung=True, themen=['t3', 't4']),
+          au('a5', 'altklausur', 'WS 19/20, Aufgabe 1 b und c, falls am 25.12. offen geblieben', 'bonus', pdf=2, loesung=True, themen=['t1', 't2']),
       ], zfLinks=[zl('st', 44, 'Lange Zusammenfassung S. 44–45')],
       karten='Lernset Schaltungstheorie, Kapitel „7 Allgemeine Analyseverfahren“', ablauf=ABLAUF)
 
@@ -434,7 +446,6 @@ block('2027-01-08', 1, 'schaltungstheorie', 'Eintore, Zweipolersatzschaltung und
           au('a2', 'altklausur', 'WS 21/22, Aufgabe 2: Zweipolersatzschaltung', pdf=5, loesung=True, themen=['t2', 't3', 't6']),
           au('a3', 'altklausur', 'Kurzfragen WS 22/23, Aufgabe 7 d und e', pdf=14, loesung=True, themen=['t5', 't6']),
           au('a4', 'altklausur', 'WS 21/22 W, Aufgabe 4: Zweipolersatzschaltung', 'bonus', pdf=11, loesung=True, themen=['t5', 't6']),
-          au('a5', 'altklausur', 'WS 19/20, Aufgabe 4: Eintorschaltung', 'bonus', pdf=9, loesung=True, themen=['t2', 't4']),
           au('a6', 'uebung', 'Aufgaben 3.3 Dualwandlung, 3.4 Resistive Schaltungen und Dualität, 3.15 Dualität', 'bonus', pdf='14–15 und 25', quelle=UE, themen=['t1', 't5'], details=UE_HINWEIS.strip()),
           au('a7', 'uebung', 'Aufgaben 8.1 Zweipolersatzschaltung und Leistungsanpassung, 8.4 Mayer-Norton-Ersatzschaltbild', 'bonus', pdf='101 und 104', quelle=UE, themen=['t6'], details=UE_HINWEIS.strip()),
           au('a8', 'uebung', 'Aufgaben 3.11 Eintorverschaltungen, 3.14 Diodenkennlinien', 'bonus', pdf='22 und 25', quelle=UE, themen=['t2', 't4'], details=UE_HINWEIS.strip()),
@@ -472,6 +483,7 @@ block('2027-01-18', 1, 'schaltungstheorie', 'Reaktive Netzwerkelemente',
           au('a5', 'altklausur', 'WS 24/25 W, Aufgabe 5: Reaktives Zweitor', 'bonus', pdf=10, loesung=True, themen=['t3', 't5']),
           au('a6', 'uebung', 'Aufgaben 9.3 und 9.6 Nichtlineare Induktivität, 9.8 Memristor', 'bonus', pdf='106, 109 und 111', quelle=UE, themen=['t1', 't4'], details=UE_HINWEIS.strip()),
           au('a7', 'uebung', 'Aufgaben 9.4 und 9.5 Kapazitives Zweitor, 9.7 Gyratorschaltung', 'bonus', pdf='107–110', quelle=UE, themen=['t2', 't5'], details=UE_HINWEIS.strip()),
+          au('a8', 'altklausur', 'WS 19/20, Aufgabe 5: Reaktives Eintor (13 Punkte), der Rest der Klausur vom 25.12.', pdf='13–14', loesung=True, themen=['t1', 't3', 't4']),
       ], zfLinks=[zl('st', 50, 'Lange Zusammenfassung S. 50–55')],
       karten='Lernset Schaltungstheorie, Kapitel „9 Reaktive Netzwerkelemente“', ablauf=ABLAUF)
 
@@ -505,6 +517,7 @@ block('2027-01-19', 1, 'schaltungstheorie', 'Komplexe Wechselstromrechnung',
           au('a3', 'altklausur', 'WS 22/23, Aufgabe 6', pdf=12, loesung=True, themen=['t1', 't2']),
           au('a4', 'altklausur', 'WS 23/24, Aufgabe 5', 'bonus', pdf=12, loesung=True),
           au('a5', 'altklausur', 'WS 22/23 W, Aufgabe 5', 'bonus', pdf=12, loesung=True, themen=['t2', 't4']),
+          au('a8', 'altklausur', 'WS 19/20, Aufgabe 2 (14 Punkte), der Rest der Klausur vom 25.12.', pdf='4–5', loesung=True, themen=['t1', 't2']),
           au('a6', 'uebung', 'Aufgaben 10.1 Zeiger und Steady-State-Antwort, 10.2 Komplexe Leistung, 10.3 Zeigergrößen', 'bonus', pdf='115–116', quelle=UE, details=UE_HINWEIS.strip()),
           au('a7', 'uebung', 'Aufgaben 10.4 Knotenspannungsanalyse mit Zeigern, 10.5 GL-Glied', 'bonus', pdf='117–118', quelle=UE, themen=['t3'], details=UE_HINWEIS.strip()),
       ], zfLinks=[zl('st', 56, 'Lange Zusammenfassung S. 56–57'), zl('st', 57, 'Rezept S. 57')],
@@ -563,7 +576,7 @@ SAETZE = {
     '2027-01-19': 'Wechselstromrechnung und Timing.',
     '2027-01-20': 'Nur ein Block: Zustandsautomaten. Bis zur Probeklausur am 31.1. gibt es danach keine festen Blöcke.',
 }
-FREI = ['2026-12-24', '2026-12-25', '2026-12-26', '2026-12-31', '2027-01-01']
+FREI = ['2026-12-24', '2026-12-26', '2026-12-31', '2027-01-01']
 KLAUSUREN = [
     ('2027-02-09', ['computertechnik', 'programmieren'], 'Klausur Computertechnik und Programmieren'),
     ('2027-02-15', ['analysis'], 'Klausur Analysis 1'),
@@ -609,6 +622,9 @@ def load_inhalt(bid):
     return mod
 
 
+SONDERTAGE = {'2026-12-23', '2026-12-25'}
+
+
 def main():
     tage = {}
     for b in B:
@@ -618,6 +634,7 @@ def main():
     for d, s in SAETZE.items():
         tage[d]['satz'] = s
     tage['2026-12-23']['satz'] = 'Der Start: die erste Altklausur.'
+    tage['2026-12-25']['satz'] = 'Zweite Altklausur, nur mit dem Stoff bis Kapitel 7.9.'
     for d in FREI:
         tage[d] = {'datum': d, 'art': 'frei'}
     for d, f, t in KLAUSUREN:
@@ -626,8 +643,8 @@ def main():
         tage[d] = {'datum': d, 'art': 'probe', 'faecher': f, 'titel': t}
     tage = sorted(tage.values(), key=lambda t: t['datum'])
 
-    # „Gestern“ = letzter Tag mit Blöcken davor. Der 23.12. zählt nicht (Sondertag ohne Abfrage).
-    learn = [t for t in tage if t.get('bloecke') and t['datum'] != '2026-12-23']
+    # „Gestern“ = letzter Tag mit Blöcken davor. Altklausur-Tage zählen nicht (Sondertage ohne Abfrage).
+    learn = [t for t in tage if t.get('bloecke') and t['datum'] not in SONDERTAGE]
     byid = {b['id']: b for b in B}
     for i, t in enumerate(learn):
         if i == 0:
@@ -742,7 +759,7 @@ def main():
         faecher.append(e)
     with open(os.path.join(OUT, 'prognose.json'), 'w', encoding='utf-8') as f:
         json.dump({'methode': pg.METHODE, 'faecher': faecher, 'fehlt': pg.FEHLT}, f, ensure_ascii=False, indent=1)
-    n = sum(1 for b in B if b['id'] != '2026-12-23-1')
+    n = sum(1 for b in B if b['datum'] not in SONDERTAGE)
     print(f'{len(B)} Einträge ({n} Lernblöcke), {sum(len(b.get("fragen", [])) for b in B)} Fragen')
     if problems:
         print('PROBLEME:'); print('\n'.join(problems)); sys.exit(1)
