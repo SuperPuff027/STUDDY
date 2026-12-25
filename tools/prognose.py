@@ -34,7 +34,7 @@ CT = {
             {'text': 'Funktionsaufruf und Stack: Register sichern, Parameter übergeben', 'in': [1, 2, 3, 4, 5], 'pkt': '4–7'},
             {'text': 'Spezialregister rA und Bitoperationen (Bit setzen, löschen, ändern)', 'in': [3, 4, 5], 'pkt': '4–5'},
         ]},
-        {'titel': 'Pipelining', 'punkte': [14, 16, 12, 14, 12], 'block': None, 'typen': [
+        {'titel': 'Pipelining', 'punkte': [14, 16, 12, 14, 12], 'block': '2027-01-07-2', 'typen': [
             {'text': 'Datenkonflikte angeben, Stall oder Forwarding entscheiden', 'in': [1, 2, 3, 4, 5], 'pkt': '4'},
             {'text': 'Inhalt der Pipeline-Register eintragen (mit Forwarding)', 'in': [1, 2, 3, 4, 5], 'pkt': '8'},
             {'text': 'Strukturkonflikt erklären oder auflösen', 'in': [2, 4], 'pkt': '2'},
@@ -43,7 +43,7 @@ CT = {
         {'titel': 'Universalrechner', 'punkte': [9, 9, 9, 9, 9], 'block': '2027-01-02-1', 'typen': [
             {'text': 'Speicherinhalt (Steuerwörter) binär für eine Formel eintragen, z. B. $3a - b$', 'in': [1, 2, 3, 4, 5], 'pkt': '9'},
         ]},
-        {'titel': 'Cachespeicher', 'punkte': [8, 9, 11, 7, 9], 'block': None, 'typen': [
+        {'titel': 'Cachespeicher', 'punkte': [8, 9, 11, 7, 9], 'block': '2027-01-08-2', 'typen': [
             {'text': 'Cachegröße, Schlüssel- oder Tag-Bits aus Adressbreite berechnen', 'in': [1, 2, 3, 4, 5], 'pkt': '2–3'},
             {'text': 'Adresse zerlegen: welcher Rahmen bzw. welche Rahmengröße (direkt abgebildet)', 'in': [1, 3, 4, 5], 'pkt': '2'},
             {'text': 'Mittlere Zugriffszeit oder Hit-Rate berechnen', 'in': [2, 3, 5], 'pkt': '2'},
@@ -55,7 +55,7 @@ CT = {
             {'text': 'Darstellbare Festkommawerte für gegebene $b$, $r$, $n$ eintragen', 'in': [3, 4], 'pkt': '3'},
             {'text': 'Gleitkomma-Theorie: Schritte der Addition, Abstand benachbarter Zahlen', 'in': [1, 2], 'pkt': '1–2'},
         ]},
-        {'titel': 'Komponenten von Computersystemen', 'punkte': [5, 5, 5, 6, 6], 'block': None, 'typen': [
+        {'titel': 'Komponenten von Computersystemen', 'punkte': [5, 5, 5, 6, 6], 'block': '2027-01-08-2', 'typen': [
             {'text': 'Festplatte: Sektor, Sektorgröße, Verwaltungsinformationen', 'in': [1, 3, 4, 5], 'pkt': '1–3'},
             {'text': 'Harvard- gegen von-Neumann-Architektur', 'in': [1, 3, 4], 'pkt': '2'},
             {'text': 'Wo im Prozessor: Befehlsregister, Direktoperanden', 'in': [4, 5], 'pkt': '2'},
@@ -79,7 +79,7 @@ ST = {
     'fenster': {'ab': 9, 'text': 'seit 22/23'},
     'hinweis': 'Aufgabentypen zähle ich in der ganzen Klausur, auch wenn sie nur als Kurzfrage vorkommen. Die Punkte pro Aufgabe zählen nur die Hauptaufgaben. Kurzfragen gibt es seit WS 21/22. Seit WS 24/25 hat die Klausur 75 statt 90 Punkte. WS 19/20 W hatte zusätzlich 1 Punkt „Verhaltenskodex“, der hier fehlt. Die Zuordnung „Zweitor mit nichtlinearem Element“ (21/22) und „Nicht-lineares Zweitor“ (24/25) zu Zweitore ist meine Entscheidung; beide enthalten auch Linearisierung.',
     'aufgaben': [
-        {'titel': 'Analyseverfahren: Netzwerkgraph, KCL/KVL, Tableau, reduzierte KSA', 'punkte': [25, 31, 18, 12, 37, 22, 19, 20, 18, 15, 18, 20, 15, 15, 15, 12], 'block': ['2027-01-02-2', '2027-01-04-1'], 'typen': [
+        {'titel': 'Analyseverfahren: Netzwerkgraph, KCL/KVL, Tableau, reduzierte KSA', 'punkte': [25, 31, 18, 12, 37, 22, 19, 20, 18, 15, 18, 20, 15, 15, 15, 12], 'block': ['2027-01-02-2', '2027-01-04-1', '2027-01-07-1'], 'typen': [
             {'text': 'Knoteninzidenzmatrix $A$ oder Maschenmatrix $B$ aufstellen (KCL, KVL in Nullraum- oder Bildraumdarstellung)', 'in': [1, 2, 4, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]},
             {'text': 'Schaltung für die reduzierte Knotenspannungsanalyse vorbereiten und Gleichungssystem aufstellen', 'in': [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]},
             {'text': 'Netzwerkgraph zeichnen, Knoten $n$ und Zweige $b$ zählen oder Schaltung aus dem Graphen zeichnen', 'in': [1, 2, 4, 5, 7, 8, 9, 10, 11, 12, 13, 14, 16]},
@@ -97,13 +97,13 @@ ST = {
             {'text': 'Zusammenschaltung: Art der Verschaltung, Gesamtmatrix', 'in': [8, 11, 13]},
             {'text': 'Umkehrbarkeit prüfen', 'in': [8, 11, 14]},
         ]},
-        {'titel': 'Komplexe Wechselstromrechnung', 'punkte': [12, 12, 14, 19, 13, 12, 12, 12, 12, 14, 14, 17, 11, 0, 10, 12], 'block': None, 'typen': [
+        {'titel': 'Komplexe Wechselstromrechnung', 'punkte': [12, 12, 14, 19, 13, 12, 12, 12, 12, 14, 14, 17, 11, 0, 10, 12], 'block': '2027-01-19-1', 'typen': [
             {'text': 'Zeiger aufstellen und über die Bauteile umrechnen', 'in': [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16]},
             {'text': 'Steady-State-Antwort im Zeitbereich angeben', 'in': [1, 2, 3, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16]},
             {'text': 'Komplexe Leistung, Wirk- und Blindleistung', 'in': [2, 4, 5, 7, 8, 10, 11, 12, 15]},
             {'text': 'Zwei Quellen mit verschiedenen Kreisfrequenzen überlagern', 'in': [3, 9, 11, 16]},
         ]},
-        {'titel': 'Reaktanzen: nichtlineare $L$ und $C$, Memristor, reaktive Zweitore', 'punkte': [11, 0, 13, 0, 0, 14, 0, 11, 16, 16, 11, 0, 0, 15, 0, 15], 'block': None, 'typen': [
+        {'titel': 'Reaktanzen: nichtlineare $L$ und $C$, Memristor, reaktive Zweitore', 'punkte': [11, 0, 13, 0, 0, 14, 0, 11, 16, 16, 11, 0, 0, 15, 0, 15], 'block': '2027-01-18-1', 'typen': [
             {'text': 'Arbeit oder Energie berechnen', 'in': [1, 3, 6, 7, 8, 9, 10, 11, 12, 13]},
             {'text': 'Eigenschaft bestimmen: kapazitiv, induktiv, memristiv, ladungs- oder flussgesteuert', 'in': [3, 6, 7, 8, 11, 12, 14, 16]},
             {'text': 'Zeitverlauf von Ladung, Fluss, Strom oder Spannung bestimmen', 'in': [3, 6, 8, 9, 10, 11]},
@@ -115,7 +115,7 @@ ST = {
             {'text': 'Kleinsignal-Ersatzschaltbild zeichnen', 'in': [4, 7, 8, 9, 13, 14, 16]},
             {'text': 'Newton-Raphson: Jacobimatrix, ein Iterationsschritt', 'in': [1, 4, 11, 12]},
         ]},
-        {'titel': 'Eintore, Zweipolersatzschaltung, Kennlinien', 'punkte': [0, 29, 23, 0, 0, 0, 18, 8, 0, 0, 0, 0, 27, 11, 0, 0], 'block': None, 'typen': [
+        {'titel': 'Eintore, Zweipolersatzschaltung, Kennlinien', 'punkte': [0, 29, 23, 0, 0, 0, 18, 8, 0, 0, 0, 0, 27, 11, 0, 0], 'block': '2027-01-08-1', 'typen': [
             {'text': 'Dualwandlung: duales Eintor oder Netzwerk zeichnen', 'in': [1, 2, 3, 5, 7, 8, 9, 10, 12, 13, 14, 16]},
             {'text': 'Zweipolersatzschaltung: Leerlaufspannung, Kurzschlussstrom, Innenwiderstand, Thévenin oder Norton', 'in': [1, 2, 3, 5, 7, 8, 9, 11, 12, 14, 16]},
             {'text': 'Kennlinie graphisch: Kennlinienaddition, Diodenkennlinie, Quellkennlinie eintragen', 'in': [1, 2, 3, 7, 8, 11, 13, 14, 15, 16]},
@@ -125,7 +125,7 @@ ST = {
             {'text': 'Bereich bestimmen: linear, positive oder negative Sättigung, Geltungsbereich der Eingangsspannung', 'in': [4, 5, 7, 8, 10, 11, 12, 14, 15]},
             {'text': 'Ersatzschaltbild für die Sättigung oder Übertragungskennlinie zeichnen', 'in': [5, 7, 8, 12, 15]},
         ]},
-        {'titel': 'Kurzfragen', 'punkte': [0, 0, 0, 0, 0, 0, 9, 8, 14, 18, 17, 15, 8, 8, 9, 10], 'block': None, 'typen': [
+        {'gemischt': True, 'titel': 'Kurzfragen', 'punkte': [0, 0, 0, 0, 0, 0, 9, 8, 14, 18, 17, 15, 8, 8, 9, 10], 'block': None, 'typen': [
             {'text': 'Eigene Aufgabe mit Ankreuz- und Kurzrechenfragen, Themen gemischt', 'in': [7, 8, 9, 10, 11, 12, 13, 14, 15, 16]},
         ]},
     ],
@@ -153,7 +153,7 @@ DT = {
             {'text': 'Venn-Diagramm', 'in': [1, 3, 8, 10]},
             {'text': 'Literallänge angeben', 'in': [5, 7, 9]},
         ]},
-        {'titel': 'Sequentielle Schaltungen: Timing und Pipelining', 'punkte': [5, 11, 13, 9, 8, 7, 10, 10, 12, 13], 'block': None, 'typen': [
+        {'titel': 'Sequentielle Schaltungen: Timing und Pipelining', 'punkte': [5, 11, 13, 9, 8, 7, 10, 10, 12, 13], 'block': '2027-01-19-2', 'typen': [
             {'text': 'Längsten Pfad markieren und maximale Taktfrequenz berechnen', 'in': list(range(1, 11))},
             {'text': 'Latenz und Durchsatz angeben', 'in': list(range(1, 11))},
             {'text': 'Hold-Bedingung prüfen (kürzester Pfad)', 'in': [1, 3, 4, 5, 6, 7, 8, 9, 10]},
@@ -168,7 +168,7 @@ DT = {
             {'text': 'Verlustleistung: kapazitiv oder Kurzschluss', 'in': [1, 2, 4, 5, 10]},
             {'text': 'Funktion umformen, damit weniger Transistoren nötig sind', 'in': [3, 8, 10]},
         ]},
-        {'titel': 'Kombinatorischer Schaltungsentwurf', 'punkte': [15, 0, 20, 0, 8, 9, 0, 0, 8, 10], 'block': None, 'typen': [
+        {'titel': 'Kombinatorischer Schaltungsentwurf', 'punkte': [15, 0, 20, 0, 8, 9, 0, 0, 8, 10], 'block': '2027-01-18-2', 'typen': [
             {'text': 'Multiplexer auf Gatterebene oder Funktion mit Multiplexern realisieren', 'in': [2, 4, 5, 10]},
             {'text': 'Wahrheitstabelle für eine beschriebene Schaltung aufstellen (Zähler, Komparator, Parity)', 'in': [1, 2, 3]},
             {'text': 'Addierer: Propagate und Generate, Verzögerung bis zum Ergebnis', 'in': [1, 3, 9]},
@@ -179,12 +179,12 @@ DT = {
             {'text': 'Kanal einzeichnen', 'in': [5, 7, 8, 9]},
             {'text': 'Kennlinie zeichnen oder zuordnen', 'in': [1, 2, 5, 10]},
         ]},
-        {'titel': 'Zustandsautomaten (FSM)', 'punkte': [0, 0, 0, 0, 6, 6, 10, 6, 0, 0], 'block': None, 'typen': [
+        {'titel': 'Zustandsautomaten (FSM)', 'punkte': [0, 0, 0, 0, 6, 6, 10, 6, 0, 0], 'block': '2027-01-20-2', 'typen': [
             {'text': 'Moore oder Mealy bestimmen oder umwandeln', 'in': [5, 6, 7, 8]},
             {'text': 'Zustandsübergangsdiagramm zeichnen', 'in': [5, 6, 7]},
             {'text': 'Zeitdiagramm einer FSM vervollständigen', 'in': [6, 8]},
         ]},
-        {'titel': 'Ankreuzfragen gemischt', 'punkte': [0, 0, 0, 11, 0, 0, 0, 0, 4, 0], 'block': None, 'typen': [
+        {'gemischt': True, 'titel': 'Ankreuzfragen gemischt', 'punkte': [0, 0, 0, 11, 0, 0, 0, 0, 4, 0], 'block': None, 'typen': [
             {'text': 'Eigene Aufgabe mit Ankreuzfragen', 'in': [4, 9]},
         ]},
     ],

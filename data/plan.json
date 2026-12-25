@@ -132,7 +132,46 @@
     "2027-01-06-1",
     "2027-01-06-2"
    ],
-   "satz": "Der letzte Tag mit festen Blöcken in den Ferien."
+   "satz": "Der letzte Tag der Ferienblöcke."
+  },
+  {
+   "datum": "2027-01-07",
+   "bloecke": [
+    "2027-01-07-1",
+    "2027-01-07-2"
+   ],
+   "satz": "Kapitel 7.10 und Pipelining. Beide stehen in deinem Plan für diese Woche."
+  },
+  {
+   "datum": "2027-01-08",
+   "bloecke": [
+    "2027-01-08-1",
+    "2027-01-08-2"
+   ],
+   "satz": "Ersatzschaltungen, Dualität und Cache. Am 9. und 10.1. ist frei."
+  },
+  {
+   "datum": "2027-01-18",
+   "bloecke": [
+    "2027-01-18-1",
+    "2027-01-18-2"
+   ],
+   "satz": "Reaktanzen und Schaltnetze."
+  },
+  {
+   "datum": "2027-01-19",
+   "bloecke": [
+    "2027-01-19-1",
+    "2027-01-19-2"
+   ],
+   "satz": "Wechselstromrechnung und Timing."
+  },
+  {
+   "datum": "2027-01-20",
+   "bloecke": [
+    "2027-01-20-2"
+   ],
+   "satz": "Nur ein Block: Zustandsautomaten. Bis zur Probeklausur am 31.1. gibt es danach keine festen Blöcke."
   },
   {
    "datum": "2027-01-31",

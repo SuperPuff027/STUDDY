@@ -1,0 +1,135 @@
+{
+ "id": "2027-01-18-1",
+ "datum": "2027-01-18",
+ "block": 1,
+ "fach": "schaltungstheorie",
+ "titel": "Reaktive Netzwerkelemente",
+ "beschreibung": "Du rechnest mit Ladung und Fluss, bestimmst Zeitverläufe und die gespeicherte Energie. Arbeit oder Energie kam in 10 von 16 Altklausuren vor.",
+ "dauerMin": 120,
+ "abfrageVon": "2027-01-08-1",
+ "themen": [
+  {
+   "id": "t1",
+   "titel": "Reaktive Eintore, Kennlinien und Beschreibungsformen",
+   "skript": "Kap. 9.1–9.2, S. 179–182"
+  },
+  {
+   "id": "t2",
+   "titel": "Dualität reaktiver Elemente",
+   "skript": "Kap. 9.3, S. 182–184"
+  },
+  {
+   "id": "t3",
+   "titel": "Eigenschaften: Linearität, Gedächtnis, Stetigkeit, Verlustfreiheit",
+   "skript": "Kap. 9.4.1–9.4.5, S. 184–189"
+  },
+  {
+   "id": "t4",
+   "titel": "Energiespeicherung",
+   "skript": "Kap. 9.4.6, S. 189–191"
+  },
+  {
+   "id": "t5",
+   "titel": "Zusammenschaltung, kapazitive und induktive Mehrtore",
+   "skript": "Kap. 9.5–9.6, S. 191–198"
+  }
+ ],
+ "aufgaben": [
+  {
+   "id": "a1",
+   "art": "altklausur",
+   "stufe": "kern",
+   "text": "WS 23/24, Aufgabe 4: Nichtlineare Reaktanzen",
+   "pdfSeite": 10,
+   "loesung": true,
+   "themen": [
+    "t1",
+    "t3",
+    "t4"
+   ]
+  },
+  {
+   "id": "a2",
+   "art": "altklausur",
+   "stufe": "kern",
+   "text": "WS 22/23 W, Aufgabe 4: Nichtlineare Induktivität",
+   "pdfSeite": 9,
+   "loesung": true,
+   "themen": [
+    "t1",
+    "t2",
+    "t4"
+   ]
+  },
+  {
+   "id": "a3",
+   "art": "altklausur",
+   "stufe": "kern",
+   "text": "WS 25/26 W, Aufgabe 4: Zweitor mit Reaktanzen",
+   "pdfSeite": 9,
+   "loesung": true,
+   "themen": [
+    "t5"
+   ]
+  },
+  {
+   "id": "a4",
+   "art": "altklausur",
+   "stufe": "bonus",
+   "text": "WS 22/23, Aufgabe 2: Memristor als Batteriemodell",
+   "pdfSeite": 5,
+   "loesung": true,
+   "themen": [
+    "t1",
+    "t4"
+   ]
+  },
+  {
+   "id": "a5",
+   "art": "altklausur",
+   "stufe": "bonus",
+   "text": "WS 24/25 W, Aufgabe 5: Reaktives Zweitor",
+   "pdfSeite": 10,
+   "loesung": true,
+   "themen": [
+    "t3",
+    "t5"
+   ]
+  },
+  {
+   "id": "a6",
+   "art": "uebung",
+   "stufe": "bonus",
+   "text": "Aufgaben 9.3 und 9.6 Nichtlineare Induktivität, 9.8 Memristor",
+   "pdfSeite": "106, 109 und 111",
+   "themen": [
+    "t1",
+    "t4"
+   ],
+   "quelle": "Übungsskript WS 26/27",
+   "details": "Das Übungsskript enthält keine Lösungen."
+  },
+  {
+   "id": "a7",
+   "art": "uebung",
+   "stufe": "bonus",
+   "text": "Aufgaben 9.4 und 9.5 Kapazitives Zweitor, 9.7 Gyratorschaltung",
+   "pdfSeite": "107–110",
+   "themen": [
+    "t2",
+    "t5"
+   ],
+   "quelle": "Übungsskript WS 26/27",
+   "details": "Das Übungsskript enthält keine Lösungen."
+  }
+ ],
+ "zfLinks": [
+  {
+   "doc": "st",
+   "seite": 50,
+   "text": "Lange Zusammenfassung S. 50–55"
+  }
+ ],
+ "karten": "Lernset Schaltungstheorie, Kapitel „9 Reaktive Netzwerkelemente“",
+ "ablauf": "5 min Abfrage, 10 min Slideshow, 90 min Themen und Aufgaben, 15 min Abschlussabfrage."
+}

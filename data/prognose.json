@@ -230,7 +230,9 @@
       14,
       12
      ],
-     "block": null,
+     "block": [
+      "2027-01-07-2"
+     ],
      "typen": [
       {
        "text": "Datenkonflikte angeben, Stall oder Forwarding entscheiden",
@@ -320,7 +322,9 @@
       7,
       9
      ],
-     "block": null,
+     "block": [
+      "2027-01-08-2"
+     ],
      "typen": [
       {
        "text": "Cachegröße, Schlüssel- oder Tag-Bits aus Adressbreite berechnen",
@@ -443,7 +447,9 @@
       6,
       6
      ],
-     "block": null,
+     "block": [
+      "2027-01-08-2"
+     ],
      "typen": [
       {
        "text": "Festplatte: Sektor, Sektorgröße, Verwaltungsinformationen",
@@ -603,7 +609,8 @@
      ],
      "block": [
       "2027-01-02-2",
-      "2027-01-04-1"
+      "2027-01-04-1",
+      "2027-01-07-1"
      ],
      "typen": [
       {
@@ -920,7 +927,9 @@
       10,
       12
      ],
-     "block": null,
+     "block": [
+      "2027-01-19-1"
+     ],
      "typen": [
       {
        "text": "Zeiger aufstellen und über die Bauteile umrechnen",
@@ -1027,7 +1036,9 @@
       0,
       15
      ],
-     "block": null,
+     "block": [
+      "2027-01-18-1"
+     ],
      "typen": [
       {
        "text": "Arbeit oder Energie berechnen",
@@ -1119,7 +1130,9 @@
       0,
       0
      ],
-     "block": null,
+     "block": [
+      "2027-01-08-1"
+     ],
      "typen": [
       {
        "text": "Dualwandlung: duales Eintor oder Netzwerk zeichnen",
@@ -1189,6 +1202,7 @@
      "anteil": 8
     },
     {
+     "gemischt": true,
      "titel": "Kurzfragen",
      "punkte": [
       0,
@@ -1676,7 +1690,9 @@
       12,
       13
      ],
-     "block": null,
+     "block": [
+      "2027-01-19-2"
+     ],
      "typen": [
       {
        "text": "Längsten Pfad markieren und maximale Taktfrequenz berechnen",
@@ -1869,7 +1885,9 @@
       8,
       10
      ],
-     "block": null,
+     "block": [
+      "2027-01-18-2"
+     ],
      "typen": [
       {
        "text": "Multiplexer auf Gatterebene oder Funktion mit Multiplexern realisieren",
@@ -1994,7 +2012,9 @@
       0,
       0
      ],
-     "block": null,
+     "block": [
+      "2027-01-20-2"
+     ],
      "typen": [
       {
        "text": "Moore oder Mealy bestimmen oder umwandeln",
@@ -2031,6 +2051,7 @@
      "anteil": 5
     },
     {
+     "gemischt": true,
      "titel": "Ankreuzfragen gemischt",
      "punkte": [
       0,

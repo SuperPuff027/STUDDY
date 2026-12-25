@@ -1,0 +1,121 @@
+{
+ "id": "2027-01-19-1",
+ "datum": "2027-01-19",
+ "block": 1,
+ "fach": "schaltungstheorie",
+ "titel": "Komplexe Wechselstromrechnung",
+ "beschreibung": "Du rechnest mit Zeigern, gibst die Steady-State-Antwort im Zeitbereich an und bestimmst Wirk- und Blindleistung. Wechselstromrechnung kam in 15 von 16 Altklausuren vor.",
+ "dauerMin": 120,
+ "abfrageVon": "2027-01-18-1",
+ "themen": [
+  {
+   "id": "t1",
+   "titel": "Sinusförmige Erregung und eingeschwungener Zustand",
+   "skript": "Kap. 10.1, S. 199–201"
+  },
+  {
+   "id": "t2",
+   "titel": "Komplexe Zeigergrößen",
+   "skript": "Kap. 10.2, S. 201–207"
+  },
+  {
+   "id": "t3",
+   "titel": "Kirchhoff und Bauelemente in Zeigerdarstellung",
+   "skript": "Kap. 10.3, S. 207–209"
+  },
+  {
+   "id": "t4",
+   "titel": "Energie und Leistung",
+   "skript": "Kap. 10.4, ab S. 209"
+  }
+ ],
+ "aufgaben": [
+  {
+   "id": "a1",
+   "art": "altklausur",
+   "stufe": "kern",
+   "text": "WS 23/24 W, Aufgabe 5",
+   "pdfSeite": 12,
+   "loesung": true
+  },
+  {
+   "id": "a2",
+   "art": "altklausur",
+   "stufe": "kern",
+   "text": "WS 25/26 W, Aufgabe 5: Überlagerung von Signalen",
+   "pdfSeite": 11,
+   "loesung": true,
+   "themen": [
+    "t1",
+    "t2"
+   ]
+  },
+  {
+   "id": "a3",
+   "art": "altklausur",
+   "stufe": "kern",
+   "text": "WS 22/23, Aufgabe 6",
+   "pdfSeite": 12,
+   "loesung": true,
+   "themen": [
+    "t1",
+    "t2"
+   ]
+  },
+  {
+   "id": "a4",
+   "art": "altklausur",
+   "stufe": "bonus",
+   "text": "WS 23/24, Aufgabe 5",
+   "pdfSeite": 12,
+   "loesung": true
+  },
+  {
+   "id": "a5",
+   "art": "altklausur",
+   "stufe": "bonus",
+   "text": "WS 22/23 W, Aufgabe 5",
+   "pdfSeite": 12,
+   "loesung": true,
+   "themen": [
+    "t2",
+    "t4"
+   ]
+  },
+  {
+   "id": "a6",
+   "art": "uebung",
+   "stufe": "bonus",
+   "text": "Aufgaben 10.1 Zeiger und Steady-State-Antwort, 10.2 Komplexe Leistung, 10.3 Zeigergrößen",
+   "pdfSeite": "115–116",
+   "quelle": "Übungsskript WS 26/27",
+   "details": "Das Übungsskript enthält keine Lösungen."
+  },
+  {
+   "id": "a7",
+   "art": "uebung",
+   "stufe": "bonus",
+   "text": "Aufgaben 10.4 Knotenspannungsanalyse mit Zeigern, 10.5 GL-Glied",
+   "pdfSeite": "117–118",
+   "themen": [
+    "t3"
+   ],
+   "quelle": "Übungsskript WS 26/27",
+   "details": "Das Übungsskript enthält keine Lösungen."
+  }
+ ],
+ "zfLinks": [
+  {
+   "doc": "st",
+   "seite": 56,
+   "text": "Lange Zusammenfassung S. 56–57"
+  },
+  {
+   "doc": "st",
+   "seite": 57,
+   "text": "Rezept S. 57"
+  }
+ ],
+ "karten": "Lernset Schaltungstheorie, Kapitel „10 Komplexe Wechselstromrechnung“",
+ "ablauf": "5 min Abfrage, 10 min Slideshow, 90 min Themen und Aufgaben, 15 min Abschlussabfrage."
+}

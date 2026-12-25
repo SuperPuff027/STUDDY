@@ -1,0 +1,130 @@
+{
+ "id": "2027-01-18-2",
+ "datum": "2027-01-18",
+ "block": 2,
+ "fach": "digitaltechnik",
+ "titel": "Kombinatorische Schaltnetze",
+ "beschreibung": "Du baust Multiplexer, Addierer und Komparatoren aus Gattern und bestimmst ihre Verzögerung.",
+ "dauerMin": 120,
+ "abfrageVon": "2027-01-08-2",
+ "themen": [
+  {
+   "id": "t1",
+   "titel": "Kombinatorisches Schaltnetz und Multiplexer",
+   "skript": "S. 46–47 (PDF S. 56–57)"
+  },
+  {
+   "id": "t2",
+   "titel": "Volladdierer und Ripple-Carry-Addierer",
+   "skript": "S. 47–49 (PDF S. 57–59)"
+  },
+  {
+   "id": "t3",
+   "titel": "Addierer/Subtrahierer und Barrel Shifter",
+   "skript": "S. 49 (PDF S. 59)"
+  },
+  {
+   "id": "t4",
+   "titel": "Komparatoren",
+   "skript": "S. 50 (PDF S. 60)"
+  }
+ ],
+ "aufgaben": [
+  {
+   "id": "a1",
+   "art": "altklausur",
+   "stufe": "kern",
+   "text": "WS 25/26 W, Aufgabe 3: Kombinatorische Schaltung",
+   "pdfSeite": 4,
+   "loesung": true,
+   "themen": [
+    "t1"
+   ],
+   "quelle": "dt2526_exam_wdh.pdf"
+  },
+  {
+   "id": "a2",
+   "art": "altklausur",
+   "stufe": "kern",
+   "text": "WS 22/23, Aufgaben 3 und 5: Schaltungsentwurf und Timing",
+   "pdfSeite": "4 und 8",
+   "loesung": true,
+   "themen": [
+    "t2",
+    "t4"
+   ],
+   "quelle": "dt2223_exam.pdf"
+  },
+  {
+   "id": "a3",
+   "art": "zentraluebung",
+   "stufe": "kern",
+   "text": "ZÜ 6: Multiplexer, Zentralübungsteil 3.2, Aufgaben 1 bis 7",
+   "pdfSeite": 19,
+   "loesung": true,
+   "themen": [
+    "t1"
+   ],
+   "quelle": "Aufgabenskript"
+  },
+  {
+   "id": "a4",
+   "art": "zentraluebung",
+   "stufe": "kern",
+   "text": "ZÜ 7: Addierer, Zentralübungsteil 3.2, Aufgaben 8 bis 13",
+   "pdfSeite": "20–21",
+   "loesung": true,
+   "themen": [
+    "t2"
+   ],
+   "quelle": "Aufgabenskript"
+  },
+  {
+   "id": "a5",
+   "art": "altklausur",
+   "stufe": "bonus",
+   "text": "WS 23/24 W, Aufgabe 3: Schaltungsentwurf",
+   "pdfSeite": 6,
+   "loesung": true,
+   "quelle": "dt2324_exam_wdh.pdf"
+  },
+  {
+   "id": "a6",
+   "art": "altklausur",
+   "stufe": "bonus",
+   "text": "WS 21/22 W, Aufgabe 6: Parity mit Multiplexern",
+   "pdfSeite": 9,
+   "loesung": true,
+   "themen": [
+    "t1"
+   ],
+   "quelle": "dt2122_exam_wdh.pdf"
+  },
+  {
+   "id": "a7",
+   "art": "tutor",
+   "stufe": "bonus",
+   "text": "TÜ 5: Multiplexer, Tutorteil 3.2, Aufgaben 1 und 2",
+   "pdfSeite": "39–40",
+   "loesung": true,
+   "themen": [
+    "t1"
+   ],
+   "quelle": "Aufgabenskript"
+  },
+  {
+   "id": "a8",
+   "art": "tutor",
+   "stufe": "bonus",
+   "text": "Tutorteil 3.2, Aufgaben 3 bis 6: Addierer und Verzögerung",
+   "pdfSeite": "41–42",
+   "themen": [
+    "t2"
+   ],
+   "quelle": "Aufgabenskript",
+   "details": "Eine Musterlösung zu diesen Aufgaben liegt mir nicht vor."
+  }
+ ],
+ "karten": "Lernset Digitaltechnik, Kapitel 4.2",
+ "ablauf": "5 min Abfrage, 10 min Slideshow, 90 min Themen und Aufgaben, 15 min Abschlussabfrage. Skriptseiten aus dem Skript-Text (Teil II), die PDF-Seite ist jeweils 10 höher."
+}

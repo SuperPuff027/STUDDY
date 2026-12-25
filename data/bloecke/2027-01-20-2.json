@@ -1,0 +1,131 @@
+{
+ "id": "2027-01-20-2",
+ "datum": "2027-01-20",
+ "block": 2,
+ "fach": "digitaltechnik",
+ "titel": "Zustandsautomaten und Speicher",
+ "beschreibung": "Du unterscheidest Moore und Mealy, zeichnest Zustandsdiagramme und füllst Zeitdiagramme aus. Speicher kam zuletzt in WS 12/13 W dran und ist hier nur Bonus.",
+ "dauerMin": 120,
+ "abfrageVon": "2027-01-19-2",
+ "themen": [
+  {
+   "id": "t1",
+   "titel": "Endlicher Automat, Moore und Mealy",
+   "skript": "S. 57 (PDF S. 67)"
+  },
+  {
+   "id": "t2",
+   "titel": "Für die Praxis relevante FSMs",
+   "skript": "S. 58 (PDF S. 68)"
+  },
+  {
+   "id": "t3",
+   "titel": "Fallstudie Block Parity",
+   "skript": "S. 58–62 (PDF S. 68–72)"
+  },
+  {
+   "id": "t4",
+   "titel": "Adressierbarer Speicher: DRAM, SRAM, Flash",
+   "skript": "S. 67–76 (PDF S. 77–86)"
+  }
+ ],
+ "aufgaben": [
+  {
+   "id": "a1",
+   "art": "altklausur",
+   "stufe": "kern",
+   "text": "WS 24/25, Aufgabe 5: FSM",
+   "pdfSeite": 8,
+   "loesung": true,
+   "themen": [
+    "t1"
+   ],
+   "quelle": "dt2425_exam.pdf"
+  },
+  {
+   "id": "a2",
+   "art": "altklausur",
+   "stufe": "kern",
+   "text": "WS 23/24, Aufgabe 5: FSM",
+   "pdfSeite": 7,
+   "loesung": true,
+   "themen": [
+    "t1"
+   ],
+   "quelle": "dt2324_exam.pdf"
+  },
+  {
+   "id": "a3",
+   "art": "altklausur",
+   "stufe": "kern",
+   "text": "WS 23/24 W, Aufgabe 5: FSM",
+   "pdfSeite": 9,
+   "loesung": true,
+   "themen": [
+    "t1"
+   ],
+   "quelle": "dt2324_exam_wdh.pdf"
+  },
+  {
+   "id": "a4",
+   "art": "aufgabenskript",
+   "stufe": "kern",
+   "text": "Zentralübungsteil 3.3, Aufgaben 8 bis 11: Moore- und Mealy-Automat",
+   "pdfSeite": "24",
+   "themen": [
+    "t1"
+   ],
+   "quelle": "Aufgabenskript",
+   "details": "Eine Musterlösung zu diesen Aufgaben liegt mir nicht vor."
+  },
+  {
+   "id": "a5",
+   "art": "altklausur",
+   "stufe": "bonus",
+   "text": "WS 24/25 W, Aufgabe 5: FSM",
+   "pdfSeite": 9,
+   "loesung": true,
+   "themen": [
+    "t1"
+   ],
+   "quelle": "dt2425_exam_wdh.pdf"
+  },
+  {
+   "id": "a6",
+   "art": "aufgabenskript",
+   "stufe": "bonus",
+   "text": "Tutorteil 3.3, Aufgaben 5 bis 7: Zustandsdiagramm",
+   "pdfSeite": "45",
+   "themen": [
+    "t1",
+    "t2"
+   ],
+   "quelle": "Aufgabenskript"
+  },
+  {
+   "id": "a7",
+   "art": "aufgabenskript",
+   "stufe": "bonus",
+   "text": "Zentralübungsteil 4.1 Speicher",
+   "pdfSeite": "26–28",
+   "themen": [
+    "t4"
+   ],
+   "quelle": "Aufgabenskript"
+  },
+  {
+   "id": "a8",
+   "art": "altklausur",
+   "stufe": "bonus",
+   "text": "WS 12/13 W, Aufgabe 6: Speicher",
+   "pdfSeite": 10,
+   "loesung": true,
+   "themen": [
+    "t4"
+   ],
+   "quelle": "dt1213_exam_wdh.pdf"
+  }
+ ],
+ "karten": "Lernset Digitaltechnik, Kapitel 4.3 und 5",
+ "ablauf": "5 min Abfrage, 10 min Slideshow, 90 min Themen und Aufgaben, 15 min Abschlussabfrage. Skriptseiten aus dem Skript-Text (Teil II), die PDF-Seite ist jeweils 10 höher. An diesem Tag gibt es nur diesen einen Block."
+}

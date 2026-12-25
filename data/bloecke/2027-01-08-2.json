@@ -1,0 +1,103 @@
+{
+ "id": "2027-01-08-2",
+ "datum": "2027-01-08",
+ "block": 2,
+ "fach": "computertechnik",
+ "titel": "Cache und Komponenten von Computersystemen",
+ "beschreibung": "Du zerlegst Adressen in Schlüssel, Rahmen und Byteauswahl und rechnest Zugriffszeiten aus. Dazu die Wissensfragen aus Aufgabe 1 der Probeklausuren.",
+ "dauerMin": 120,
+ "abfrageVon": "2027-01-07-2",
+ "themen": [
+  {
+   "id": "t1",
+   "titel": "Motivation, Speicherhierarchie, Begriffe",
+   "skript": "Kap. 8.1–8.3, S. 299–304"
+  },
+  {
+   "id": "t2",
+   "titel": "Direkt abgebildeter Cache",
+   "skript": "Kap. 8.4, S. 305–307"
+  },
+  {
+   "id": "t3",
+   "titel": "Voll- und set-assoziativer Cache",
+   "skript": "Kap. 8.5–8.6, S. 308–311"
+  },
+  {
+   "id": "t4",
+   "titel": "Komponenten: Festplatte, Netzteil, Harvard und von Neumann"
+  }
+ ],
+ "aufgaben": [
+  {
+   "id": "a1",
+   "art": "probeklausur",
+   "stufe": "kern",
+   "text": "Probeklausur 1, Aufgabe 8: Cache",
+   "pdfSeite": 18,
+   "loesung": true,
+   "themen": [
+    "t1",
+    "t2",
+    "t3"
+   ]
+  },
+  {
+   "id": "a2",
+   "art": "probeklausur",
+   "stufe": "kern",
+   "text": "Probeklausur 3, Aufgabe 8: Cachespeicher",
+   "pdfSeite": 20,
+   "loesung": true,
+   "themen": [
+    "t1",
+    "t2"
+   ]
+  },
+  {
+   "id": "a3",
+   "art": "probeklausur",
+   "stufe": "kern",
+   "text": "Probeklausur 5, Aufgabe 7: Cachespeicher",
+   "pdfSeite": 18,
+   "loesung": true,
+   "themen": [
+    "t1",
+    "t2"
+   ]
+  },
+  {
+   "id": "a4",
+   "art": "probeklausur",
+   "stufe": "kern",
+   "text": "Probeklausur 1 bis 5, jeweils Aufgabe 1: Komponenten Computer-Systeme",
+   "pdfSeite": 3,
+   "loesung": true,
+   "themen": [
+    "t4"
+   ],
+   "details": "Im Computertechnik-Skript habe ich zu Festplatte, Netzteil und Grafikkarte kein Kapitel gefunden. Die Lösungen der Probeklausuren sind hier die Quelle."
+  },
+  {
+   "id": "a5",
+   "art": "probeklausur",
+   "stufe": "bonus",
+   "text": "Probeklausur 2 und 4, Cache-Aufgabe",
+   "pdfSeite": 18,
+   "loesung": true,
+   "themen": [
+    "t1",
+    "t3"
+   ]
+  }
+ ],
+ "zfLinks": [
+  {
+   "doc": "ct",
+   "seite": 15,
+   "text": "Zusammenfassung S. 15–16 (Kapitel 8)"
+  }
+ ],
+ "karten": "Lernset Computertechnik, Kapitel „8 Cache“",
+ "ablauf": "5 min Abfrage, 10 min Slideshow, 90 min Themen und Aufgaben, 15 min Abschlussabfrage."
+}

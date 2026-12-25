@@ -388,6 +388,164 @@ block('2027-01-06', 2, 'digitaltechnik', 'MOSFET und CMOS',
           au('a8', 'aufgabenskript', 'Tutorteil 2.1 bis 2.3: MOSFET, Sourceschaltung, Inverter, Gatterentwurf', 'bonus', pdf='31–36'),
       ], karten='Lernset Digitaltechnik, Kapitel 3.1, 3.2 und 3.3', ablauf=ABLAUF + ' Skriptseiten aus dem Skript-Text (Teil II), die PDF-Seite ist jeweils 10 höher.')
 
+# ---------------------------------------------------------------- Ab 7.1.: Lücken aus der Prognose
+UE = 'Übungsskript WS 26/27'
+UE_HINWEIS = ' Das Übungsskript enthält keine Lösungen.'
+block('2027-01-07', 1, 'schaltungstheorie', 'Nicht spannungsgesteuerte Elemente in der Knotenspannungsanalyse',
+      'Du wandelst Quellen, Widerstände und Nulloren so um, dass die reduzierte Knotenspannungsanalyse funktioniert. Die Vorbereitung der KSA kam in 14 von 16 Altklausuren vor.', [
+          th('t1', 'Quellenumwandlung', 'Kap. 7.10.1, S. 156–157'),
+          th('t2', 'Ohm’sches Gesetz: Widerstand als Leitwert', 'Kap. 7.10.2, S. 157–158'),
+          th('t3', 'Dualwandlung mit Gyrator', 'Kap. 7.10.3, S. 158–161'),
+          th('t4', 'Nulloreinbau', 'Kap. 7.10.4, S. 161–162'),
+          th('t5', 'Beispielschaltung', 'Kap. 7.11, S. 162–164'),
+      ], [
+          au('a1', 'altklausur', 'WS 24/25 W, Aufgabe 1', pdf='2–3', loesung=True),
+          au('a2', 'altklausur', 'WS 23/24 W, Aufgabe 1 e bis h', pdf='3–4', loesung=True),
+          au('a3', 'altklausur', 'WS 21/22, Aufgabe 1 g und h', 'bonus', pdf=4, loesung=True, themen=['t4']),
+          au('a4', 'altklausur', 'WS 22/23, Aufgabe 1 e bis g', 'bonus', pdf='3–4', loesung=True, themen=['t3', 't4']),
+      ], zfLinks=[zl('st', 44, 'Lange Zusammenfassung S. 44–45')],
+      karten='Lernset Schaltungstheorie, Kapitel „7 Allgemeine Analyseverfahren“', ablauf=ABLAUF)
+
+block('2027-01-07', 2, 'computertechnik', 'Pipelining',
+      'Du erkennst Konflikte in der MMIX-Pipeline und trägst die Pipeline-Register ein. Pipelining kam in allen 5 Probeklausuren vor.', [
+          th('t1', 'Pipelining-Datenpfad', 'Kap. 7.1, S. 282–284'),
+          th('t2', 'Datenkonflikte, Stall und Forwarding', 'Kap. 7.2, S. 285–293'),
+          th('t3', 'Strukturkonflikte', 'Kap. 7.2, S. 294–295'),
+          th('t4', 'Steuerungskonflikte', 'Kap. 7.2, S. 296–298'),
+      ], [
+          au('a1', 'probeklausur', f'{PK} 1, Aufgabe 7: Pipelining', pdf='16–17', loesung=True),
+          au('a2', 'probeklausur', f'{PK} 2, Aufgabe 6: Pipelining', pdf='16–17', loesung=True, themen=['t2', 't3']),
+          au('a3', 'probeklausur', f'{PK} 4, Aufgabe 6: Pipelining', pdf='16–17', loesung=True, themen=['t2', 't3']),
+          au('a4', 'probeklausur', f'{PK} 3, Aufgabe 7: Pipelining', 'bonus', pdf='18–19', loesung=True),
+          au('a5', 'probeklausur', f'{PK} 5, Aufgabe 6: Pipelining', 'bonus', pdf='16–17', loesung=True),
+      ], zfLinks=[zl('ct', 14, 'Zusammenfassung S. 14–15 (Kapitel 7)')],
+      karten='Lernset Computertechnik, Kapitel „7 Pipelining“', ablauf=ABLAUF)
+
+block('2027-01-08', 1, 'schaltungstheorie', 'Eintore, Zweipolersatzschaltung und Dualität',
+      'Du ersetzt eine lineare Quelle durch Thévenin oder Norton, addierst Kennlinien und zeichnest duale Schaltungen. Dualwandlung kam in 12 von 16 Altklausuren vor, Zweipolersatzschaltungen in 11.', [
+          th('t1', 'Dualität von Eintoren', 'Kap. 3.2.4, S. 18–20'),
+          th('t2', 'Eintorgrundschaltungen und Kennlinienaddition', 'Kap. 3.5, S. 27–34'),
+          th('t3', 'Lineare Quellen', 'Kap. 3.6, S. 34–38'),
+          th('t4', 'Dioden und stückweise lineare Widerstände', 'Kap. 3.4 und 3.7, S. 25–27 und 38–41'),
+          th('t5', 'Duales Netzwerk', 'Kap. 8.1, S. 165–167'),
+          th('t6', 'Zweipolersatzschaltungen', 'Kap. 8.3.2, S. 171–174'),
+      ], [
+          au('a1', 'altklausur', 'WS 24/25 W, Aufgabe 3: Zweipolersatzschaltung', pdf=6, loesung=True, themen=['t3', 't5', 't6']),
+          au('a2', 'altklausur', 'WS 21/22, Aufgabe 2: Zweipolersatzschaltung', pdf=5, loesung=True, themen=['t2', 't3', 't6']),
+          au('a3', 'altklausur', 'Kurzfragen WS 22/23, Aufgabe 7 d und e', pdf=14, loesung=True, themen=['t5', 't6']),
+          au('a4', 'altklausur', 'WS 21/22 W, Aufgabe 4: Zweipolersatzschaltung', 'bonus', pdf=11, loesung=True, themen=['t5', 't6']),
+          au('a5', 'altklausur', 'WS 19/20, Aufgabe 4: Eintorschaltung', 'bonus', pdf=9, loesung=True, themen=['t2', 't4']),
+          au('a6', 'uebung', 'Aufgaben 3.3 Dualwandlung, 3.4 Resistive Schaltungen und Dualität, 3.15 Dualität', 'bonus', pdf='14–15 und 25', quelle=UE, themen=['t1', 't5'], details=UE_HINWEIS.strip()),
+          au('a7', 'uebung', 'Aufgaben 8.1 Zweipolersatzschaltung und Leistungsanpassung, 8.4 Mayer-Norton-Ersatzschaltbild', 'bonus', pdf='101 und 104', quelle=UE, themen=['t6'], details=UE_HINWEIS.strip()),
+          au('a8', 'uebung', 'Aufgaben 3.11 Eintorverschaltungen, 3.14 Diodenkennlinien', 'bonus', pdf='22 und 25', quelle=UE, themen=['t2', 't4'], details=UE_HINWEIS.strip()),
+      ], zfLinks=[zl('st', 8, 'Lange Zusammenfassung S. 8–9 (Dualität)'), zl('st', 46, 'Lange Zusammenfassung S. 46–49 (duales Netzwerk, Zweipolersatzschaltungen)')],
+      karten='Lernset Schaltungstheorie, Kapitel „3 Resistive Eintore“ und „8 Netzwerkeigenschaften“', ablauf=ABLAUF)
+
+block('2027-01-08', 2, 'computertechnik', 'Cache und Komponenten von Computersystemen',
+      'Du zerlegst Adressen in Schlüssel, Rahmen und Byteauswahl und rechnest Zugriffszeiten aus. Dazu die Wissensfragen aus Aufgabe 1 der Probeklausuren.', [
+          th('t1', 'Motivation, Speicherhierarchie, Begriffe', 'Kap. 8.1–8.3, S. 299–304'),
+          th('t2', 'Direkt abgebildeter Cache', 'Kap. 8.4, S. 305–307'),
+          th('t3', 'Voll- und set-assoziativer Cache', 'Kap. 8.5–8.6, S. 308–311'),
+          th('t4', 'Komponenten: Festplatte, Netzteil, Harvard und von Neumann'),
+      ], [
+          au('a1', 'probeklausur', f'{PK} 1, Aufgabe 8: Cache', pdf=18, loesung=True, themen=['t1', 't2', 't3']),
+          au('a2', 'probeklausur', f'{PK} 3, Aufgabe 8: Cachespeicher', pdf=20, loesung=True, themen=['t1', 't2']),
+          au('a3', 'probeklausur', f'{PK} 5, Aufgabe 7: Cachespeicher', pdf=18, loesung=True, themen=['t1', 't2']),
+          au('a4', 'probeklausur', f'{PK} 1 bis 5, jeweils Aufgabe 1: Komponenten Computer-Systeme', pdf=3, loesung=True, themen=['t4'],
+             details='Im Computertechnik-Skript habe ich zu Festplatte, Netzteil und Grafikkarte kein Kapitel gefunden. Die Lösungen der Probeklausuren sind hier die Quelle.'),
+          au('a5', 'probeklausur', f'{PK} 2 und 4, Cache-Aufgabe', 'bonus', pdf=18, loesung=True, themen=['t1', 't3']),
+      ], zfLinks=[zl('ct', 15, 'Zusammenfassung S. 15–16 (Kapitel 8)')],
+      karten='Lernset Computertechnik, Kapitel „8 Cache“', ablauf=ABLAUF)
+
+block('2027-01-18', 1, 'schaltungstheorie', 'Reaktive Netzwerkelemente',
+      'Du rechnest mit Ladung und Fluss, bestimmst Zeitverläufe und die gespeicherte Energie. Arbeit oder Energie kam in 10 von 16 Altklausuren vor.', [
+          th('t1', 'Reaktive Eintore, Kennlinien und Beschreibungsformen', 'Kap. 9.1–9.2, S. 179–182'),
+          th('t2', 'Dualität reaktiver Elemente', 'Kap. 9.3, S. 182–184'),
+          th('t3', 'Eigenschaften: Linearität, Gedächtnis, Stetigkeit, Verlustfreiheit', 'Kap. 9.4.1–9.4.5, S. 184–189'),
+          th('t4', 'Energiespeicherung', 'Kap. 9.4.6, S. 189–191'),
+          th('t5', 'Zusammenschaltung, kapazitive und induktive Mehrtore', 'Kap. 9.5–9.6, S. 191–198'),
+      ], [
+          au('a1', 'altklausur', 'WS 23/24, Aufgabe 4: Nichtlineare Reaktanzen', pdf=10, loesung=True, themen=['t1', 't3', 't4']),
+          au('a2', 'altklausur', 'WS 22/23 W, Aufgabe 4: Nichtlineare Induktivität', pdf=9, loesung=True, themen=['t1', 't2', 't4']),
+          au('a3', 'altklausur', 'WS 25/26 W, Aufgabe 4: Zweitor mit Reaktanzen', pdf=9, loesung=True, themen=['t5']),
+          au('a4', 'altklausur', 'WS 22/23, Aufgabe 2: Memristor als Batteriemodell', 'bonus', pdf=5, loesung=True, themen=['t1', 't4']),
+          au('a5', 'altklausur', 'WS 24/25 W, Aufgabe 5: Reaktives Zweitor', 'bonus', pdf=10, loesung=True, themen=['t3', 't5']),
+          au('a6', 'uebung', 'Aufgaben 9.3 und 9.6 Nichtlineare Induktivität, 9.8 Memristor', 'bonus', pdf='106, 109 und 111', quelle=UE, themen=['t1', 't4'], details=UE_HINWEIS.strip()),
+          au('a7', 'uebung', 'Aufgaben 9.4 und 9.5 Kapazitives Zweitor, 9.7 Gyratorschaltung', 'bonus', pdf='107–110', quelle=UE, themen=['t2', 't5'], details=UE_HINWEIS.strip()),
+      ], zfLinks=[zl('st', 50, 'Lange Zusammenfassung S. 50–55')],
+      karten='Lernset Schaltungstheorie, Kapitel „9 Reaktive Netzwerkelemente“', ablauf=ABLAUF)
+
+block('2027-01-18', 2, 'digitaltechnik', 'Kombinatorische Schaltnetze',
+      'Du baust Multiplexer, Addierer und Komparatoren aus Gattern und bestimmst ihre Verzögerung.', [
+          th('t1', 'Kombinatorisches Schaltnetz und Multiplexer', 'S. 46–47 (PDF S. 56–57)'),
+          th('t2', 'Volladdierer und Ripple-Carry-Addierer', 'S. 47–49 (PDF S. 57–59)'),
+          th('t3', 'Addierer/Subtrahierer und Barrel Shifter', 'S. 49 (PDF S. 59)'),
+          th('t4', 'Komparatoren', 'S. 50 (PDF S. 60)'),
+      ], [
+          au('a1', 'altklausur', 'WS 25/26 W, Aufgabe 3: Kombinatorische Schaltung', pdf=4, loesung=True, quelle='dt2526_exam_wdh.pdf', themen=['t1']),
+          au('a2', 'altklausur', 'WS 22/23, Aufgaben 3 und 5: Schaltungsentwurf und Timing', pdf='4 und 8', loesung=True, quelle='dt2223_exam.pdf', themen=['t2', 't4']),
+          au('a3', 'zentraluebung', 'ZÜ 6: Multiplexer, Zentralübungsteil 3.2, Aufgaben 1 bis 7', pdf=19, loesung=True, quelle=AS, themen=['t1']),
+          au('a4', 'zentraluebung', 'ZÜ 7: Addierer, Zentralübungsteil 3.2, Aufgaben 8 bis 13', pdf='20–21', loesung=True, quelle=AS, themen=['t2']),
+          au('a5', 'altklausur', 'WS 23/24 W, Aufgabe 3: Schaltungsentwurf', 'bonus', pdf=6, loesung=True, quelle='dt2324_exam_wdh.pdf'),
+          au('a6', 'altklausur', 'WS 21/22 W, Aufgabe 6: Parity mit Multiplexern', 'bonus', pdf=9, loesung=True, quelle='dt2122_exam_wdh.pdf', themen=['t1']),
+          au('a7', 'tutor', 'TÜ 5: Multiplexer, Tutorteil 3.2, Aufgaben 1 und 2', 'bonus', pdf='39–40', loesung=True, quelle=AS, themen=['t1']),
+          au('a8', 'tutor', 'Tutorteil 3.2, Aufgaben 3 bis 6: Addierer und Verzögerung', 'bonus', pdf='41–42', quelle=AS, themen=['t2'],
+             details='Eine Musterlösung zu diesen Aufgaben liegt mir nicht vor.'),
+      ], karten='Lernset Digitaltechnik, Kapitel 4.2', ablauf=ABLAUF + ' Skriptseiten aus dem Skript-Text (Teil II), die PDF-Seite ist jeweils 10 höher.')
+
+block('2027-01-19', 1, 'schaltungstheorie', 'Komplexe Wechselstromrechnung',
+      'Du rechnest mit Zeigern, gibst die Steady-State-Antwort im Zeitbereich an und bestimmst Wirk- und Blindleistung. Wechselstromrechnung kam in 15 von 16 Altklausuren vor.', [
+          th('t1', 'Sinusförmige Erregung und eingeschwungener Zustand', 'Kap. 10.1, S. 199–201'),
+          th('t2', 'Komplexe Zeigergrößen', 'Kap. 10.2, S. 201–207'),
+          th('t3', 'Kirchhoff und Bauelemente in Zeigerdarstellung', 'Kap. 10.3, S. 207–209'),
+          th('t4', 'Energie und Leistung', 'Kap. 10.4, ab S. 209'),
+      ], [
+          au('a1', 'altklausur', 'WS 23/24 W, Aufgabe 5', pdf=12, loesung=True),
+          au('a2', 'altklausur', 'WS 25/26 W, Aufgabe 5: Überlagerung von Signalen', pdf=11, loesung=True, themen=['t1', 't2']),
+          au('a3', 'altklausur', 'WS 22/23, Aufgabe 6', pdf=12, loesung=True, themen=['t1', 't2']),
+          au('a4', 'altklausur', 'WS 23/24, Aufgabe 5', 'bonus', pdf=12, loesung=True),
+          au('a5', 'altklausur', 'WS 22/23 W, Aufgabe 5', 'bonus', pdf=12, loesung=True, themen=['t2', 't4']),
+          au('a6', 'uebung', 'Aufgaben 10.1 Zeiger und Steady-State-Antwort, 10.2 Komplexe Leistung, 10.3 Zeigergrößen', 'bonus', pdf='115–116', quelle=UE, details=UE_HINWEIS.strip()),
+          au('a7', 'uebung', 'Aufgaben 10.4 Knotenspannungsanalyse mit Zeigern, 10.5 GL-Glied', 'bonus', pdf='117–118', quelle=UE, themen=['t3'], details=UE_HINWEIS.strip()),
+      ], zfLinks=[zl('st', 56, 'Lange Zusammenfassung S. 56–57'), zl('st', 57, 'Rezept S. 57')],
+      karten='Lernset Schaltungstheorie, Kapitel „10 Komplexe Wechselstromrechnung“', ablauf=ABLAUF)
+
+block('2027-01-19', 2, 'digitaltechnik', 'Schaltwerke: Timing und Pipelining',
+      'Du findest den längsten und kürzesten Pfad, berechnest die maximale Taktfrequenz, prüfst die Hold-Bedingung und setzt Pipelineregister. Das kam in allen 10 Klausuren der letzten 5 Jahre vor.', [
+          th('t1', 'Sequentielles Schaltwerk, Latch und Flip-Flop', 'S. 50–52 (PDF S. 60–62)'),
+          th('t2', 'Zeitbedingungen: Setup und Hold', 'S. 53 (PDF S. 63)'),
+          th('t3', 'Timing-Analyse: längster Pfad und maximale Taktfrequenz', 'S. 53–55 (PDF S. 63–65)'),
+          th('t4', 'Pipelining, Latenz und Durchsatz', 'S. 55–56 (PDF S. 65–66)'),
+          th('t5', 'Parallele Verarbeitung', 'S. 56–57 (PDF S. 66–67)'),
+      ], [
+          au('a1', 'altklausur', 'WS 24/25, Aufgabe 4: Sequenzielle Logik', pdf=6, loesung=True, quelle='dt2425_exam.pdf'),
+          au('a2', 'altklausur', 'WS 25/26 W, Aufgabe 4: Sequentielle Schaltung', pdf=6, loesung=True, quelle='dt2526_exam_wdh.pdf'),
+          au('a3', 'altklausur', 'WS 22/23, Aufgabe 4: Sequenzielle Logik', pdf=6, loesung=True, quelle='dt2223_exam.pdf'),
+          au('a4', 'aufgabenskript', 'Zentralübungsteil 3.3, Aufgaben 1 bis 7', pdf='22–24', quelle=AS, themen=['t2', 't3', 't4'],
+             details='Eine Musterlösung zu diesen Aufgaben liegt mir nicht vor.'),
+          au('a5', 'altklausur', 'WS 23/24, Aufgabe 4: Sequenzielle Logik', 'bonus', pdf=6, loesung=True, quelle='dt2324_exam.pdf'),
+          au('a6', 'altklausur', 'WS 21/22 W, Aufgabe 5: Pipelining', 'bonus', pdf=7, loesung=True, quelle='dt2122_exam_wdh.pdf'),
+          au('a7', 'aufgabenskript', 'Tutorteil 3.3, Aufgaben 1 bis 4', 'bonus', pdf='43–44', quelle=AS, themen=['t1', 't3']),
+      ], karten='Lernset Digitaltechnik, Kapitel 4.3', ablauf=ABLAUF + ' Skriptseiten aus dem Skript-Text (Teil II), die PDF-Seite ist jeweils 10 höher.')
+
+block('2027-01-20', 2, 'digitaltechnik', 'Zustandsautomaten und Speicher',
+      'Du unterscheidest Moore und Mealy, zeichnest Zustandsdiagramme und füllst Zeitdiagramme aus. Speicher kam zuletzt in WS 12/13 W dran und ist hier nur Bonus.', [
+          th('t1', 'Endlicher Automat, Moore und Mealy', 'S. 57 (PDF S. 67)'),
+          th('t2', 'Für die Praxis relevante FSMs', 'S. 58 (PDF S. 68)'),
+          th('t3', 'Fallstudie Block Parity', 'S. 58–62 (PDF S. 68–72)'),
+          th('t4', 'Adressierbarer Speicher: DRAM, SRAM, Flash', 'S. 67–76 (PDF S. 77–86)'),
+      ], [
+          au('a1', 'altklausur', 'WS 24/25, Aufgabe 5: FSM', pdf=8, loesung=True, quelle='dt2425_exam.pdf', themen=['t1']),
+          au('a2', 'altklausur', 'WS 23/24, Aufgabe 5: FSM', pdf=7, loesung=True, quelle='dt2324_exam.pdf', themen=['t1']),
+          au('a3', 'altklausur', 'WS 23/24 W, Aufgabe 5: FSM', pdf=9, loesung=True, quelle='dt2324_exam_wdh.pdf', themen=['t1']),
+          au('a4', 'aufgabenskript', 'Zentralübungsteil 3.3, Aufgaben 8 bis 11: Moore- und Mealy-Automat', pdf='24', quelle=AS, themen=['t1'],
+             details='Eine Musterlösung zu diesen Aufgaben liegt mir nicht vor.'),
+          au('a5', 'altklausur', 'WS 24/25 W, Aufgabe 5: FSM', 'bonus', pdf=9, loesung=True, quelle='dt2425_exam_wdh.pdf', themen=['t1']),
+          au('a6', 'aufgabenskript', 'Tutorteil 3.3, Aufgaben 5 bis 7: Zustandsdiagramm', 'bonus', pdf='45', quelle=AS, themen=['t1', 't2']),
+          au('a7', 'aufgabenskript', 'Zentralübungsteil 4.1 Speicher', 'bonus', pdf='26–28', quelle=AS, themen=['t4']),
+          au('a8', 'altklausur', 'WS 12/13 W, Aufgabe 6: Speicher', 'bonus', pdf=10, loesung=True, quelle='dt1213_exam_wdh.pdf', themen=['t4']),
+      ], karten='Lernset Digitaltechnik, Kapitel 4.3 und 5', ablauf=ABLAUF + ' Skriptseiten aus dem Skript-Text (Teil II), die PDF-Seite ist jeweils 10 höher. An diesem Tag gibt es nur diesen einen Block.')
+
 # ---------------------------------------------------------------- Plan
 SAETZE = {
     '2026-12-27': 'Der erste Lerntag. Zwei Blöcke, je zwei Stunden.',
@@ -398,7 +556,12 @@ SAETZE = {
     '2027-01-03': 'Analysis und Lineare Algebra.',
     '2027-01-04': 'Analyseverfahren und das erste Mal Digitaltechnik.',
     '2027-01-05': 'Datentypen und Differentialrechnung.',
-    '2027-01-06': 'Der letzte Tag mit festen Blöcken in den Ferien.',
+    '2027-01-06': 'Der letzte Tag der Ferienblöcke.',
+    '2027-01-07': 'Kapitel 7.10 und Pipelining. Beide stehen in deinem Plan für diese Woche.',
+    '2027-01-08': 'Ersatzschaltungen, Dualität und Cache. Am 9. und 10.1. ist frei.',
+    '2027-01-18': 'Reaktanzen und Schaltnetze.',
+    '2027-01-19': 'Wechselstromrechnung und Timing.',
+    '2027-01-20': 'Nur ein Block: Zustandsautomaten. Bis zur Probeklausur am 31.1. gibt es danach keine festen Blöcke.',
 }
 FREI = ['2026-12-24', '2026-12-25', '2026-12-26', '2026-12-31', '2027-01-01']
 KLAUSUREN = [

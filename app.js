@@ -317,7 +317,8 @@
         if (!seenZ.has(t.zeitraum.von)) {
           seenZ.add(t.zeitraum.von);
           const z = t.zeitraum;
-          html += `<div class="period"><div class="t">${esc(shortDate(z.von))} bis ${esc(shortDate(z.bis))}${(z.frei || []).length ? ` <span class="tag">frei: ${z.frei.map(shortDate).join(', ')}</span>` : ''}</div>${(z.schwerpunkte || []).map(s => `<div class="s">${chip(s.fach)} ${fmt(s.text)}</div>`).join('')}<div class="s" style="color:var(--ink3)">Die Tagesblöcke kommen noch.</div></div>`;
+          const fr = (z.frei || []).filter(x => x >= d);
+          html += `<div class="period"><div class="t">${esc(shortDate(d))} bis ${esc(shortDate(z.bis))}${fr.length ? ` <span class="tag">frei: ${fr.map(shortDate).join(', ')}</span>` : ''}</div>${(z.schwerpunkte || []).map(s => `<div class="s">${chip(s.fach)} ${fmt(s.text)}</div>`).join('')}<div class="s" style="color:var(--ink3)">${d > z.von ? 'Für diese Tage gibt es noch keine Blöcke.' : 'Die Tagesblöcke kommen noch.'}</div></div>`;
         }
         continue;
       }
@@ -388,7 +389,7 @@
   }
   const ART = [
     ['altklausur', 'Altklausur'], ['probeklausur', 'Probeklausur'], ['zentraluebung', 'Zentralübung'],
-    ['tutor', 'Tutor-/Übungsblatt'], ['praktikum', 'Programmieraufgaben'], ['aufgabenskript', 'Aufgabenskript'], ['karten', 'Berechnungs-Karten'], ['eigene', 'Zum Selberschreiben'],
+    ['tutor', 'Tutor-/Übungsblatt'], ['praktikum', 'Programmieraufgaben'], ['aufgabenskript', 'Aufgabenskript'], ['uebung', 'Übungsskript'], ['karten', 'Berechnungs-Karten'], ['eigene', 'Zum Selberschreiben'],
   ];
   function aufgabenHtml(b) {
     const au = b.aufgaben || [];
@@ -766,10 +767,10 @@
       let html = topbar(backBtn('#menu'), 'Prognose', menuBtn);
       if (d.faecher.length > 1) html += `<div class="pnav">${d.faecher.map(f => `<button style="${fc(f.fach)}" onclick="document.getElementById('pf-${esc(f.fach)}').scrollIntoView({behavior:'smooth'})">${sym(f.fach)}${esc(fach(f.fach).name)}</button>`).join('')}</div>`;
       for (const f of d.faecher) {
-        const uncovered = f.aufgaben.filter(a => !a.block);
+        const uncovered = f.aufgaben.filter(a => !a.block && !a.gemischt);
         const blink = a => (a.block || []).filter(id => blocks[id]).map(id => `<a href="#b/${esc(id)}">Block ${esc(shortDate(blocks[id].datum))}</a>`).join(', ');
         html += `<div class="hero fade-in" id="pf-${esc(f.fach)}" style="${fc(f.fach)}"><div class="k">${sym(f.fach)}${esc(fach(f.fach).name)}</div><h1>Was kommt dran?</h1><p>Ausgewertet: ${esc(f.quelle)}. Gesamtpunkte: ${f.gesamt.join(', ')}.</p></div>`;
-        if (uncovered.length) html += `<div class="box" style="background:#FFF1C9;margin-top:12px"><p><b>Lücke im Plan:</b> ${uncovered.map(a => `${fmt(a.titel)} (${a.anteil} %)`).join(', ')} ${uncovered.length === 1 ? 'hat' : 'haben'} bis zum 6.1. keinen eigenen Block. Zusammen sind das ${uncovered.reduce((x, a) => x + a.anteil, 0)} % der Punkte.</p></div>`;
+        if (uncovered.length) html += `<div class="box" style="background:#FFF1C9;margin-top:12px"><p><b>Lücke im Plan:</b> ${uncovered.map(a => `${fmt(a.titel)} (${a.anteil} %)`).join(', ')} ${uncovered.length === 1 ? 'hat' : 'haben'} keinen eigenen Block. Zusammen sind das ${uncovered.reduce((x, a) => x + a.anteil, 0)} % der Punkte.</p></div>`;
         html += `<div class="sec">Punkte pro Aufgabe</div><div class="list prog">${f.aufgaben.map(a => `<div class="prow"><div class="pt"><b>${fmt(a.titel)}</b><span>${String(a.schnitt).replace('.', ',')} P · ${a.anteil} %</span></div>${bar(Math.min(100, a.anteil * 3))}<div class="pk">${a.punkte.map((x, i) => `<span title="${esc(f.klausuren[i])}">${x || '–'}</span>`).join('')}</div></div>`).join('')}</div>`;
         for (const a of f.aufgaben) {
           const bl = blink(a);

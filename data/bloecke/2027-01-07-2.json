@@ -1,0 +1,91 @@
+{
+ "id": "2027-01-07-2",
+ "datum": "2027-01-07",
+ "block": 2,
+ "fach": "computertechnik",
+ "titel": "Pipelining",
+ "beschreibung": "Du erkennst Konflikte in der MMIX-Pipeline und trägst die Pipeline-Register ein. Pipelining kam in allen 5 Probeklausuren vor.",
+ "dauerMin": 120,
+ "abfrageVon": "2027-01-06-2",
+ "themen": [
+  {
+   "id": "t1",
+   "titel": "Pipelining-Datenpfad",
+   "skript": "Kap. 7.1, S. 282–284"
+  },
+  {
+   "id": "t2",
+   "titel": "Datenkonflikte, Stall und Forwarding",
+   "skript": "Kap. 7.2, S. 285–293"
+  },
+  {
+   "id": "t3",
+   "titel": "Strukturkonflikte",
+   "skript": "Kap. 7.2, S. 294–295"
+  },
+  {
+   "id": "t4",
+   "titel": "Steuerungskonflikte",
+   "skript": "Kap. 7.2, S. 296–298"
+  }
+ ],
+ "aufgaben": [
+  {
+   "id": "a1",
+   "art": "probeklausur",
+   "stufe": "kern",
+   "text": "Probeklausur 1, Aufgabe 7: Pipelining",
+   "pdfSeite": "16–17",
+   "loesung": true
+  },
+  {
+   "id": "a2",
+   "art": "probeklausur",
+   "stufe": "kern",
+   "text": "Probeklausur 2, Aufgabe 6: Pipelining",
+   "pdfSeite": "16–17",
+   "loesung": true,
+   "themen": [
+    "t2",
+    "t3"
+   ]
+  },
+  {
+   "id": "a3",
+   "art": "probeklausur",
+   "stufe": "kern",
+   "text": "Probeklausur 4, Aufgabe 6: Pipelining",
+   "pdfSeite": "16–17",
+   "loesung": true,
+   "themen": [
+    "t2",
+    "t3"
+   ]
+  },
+  {
+   "id": "a4",
+   "art": "probeklausur",
+   "stufe": "bonus",
+   "text": "Probeklausur 3, Aufgabe 7: Pipelining",
+   "pdfSeite": "18–19",
+   "loesung": true
+  },
+  {
+   "id": "a5",
+   "art": "probeklausur",
+   "stufe": "bonus",
+   "text": "Probeklausur 5, Aufgabe 6: Pipelining",
+   "pdfSeite": "16–17",
+   "loesung": true
+  }
+ ],
+ "zfLinks": [
+  {
+   "doc": "ct",
+   "seite": 14,
+   "text": "Zusammenfassung S. 14–15 (Kapitel 7)"
+  }
+ ],
+ "karten": "Lernset Computertechnik, Kapitel „7 Pipelining“",
+ "ablauf": "5 min Abfrage, 10 min Slideshow, 90 min Themen und Aufgaben, 15 min Abschlussabfrage."
+}
