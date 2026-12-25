@@ -39,20 +39,37 @@
    "id": "a1",
    "art": "praktikum",
    "stufe": "kern",
-   "text": "Programmieraufgabe 05.04: Typspezifizierer",
-   "quelle": "Skript S. 112–156"
+   "text": "Programmieraufgaben 05.04 a–g: `sizeof` der Ganzzahl- und Gleitkommatypen, `unsigned`, `bool`",
+   "quelle": "Skript S. 120–124",
+   "details": "Code im Repo-Ordner mit `clang -o p p.c` übersetzen. Die erwartete Ausgabe steht im Skript direkt unter der Aufgabe, eine Musterlösung nicht."
+  },
+  {
+   "id": "a4",
+   "art": "praktikum",
+   "stufe": "bonus",
+   "text": "Programmieraufgaben 05.04 h–p: `_BitInt`, `_Complex`, Dezimaltypen, 1,21 als `double`",
+   "quelle": "Skript S. 125–131"
   },
   {
    "id": "a2",
    "art": "praktikum",
    "stufe": "kern",
-   "text": "Programmieraufgabe 05.05: Bezeichner"
+   "text": "Programmieraufgabe 05.05 a: Bezeichner und Schlüsselwörter",
+   "quelle": "Skript S. 134"
   },
   {
    "id": "a3",
    "art": "praktikum",
    "stufe": "kern",
-   "text": "Programmieraufgabe 05.06: Literale"
+   "text": "Programmieraufgaben 05.06 a–i: Ganzzahl-Literale, Zifferntrenner, Präfixe, Suffixe",
+   "quelle": "Skript S. 136–143"
+  },
+  {
+   "id": "a5",
+   "art": "praktikum",
+   "stufe": "kern",
+   "text": "Programmieraufgaben 05.06 j–m: Gleitkomma-Literale, Zeichen und Zeichenketten",
+   "quelle": "Skript S. 145–156"
   }
  ],
  "zfLinks": [

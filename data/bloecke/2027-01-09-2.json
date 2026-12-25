@@ -1,0 +1,95 @@
+{
+ "id": "2027-01-09-2",
+ "datum": "2027-01-09",
+ "block": 2,
+ "fach": "programmieren",
+ "titel": "Zeichenketten und Strukturen",
+ "beschreibung": "Du schreibst die Standardfunktionen für Zeichenketten selbst und arbeitest mit Strukturen.",
+ "dauerMin": 120,
+ "abfrageVon": "2027-01-08-2",
+ "themen": [
+  {
+   "id": "t1",
+   "titel": "Zeichenketten mit eigenen Funktionen bearbeiten",
+   "skript": "Kap. 9.7, S. 291–304",
+   "lernziel": "`strlen`, `strcpy`, `strcat`, `strcmp`, `strchr` und `strrchr` ohne Bibliothek schreiben."
+  },
+  {
+   "id": "t2",
+   "titel": "`sscanf` und Dateien einlesen",
+   "skript": "Kap. 9.7, S. 305–307"
+  },
+  {
+   "id": "t3",
+   "titel": "Strukturen definieren und darauf zugreifen",
+   "skript": "Kap. 10.1–10.2, S. 308–312"
+  },
+  {
+   "id": "t4",
+   "titel": "Alignment und Padding",
+   "skript": "Kap. 10.3, S. 313–317",
+   "lernziel": "Die Größe einer Struktur mit Füllbytes bestimmen."
+  },
+  {
+   "id": "t5",
+   "titel": "Array von Strukturen",
+   "skript": "Kap. 10.4, S. 318–319"
+  }
+ ],
+ "aufgaben": [
+  {
+   "id": "a1",
+   "art": "praktikum",
+   "stufe": "kern",
+   "text": "Programmieraufgaben 09.07 a–d: `my_strlen`, `my_strcpy`, `my_strcat`, `my_strcmp`",
+   "themen": [
+    "t1"
+   ],
+   "quelle": "Skript S. 291–294",
+   "details": "Code im Repo-Ordner mit `clang -o p p.c` übersetzen. Die erwartete Ausgabe steht im Skript direkt unter der Aufgabe, eine Musterlösung nicht."
+  },
+  {
+   "id": "a2",
+   "art": "praktikum",
+   "stufe": "kern",
+   "text": "Programmieraufgaben 09.07 e–i: `strchr`, `strrchr`, `strcspn`, `strspn`, `strpbrk`, `my_2nd_strrchr`, `strrcnxchng`",
+   "themen": [
+    "t1"
+   ],
+   "quelle": "Skript S. 295–304"
+  },
+  {
+   "id": "a3",
+   "art": "praktikum",
+   "stufe": "bonus",
+   "text": "Programmieraufgaben 09.07 j–k: CSV-Zeile mit `sscanf` zerlegen, Datei lesen",
+   "themen": [
+    "t2"
+   ],
+   "quelle": "Skript S. 305–307"
+  },
+  {
+   "id": "a4",
+   "art": "praktikum",
+   "stufe": "kern",
+   "text": "Programmieraufgaben 10.01 a und 10.02 a–b: Struktur `Song`, Initialisierer-Liste",
+   "themen": [
+    "t3"
+   ],
+   "quelle": "Skript S. 311–312"
+  },
+  {
+   "id": "a5",
+   "art": "praktikum",
+   "stufe": "kern",
+   "text": "Programmieraufgaben 10.03 a–b und 10.04 a: Padding und Array von Strukturen",
+   "themen": [
+    "t4",
+    "t5"
+   ],
+   "quelle": "Skript S. 314–319"
+  }
+ ],
+ "karten": "Lernset Programmierpraktikum, Kapitel „Funktionen, Arrays, Zeiger, Strukturen“",
+ "ablauf": "5 min Abfrage, 10 min Slideshow, 90 min Themen und Aufgaben, 15 min Abschlussabfrage. Seiten sind die gedruckten im Skript „Programmieren in C“, die PDF-Seite ist jeweils 12 kleiner. Laut Skript (Kap. 1.4) zählt, dass du die Aufgaben unter Zeitdruck fehlerfrei nachprogrammieren kannst: erst ohne Vorlage, mit Uhr."
+}

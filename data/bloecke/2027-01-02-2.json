@@ -6,7 +6,7 @@
  "titel": "Netzwerkgraph, Baum, KCL und KVL",
  "beschreibung": "Du stellst mit einem Baum genau so viele Kirchhoff-Gleichungen auf, wie du brauchst.",
  "dauerMin": 120,
- "abfrageVon": "2026-12-30-2",
+ "abfrageVon": "2026-12-31-2",
  "themen": [
   {
    "id": "t1",

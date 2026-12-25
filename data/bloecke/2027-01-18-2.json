@@ -6,7 +6,7 @@
  "titel": "Kombinatorische Schaltnetze",
  "beschreibung": "Du baust Multiplexer, Addierer und Komparatoren aus Gattern und bestimmst ihre Verzögerung.",
  "dauerMin": 120,
- "abfrageVon": "2027-01-08-2",
+ "abfrageVon": "2027-01-09-2",
  "themen": [
   {
    "id": "t1",

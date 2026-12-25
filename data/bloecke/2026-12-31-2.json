@@ -1,0 +1,85 @@
+{
+ "id": "2026-12-31-2",
+ "datum": "2026-12-31",
+ "block": 2,
+ "fach": "programmieren",
+ "titel": "Typumwandlung, Zeiger, `const`",
+ "beschreibung": "Du sagst voraus, wann C still umwandelt, und rechnest sicher mit Adressen und Zeigern.",
+ "dauerMin": 120,
+ "abfrageVon": "2026-12-30-2",
+ "themen": [
+  {
+   "id": "t1",
+   "titel": "Implizite Typumwandlung",
+   "skript": "Kap. 5.7, S. 157–161",
+   "lernziel": "Integer Promotion und die übliche arithmetische Umwandlung in einem Ausdruck erkennen."
+  },
+  {
+   "id": "t2",
+   "titel": "Explizite Typumwandlung (Cast)",
+   "skript": "Kap. 5.7, S. 162–163"
+  },
+  {
+   "id": "t3",
+   "titel": "Adress- und Dereferenzierungsoperator, Zeigervariable",
+   "skript": "Kap. 5.8, S. 164–168"
+  },
+  {
+   "id": "t4",
+   "titel": "Nullzeiger, Zeigerarithmetik, Byte-Reihenfolge",
+   "skript": "Kap. 5.8, S. 169–178",
+   "lernziel": "Den Abstand zweier Zeiger in Objekten und in Bytes angeben."
+  },
+  {
+   "id": "t5",
+   "titel": "Typqualifizierer `const` und `volatile`",
+   "skript": "Kap. 5.9, S. 179–184"
+  }
+ ],
+ "aufgaben": [
+  {
+   "id": "a1",
+   "art": "praktikum",
+   "stufe": "kern",
+   "text": "Programmieraufgaben 05.07 a–g: implizite Umwandlung, Cast auf `short`, Funktion `runden`",
+   "themen": [
+    "t1",
+    "t2"
+   ],
+   "quelle": "Skript S. 159–163",
+   "details": "Code im Repo-Ordner mit `clang -o p p.c` übersetzen. Die erwartete Ausgabe steht im Skript direkt unter der Aufgabe, eine Musterlösung nicht."
+  },
+  {
+   "id": "a2",
+   "art": "praktikum",
+   "stufe": "kern",
+   "text": "Programmieraufgaben 05.08 a–f: Adressen, Dereferenzieren, Zeiger auf `double`, `sizeof` von Zeigern",
+   "themen": [
+    "t3"
+   ],
+   "quelle": "Skript S. 164–168"
+  },
+  {
+   "id": "a3",
+   "art": "praktikum",
+   "stufe": "kern",
+   "text": "Programmieraufgaben 05.08 g–l: Nullzeiger, Zeigerabstand, Byte-Reihenfolge",
+   "themen": [
+    "t4"
+   ],
+   "quelle": "Skript S. 169–173"
+  },
+  {
+   "id": "a4",
+   "art": "praktikum",
+   "stufe": "bonus",
+   "text": "Programmieraufgaben 05.09 a–f: `const` mit Zeigern, `volatile` im Maschinencode",
+   "themen": [
+    "t5"
+   ],
+   "quelle": "Skript S. 179–183"
+  }
+ ],
+ "karten": "Lernset Programmierpraktikum, Kapitel „Funktionen, Arrays, Zeiger, Strukturen“",
+ "ablauf": "5 min Abfrage, 10 min Slideshow, 90 min Themen und Aufgaben, 15 min Abschlussabfrage. Seiten sind die gedruckten im Skript „Programmieren in C“, die PDF-Seite ist jeweils 12 kleiner. Laut Skript (Kap. 1.4) zählt, dass du die Aufgaben unter Zeitdruck fehlerfrei nachprogrammieren kannst: erst ohne Vorlage, mit Uhr."
+}

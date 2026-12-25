@@ -61,6 +61,9 @@ def au(id, art, text, stufe='kern', pdf=None, loesung=None, themen=None, quelle=
 
 B = []  # alle Blöcke
 
+PRH_A = 'Code im Repo-Ordner mit `clang -o p p.c` übersetzen. Die erwartete Ausgabe steht im Skript direkt unter der Aufgabe, eine Musterlösung nicht.'
+UC_HINWEIS = 'Ohne Board zu Hause: den Code auf Papier schreiben und jeden Registerzugriff Bit für Bit begründen. Laufen lassen geht nur im Eikon-Tutorium. Seiten sind die im Skript „Mikrocontroller-Programmierung“, PDF-Seite gleich gedruckter Seite.'
+
 def block(datum, nr, fach, titel, beschreibung, themen, aufgaben, zfLinks=None, karten=None, ablauf=None):
     b = {'id': f'{datum}-{nr}', 'datum': datum, 'block': nr, 'fach': fach, 'titel': titel,
          'beschreibung': beschreibung, 'dauerMin': 120, 'abfrageVon': None,
@@ -194,9 +197,10 @@ block('2026-12-29', 1, 'programmieren', 'Funktionen und Programmaufbau',
           th('t4', 'Funktionen, Parameter, Rückgabewert', 'Kap. 4.1–4.5, S. 73–87'),
           th('t5', '`printf`, Escaping, Kommentare', 'Kap. 4.6–4.8, S. 88–111'),
       ], [
-          au('a1', 'praktikum', 'Programmieraufgabe 04.05: Die Haupt-Funktion `main`', quelle='Skript ab S. 69'),
-          au('a2', 'praktikum', 'Programmieraufgabe 04.06: Die Funktion `printf`'),
-          au('a3', 'praktikum', 'Programmieraufgaben 04.07 Escaping und 04.08 Kommentare'),
+          au('a1', 'praktikum', 'Programmieraufgaben 04.05 a–d: `main`, `return`, Rückgabewert und Befehlsverkettung in der Shell', quelle='Skript S. 83–87', details=PRH_A),
+          au('a2', 'praktikum', 'Programmieraufgaben 04.06 a–l: `printf`, Umwandlungsspezifizierer, Integer Promotion, Längenangabe `hh`', quelle='Skript S. 88–97'),
+          au('a4', 'praktikum', 'Programmieraufgaben 04.06 m–w: Längenangaben, Breite, Genauigkeit, Flags, `%n`', quelle='Skript S. 98–105'),
+          au('a3', 'praktikum', 'Programmieraufgaben 04.07 a–c Escaping und 04.08 a Kommentare', 'bonus', quelle='Skript S. 106–111'),
       ], zfLinks=[zl('pr24', 1, 'Zusammenfassung Kapitel 2–4'), zl('praufg', 3, 'Programmieraufgaben 04: was zu tun ist (S. 3–11)'), zl('prsyn', 6, 'C-Syntax: printf (S. 6)')],
       karten='Lernset Programmierpraktikum, Kapitel 2 bis 4, dazu „Funktionen, Arrays, Zeiger, Strukturen“', ablauf=ABLAUF + ' Skriptseiten sind die gedruckten im Skript „Programmieren in C“, die PDF-Seite ist jeweils 12 kleiner.')
 
@@ -227,11 +231,111 @@ block('2027-01-05', 1, 'programmieren', 'Datentypen und Variablen',
           th('t4', 'Zeichenketten im Speicher', 'Kap. 5.6, S. 152–156'),
           th('t5', 'Zeichenkodierung (UTF-8, UTF-16)', 'Kap. 5.6, S. 148–151'),
       ], [
-          au('a1', 'praktikum', 'Programmieraufgabe 05.04: Typspezifizierer', quelle='Skript S. 112–156'),
-          au('a2', 'praktikum', 'Programmieraufgabe 05.05: Bezeichner'),
-          au('a3', 'praktikum', 'Programmieraufgabe 05.06: Literale'),
+          au('a1', 'praktikum', 'Programmieraufgaben 05.04 a–g: `sizeof` der Ganzzahl- und Gleitkommatypen, `unsigned`, `bool`', quelle='Skript S. 120–124', details=PRH_A),
+          au('a4', 'praktikum', 'Programmieraufgaben 05.04 h–p: `_BitInt`, `_Complex`, Dezimaltypen, 1,21 als `double`', 'bonus', quelle='Skript S. 125–131'),
+          au('a2', 'praktikum', 'Programmieraufgabe 05.05 a: Bezeichner und Schlüsselwörter', quelle='Skript S. 134'),
+          au('a3', 'praktikum', 'Programmieraufgaben 05.06 a–i: Ganzzahl-Literale, Zifferntrenner, Präfixe, Suffixe', quelle='Skript S. 136–143'),
+          au('a5', 'praktikum', 'Programmieraufgaben 05.06 j–m: Gleitkomma-Literale, Zeichen und Zeichenketten', quelle='Skript S. 145–156'),
       ], zfLinks=[zl('pr5', 1, 'Zusammenfassung Kapitel 5'), zl('praufg', 12, 'Programmieraufgaben 05: was zu tun ist (S. 12–18)')],
       karten='Lernset Programmierpraktikum, Kapitel 5, dazu „Variablen und Datentypen“ und „Literale und Zeichen“', ablauf=ABLAUF + ' Skriptseiten sind die gedruckten im Skript „Programmieren in C“, die PDF-Seite ist jeweils 12 kleiner.')
+
+# ---------------------------------------------------------------- Programmieren und Mikrocontroller aus den Skripten (Ruhetage umgebaut)
+PRA = ABLAUF + ' Seiten sind die gedruckten im Skript „Programmieren in C“, die PDF-Seite ist jeweils 12 kleiner. Laut Skript (Kap. 1.4) zählt, dass du die Aufgaben unter Zeitdruck fehlerfrei nachprogrammieren kannst: erst ohne Vorlage, mit Uhr.'
+
+block('2026-12-26', 1, 'programmieren', 'Operatoren und Kontrollstrukturen',
+      'Du sagst die Ausgabe kurzer Ausdrücke sicher voraus und schreibst Verzweigungen und Schleifen ohne Nachschlagen.', [
+          th('t1', 'Ausdrücke, Auswertungsreihenfolge, Arithmetik', 'Kap. 7.1–7.4, S. 213–225', 'Ganzzahldivision, Modulo und Vorzeichen in Ausdrücken richtig auswerten.'),
+          th('t2', 'Inkrement, Vergleich, logische Operatoren', 'Kap. 7.4, S. 226–230', 'Prä- und Postinkrement unterscheiden, Gleitkommazahlen nicht mit `==` vergleichen, Kurzschlussauswertung erklären.'),
+          th('t3', 'Bitoperatoren', 'Kap. 7.4, S. 230–233', 'Einzelne Bits mit Masken setzen, löschen und umschalten, Bits verschieben.'),
+          th('t4', 'Bedingungsoperator und `sizeof`', 'Kap. 7.4, S. 234–235'),
+          th('t5', '`if`, `else` und `switch`', 'Kap. 8.1–8.2, S. 237–246', 'Alle Fälle einer Verzweigung abdecken und `break` im `switch` richtig setzen.'),
+          th('t6', 'Schleifen, `break`, `continue`', 'Kap. 8.3–8.6, S. 247–256', '`while`, `do-while` und `for` ineinander umschreiben.'),
+      ], [
+          au('a1', 'praktikum', 'Programmieraufgaben 07.04 a–c: Multiplikation, Modulo, Vorzeichen', quelle='Skript S. 223–225', themen=['t1'], details=PRH_A),
+          au('a2', 'praktikum', 'Programmieraufgaben 07.04 d–j: Inkrement, Vergleiche, Kurzschlussauswertung', quelle='Skript S. 226–230', themen=['t2']),
+          au('a3', 'praktikum', 'Programmieraufgaben 07.04 k–m: Bits setzen, löschen, ändern und Halbbytes vertauschen', quelle='Skript S. 231–233', themen=['t3']),
+          au('a4', 'praktikum', 'Programmieraufgaben 07.04 n–o: Bedingungsoperator und Funktion `sign`', quelle='Skript S. 234–235', themen=['t4']),
+          au('a5', 'praktikum', 'Programmieraufgaben 08.01 a–b: `if`/`else` und quadratische Gleichung', quelle='Skript S. 238–240', themen=['t5'],
+             details='Bei 08.01 b alle Fälle prüfen, die das Skript unter der Aufgabe aufzählt.'),
+          au('a6', 'praktikum', 'Programmieraufgaben 08.02 a–c: `switch` und Taschenrechner', quelle='Skript S. 242–245', themen=['t5']),
+          au('a7', 'praktikum', 'Programmieraufgaben 08.03 a, c, 08.04 a–b, 08.05 a–d, 08.06 a–b: Schleifen', quelle='Skript S. 247–256', themen=['t6']),
+          au('a8', 'praktikum', 'Programmieraufgabe 08.03 b: `while`-Schleife im Maschinencode', 'bonus', quelle='Skript S. 248–249', themen=['t6']),
+      ], karten='Lernset Programmierpraktikum, Kapitel „Operatoren“ und „Kontrollstrukturen“', ablauf=PRA)
+
+block('2026-12-26', 2, 'computertechnik', 'Mikrocontroller: Ports, Interrupts, Timer',
+      'Du steuerst Ein- und Ausgänge über die Spezialregister und erklärst, wie ein Interrupt den Programmablauf unterbricht.', [
+          th('t1', 'ATmega1284p, Breadboard und Toolchain', 'Mikrocontroller Kap. 1, S. 5–19'),
+          th('t2', 'Spezialregister DDRn, PORTn, PINn und bitweiser Zugriff', 'Mikrocontroller Kap. 2.1–2.2, S. 20–22', 'Für einen Pin sagen, welches Bit in welchem Register gesetzt werden muss.'),
+          th('t3', 'Compilieren und Linken, Wortbreiten, `volatile`', 'Mikrocontroller Kap. 2.3–2.5, S. 23–33'),
+          th('t4', 'Blinken, Entprellen, Polling', 'Mikrocontroller Kap. 2.6–2.8, S. 34–40'),
+          th('t5', 'Interrupts: Vektoren, ISR, SREG, EIMSK, EICRA, EIFR', 'Mikrocontroller Kap. 3.1–3.4, S. 41–49', 'Polling und Interrupt vergleichen und einen externen Interrupt konfigurieren.'),
+          th('t6', 'Drehgeber, Timer-Interrupts, PWM', 'Mikrocontroller Kap. 3.5–3.8, S. 50–73'),
+      ], [
+          au('a1', 'praktikum', 'Mikrocontroller-Aufgaben 01_led und 02_datentypen', quelle='Mikrocontroller S. 23–32', themen=['t2', 't3'], details=UC_HINWEIS),
+          au('a2', 'praktikum', 'Mikrocontroller-Aufgaben 03_led_blinken_schleife und 04_taster_pollen', quelle='Mikrocontroller S. 34–40', themen=['t4']),
+          au('a3', 'praktikum', 'Mikrocontroller-Aufgaben 05_reset_int und 06_taster_int1', quelle='Mikrocontroller S. 43–48', themen=['t5']),
+          au('a4', 'praktikum', 'Mikrocontroller-Aufgaben 07_drehgeber_taster_int0_int1 bis 10_drehgeber_LED_Frequenz', 'bonus', quelle='Mikrocontroller S. 53–62', themen=['t6']),
+          au('a5', 'praktikum', 'Mikrocontroller-Aufgabe 11_drehgeber_servo: Servo mit PWM', 'bonus', quelle='Mikrocontroller S. 63–73', themen=['t6']),
+      ], ablauf=ABLAUF + ' Laut Programmier-Skript (Kap. 1.5) wird Mikrocontroller im Teil Computertechnik geprüft und hat einen deutlich kleineren Anteil. Das LCD-Kapitel (Mikrocontroller Kap. 4) ist hier nicht eingeplant.')
+
+block('2026-12-31', 1, 'programmieren', 'Funktionen, call by reference und `scanf`',
+      'Du schreibst Funktionen mit Parametern und Zeigern und liest Eingaben sicher mit `scanf` ein.', [
+          th('t1', 'Parameter und Rückgabewert', 'Kap. 6.1, S. 185–186'),
+          th('t2', 'Deklaration, Definition, Vorwärtsdeklaration', 'Kap. 6.2, S. 187–193'),
+          th('t3', 'Argumente und Parameter zuordnen', 'Kap. 6.3, S. 194'),
+          th('t4', 'Call by value und call by reference', 'Kap. 6.4, S. 195–199', 'Erklären, warum eine Funktion eine Variable des Aufrufers nur über ihre Adresse ändern kann.'),
+          th('t5', '`scanf`: Spezifizierer, Breite, Eingabepuffer', 'Kap. 6.5, S. 200–212', 'Vorhersagen, was nach einer Eingabe im Puffer bleibt, und Puffergrenzen mit der Breite absichern.'),
+      ], [
+          au('a1', 'praktikum', 'Programmieraufgaben 06.01 a und 06.02 a–e: Funktion `times2`, Vorwärtsdeklaration, Mehrfachdefinition, `_Generic`', quelle='Skript S. 186–193', themen=['t1', 't2'], details=PRH_A),
+          au('a2', 'praktikum', 'Programmieraufgaben 06.03 a und 06.04 a–d: Parameterreihenfolge, call by value, call by reference', quelle='Skript S. 194–198', themen=['t3', 't4']),
+          au('a3', 'praktikum', 'Programmieraufgaben 06.05 a–e: Werte und Zeichenketten mit `scanf` einlesen', quelle='Skript S. 202–203', themen=['t5']),
+          au('a4', 'praktikum', 'Programmieraufgaben 06.05 f–j: Eingabepuffer, Breite, einzelne Zeichen', quelle='Skript S. 206–209', themen=['t5']),
+          au('a5', 'praktikum', 'Programmieraufgaben 06.05 k–m: mehrere Spezifizierer, Zuweisungsunterdrückung', quelle='Skript S. 210–212', themen=['t5']),
+      ], karten='Lernset Programmierpraktikum, Kapitel „printf, scanf, Escapes“ und „Funktionen, Arrays, Zeiger, Strukturen“', ablauf=PRA)
+
+block('2026-12-31', 2, 'programmieren', 'Typumwandlung, Zeiger, `const`',
+      'Du sagst voraus, wann C still umwandelt, und rechnest sicher mit Adressen und Zeigern.', [
+          th('t1', 'Implizite Typumwandlung', 'Kap. 5.7, S. 157–161', 'Integer Promotion und die übliche arithmetische Umwandlung in einem Ausdruck erkennen.'),
+          th('t2', 'Explizite Typumwandlung (Cast)', 'Kap. 5.7, S. 162–163'),
+          th('t3', 'Adress- und Dereferenzierungsoperator, Zeigervariable', 'Kap. 5.8, S. 164–168'),
+          th('t4', 'Nullzeiger, Zeigerarithmetik, Byte-Reihenfolge', 'Kap. 5.8, S. 169–178', 'Den Abstand zweier Zeiger in Objekten und in Bytes angeben.'),
+          th('t5', 'Typqualifizierer `const` und `volatile`', 'Kap. 5.9, S. 179–184'),
+      ], [
+          au('a1', 'praktikum', 'Programmieraufgaben 05.07 a–g: implizite Umwandlung, Cast auf `short`, Funktion `runden`', quelle='Skript S. 159–163', themen=['t1', 't2'], details=PRH_A),
+          au('a2', 'praktikum', 'Programmieraufgaben 05.08 a–f: Adressen, Dereferenzieren, Zeiger auf `double`, `sizeof` von Zeigern', quelle='Skript S. 164–168', themen=['t3']),
+          au('a3', 'praktikum', 'Programmieraufgaben 05.08 g–l: Nullzeiger, Zeigerabstand, Byte-Reihenfolge', quelle='Skript S. 169–173', themen=['t4']),
+          au('a4', 'praktikum', 'Programmieraufgaben 05.09 a–f: `const` mit Zeigern, `volatile` im Maschinencode', 'bonus', quelle='Skript S. 179–183', themen=['t5']),
+      ], karten='Lernset Programmierpraktikum, Kapitel „Funktionen, Arrays, Zeiger, Strukturen“', ablauf=PRA)
+
+block('2027-01-09', 1, 'programmieren', 'Arrays',
+      'Du legst Arrays an, durchläufst sie in Funktionen und rechnest Adressen mehrdimensionaler Arrays aus.', [
+          th('t1', 'Deklaration und Initialisierung', 'Kap. 9.1–9.2, S. 257–260'),
+          th('t2', 'Adress-Arithmetik und mehrdimensionale Arrays', 'Kap. 9.3, S. 261–265', 'Die Adresse eines Elements aus Startadresse, Index und Elementgröße berechnen.'),
+          th('t3', 'Ende-Markierung, `argc` und `argv`', 'Kap. 9.4, S. 266–273'),
+          th('t4', 'Arrays an Funktionen übergeben', 'Kap. 9.5, S. 274–287', 'Ein Array mit Länge an eine Funktion geben und darin ändern.'),
+          th('t5', 'Arrays kopieren, geschachtelte Schleifen', 'Kap. 9.6, S. 288–290'),
+      ], [
+          au('a1', 'praktikum', 'Programmieraufgaben 09.02 a–b und 09.03 a–g: Initialisierung, Adressen, mehrdimensionale Arrays', quelle='Skript S. 260–265', themen=['t1', 't2'], details=PRH_A),
+          au('a2', 'praktikum', 'Programmieraufgaben 09.04 a–k: `argc`, `argv`, `atoi`, Eingabe in ein `char`-Array', quelle='Skript S. 267–273', themen=['t3']),
+          au('a3', 'praktikum', 'Programmieraufgaben 09.05 a–e: Vektor einlesen, Skalarprodukt, `negate_evens`, `square_odd`, `zero_negatives`', quelle='Skript S. 274–281', themen=['t4']),
+          au('a4', 'praktikum', 'Programmieraufgaben 09.05 f–i: Zahl als Binär- und Hex-String, `float` binär, römische Zahlen', quelle='Skript S. 282–287', themen=['t4']),
+          au('a5', 'praktikum', 'Programmieraufgaben 09.06 a–d: Arrays kopieren, Duplikate', quelle='Skript S. 288–290', themen=['t5']),
+      ], karten='Lernset Programmierpraktikum, Kapitel „Funktionen, Arrays, Zeiger, Strukturen“', ablauf=PRA)
+
+block('2027-01-09', 2, 'programmieren', 'Zeichenketten und Strukturen',
+      'Du schreibst die Standardfunktionen für Zeichenketten selbst und arbeitest mit Strukturen.', [
+          th('t1', 'Zeichenketten mit eigenen Funktionen bearbeiten', 'Kap. 9.7, S. 291–304', '`strlen`, `strcpy`, `strcat`, `strcmp`, `strchr` und `strrchr` ohne Bibliothek schreiben.'),
+          th('t2', '`sscanf` und Dateien einlesen', 'Kap. 9.7, S. 305–307'),
+          th('t3', 'Strukturen definieren und darauf zugreifen', 'Kap. 10.1–10.2, S. 308–312'),
+          th('t4', 'Alignment und Padding', 'Kap. 10.3, S. 313–317', 'Die Größe einer Struktur mit Füllbytes bestimmen.'),
+          th('t5', 'Array von Strukturen', 'Kap. 10.4, S. 318–319'),
+      ], [
+          au('a1', 'praktikum', 'Programmieraufgaben 09.07 a–d: `my_strlen`, `my_strcpy`, `my_strcat`, `my_strcmp`', quelle='Skript S. 291–294', themen=['t1'], details=PRH_A),
+          au('a2', 'praktikum', 'Programmieraufgaben 09.07 e–i: `strchr`, `strrchr`, `strcspn`, `strspn`, `strpbrk`, `my_2nd_strrchr`, `strrcnxchng`', quelle='Skript S. 295–304', themen=['t1']),
+          au('a3', 'praktikum', 'Programmieraufgaben 09.07 j–k: CSV-Zeile mit `sscanf` zerlegen, Datei lesen', 'bonus', quelle='Skript S. 305–307', themen=['t2']),
+          au('a4', 'praktikum', 'Programmieraufgaben 10.01 a und 10.02 a–b: Struktur `Song`, Initialisierer-Liste', quelle='Skript S. 311–312', themen=['t3']),
+          au('a5', 'praktikum', 'Programmieraufgaben 10.03 a–b und 10.04 a: Padding und Array von Strukturen', quelle='Skript S. 314–319', themen=['t4', 't5']),
+      ], karten='Lernset Programmierpraktikum, Kapitel „Funktionen, Arrays, Zeiger, Strukturen“', ablauf=PRA)
 
 # ---------------------------------------------------------------- Analysis 1
 HEFT = 'Heft GOP 1'
@@ -561,22 +665,25 @@ block('2027-01-20', 2, 'digitaltechnik', 'Zustandsautomaten und Speicher',
 
 # ---------------------------------------------------------------- Plan
 SAETZE = {
-    '2026-12-27': 'Der erste Lerntag. Zwei Blöcke, je zwei Stunden.',
+    '2026-12-27': 'Zweitore und Zahlen.',
     '2026-12-28': 'Ab heute beginnt jeder Block mit drei kurzen Fragen zum letzten Lerntag.',
     '2026-12-29': 'Programmieren und Lineare Algebra.',
-    '2026-12-30': 'Der letzte Lerntag des Jahres. Danach zwei Tage frei.',
-    '2027-01-02': 'Zurück aus den freien Tagen. Die Abfrage holt den 30.12. zurück.',
+    '2026-12-26': 'Der erste Lerntag: Operatoren, Schleifen und der Mikrocontroller. Zwei Blöcke, je zwei Stunden.',
+    '2026-12-30': 'Operationsverstärker und Folgen.',
+    '2026-12-31': 'Der letzte Lerntag des Jahres, zweimal Programmieren. Morgen ist frei.',
+    '2027-01-02': 'Zurück vom Ruhetag. Die Abfrage holt den 31.12. zurück.',
     '2027-01-03': 'Analysis und Lineare Algebra.',
     '2027-01-04': 'Analyseverfahren und das erste Mal Digitaltechnik.',
     '2027-01-05': 'Datentypen und Differentialrechnung.',
     '2027-01-06': 'Der letzte Tag der Ferienblöcke.',
     '2027-01-07': 'Kapitel 7.10 und Pipelining. Beide stehen in deinem Plan für diese Woche.',
-    '2027-01-08': 'Ersatzschaltungen, Dualität und Cache. Am 9. und 10.1. ist frei.',
+    '2027-01-08': 'Ersatzschaltungen, Dualität und Cache.',
+    '2027-01-09': 'Arrays, Zeichenketten und Strukturen. Morgen ist frei.',
     '2027-01-18': 'Reaktanzen und Schaltnetze.',
     '2027-01-19': 'Wechselstromrechnung und Timing.',
     '2027-01-20': 'Nur ein Block: Zustandsautomaten. Bis zur Probeklausur am 31.1. gibt es danach keine festen Blöcke.',
 }
-FREI = ['2026-12-24', '2026-12-26', '2026-12-31', '2027-01-01']
+FREI = ['2026-12-24', '2027-01-01', '2027-01-10']  # höchstens ein Ruhetag pro Woche
 KLAUSUREN = [
     ('2027-02-09', ['computertechnik', 'programmieren'], 'Klausur Computertechnik und Programmieren'),
     ('2027-02-15', ['analysis'], 'Klausur Analysis 1'),
@@ -590,7 +697,7 @@ PROBEN = [
     ('2027-02-16', ['schaltungstheorie'], 'Probeklausur Schaltungstheorie WS 24/25'),
 ]
 ZEITRAEUME = [
-    {'von': '2027-01-07', 'bis': '2027-01-17', 'frei': ['2027-01-09', '2027-01-10'], 'schwerpunkte': [
+    {'von': '2027-01-07', 'bis': '2027-01-17', 'frei': ['2027-01-10'], 'schwerpunkte': [
         {'fach': 'schaltungstheorie', 'text': 'Kapitel 7.10 (Aufgaben WS 24/25 W A1, WS 23/24 W A1 e–h), Ersatzschaltungen, Dualität'},
         {'fach': 'computertechnik', 'text': 'Pipelining, Cache'}]},
     {'von': '2027-01-18', 'bis': '2027-01-31', 'schwerpunkte': [

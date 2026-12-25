@@ -6,7 +6,7 @@
  "titel": "Zweitore und Mehrtore",
  "beschreibung": "Du beschreibst Schaltungen mit zwei oder mehr Toren durch Matrizen und liest daraus ihre Eigenschaften ab.",
  "dauerMin": 120,
- "abfrageVon": null,
+ "abfrageVon": "2026-12-26-1",
  "themen": [
   {
    "id": "t1",

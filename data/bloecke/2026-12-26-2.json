@@ -1,0 +1,99 @@
+{
+ "id": "2026-12-26-2",
+ "datum": "2026-12-26",
+ "block": 2,
+ "fach": "computertechnik",
+ "titel": "Mikrocontroller: Ports, Interrupts, Timer",
+ "beschreibung": "Du steuerst Ein- und Ausgänge über die Spezialregister und erklärst, wie ein Interrupt den Programmablauf unterbricht.",
+ "dauerMin": 120,
+ "abfrageVon": null,
+ "themen": [
+  {
+   "id": "t1",
+   "titel": "ATmega1284p, Breadboard und Toolchain",
+   "skript": "Mikrocontroller Kap. 1, S. 5–19"
+  },
+  {
+   "id": "t2",
+   "titel": "Spezialregister DDRn, PORTn, PINn und bitweiser Zugriff",
+   "skript": "Mikrocontroller Kap. 2.1–2.2, S. 20–22",
+   "lernziel": "Für einen Pin sagen, welches Bit in welchem Register gesetzt werden muss."
+  },
+  {
+   "id": "t3",
+   "titel": "Compilieren und Linken, Wortbreiten, `volatile`",
+   "skript": "Mikrocontroller Kap. 2.3–2.5, S. 23–33"
+  },
+  {
+   "id": "t4",
+   "titel": "Blinken, Entprellen, Polling",
+   "skript": "Mikrocontroller Kap. 2.6–2.8, S. 34–40"
+  },
+  {
+   "id": "t5",
+   "titel": "Interrupts: Vektoren, ISR, SREG, EIMSK, EICRA, EIFR",
+   "skript": "Mikrocontroller Kap. 3.1–3.4, S. 41–49",
+   "lernziel": "Polling und Interrupt vergleichen und einen externen Interrupt konfigurieren."
+  },
+  {
+   "id": "t6",
+   "titel": "Drehgeber, Timer-Interrupts, PWM",
+   "skript": "Mikrocontroller Kap. 3.5–3.8, S. 50–73"
+  }
+ ],
+ "aufgaben": [
+  {
+   "id": "a1",
+   "art": "praktikum",
+   "stufe": "kern",
+   "text": "Mikrocontroller-Aufgaben 01_led und 02_datentypen",
+   "themen": [
+    "t2",
+    "t3"
+   ],
+   "quelle": "Mikrocontroller S. 23–32",
+   "details": "Ohne Board zu Hause: den Code auf Papier schreiben und jeden Registerzugriff Bit für Bit begründen. Laufen lassen geht nur im Eikon-Tutorium. Seiten sind die im Skript „Mikrocontroller-Programmierung“, PDF-Seite gleich gedruckter Seite."
+  },
+  {
+   "id": "a2",
+   "art": "praktikum",
+   "stufe": "kern",
+   "text": "Mikrocontroller-Aufgaben 03_led_blinken_schleife und 04_taster_pollen",
+   "themen": [
+    "t4"
+   ],
+   "quelle": "Mikrocontroller S. 34–40"
+  },
+  {
+   "id": "a3",
+   "art": "praktikum",
+   "stufe": "kern",
+   "text": "Mikrocontroller-Aufgaben 05_reset_int und 06_taster_int1",
+   "themen": [
+    "t5"
+   ],
+   "quelle": "Mikrocontroller S. 43–48"
+  },
+  {
+   "id": "a4",
+   "art": "praktikum",
+   "stufe": "bonus",
+   "text": "Mikrocontroller-Aufgaben 07_drehgeber_taster_int0_int1 bis 10_drehgeber_LED_Frequenz",
+   "themen": [
+    "t6"
+   ],
+   "quelle": "Mikrocontroller S. 53–62"
+  },
+  {
+   "id": "a5",
+   "art": "praktikum",
+   "stufe": "bonus",
+   "text": "Mikrocontroller-Aufgabe 11_drehgeber_servo: Servo mit PWM",
+   "themen": [
+    "t6"
+   ],
+   "quelle": "Mikrocontroller S. 63–73"
+  }
+ ],
+ "ablauf": "5 min Abfrage, 10 min Slideshow, 90 min Themen und Aufgaben, 15 min Abschlussabfrage. Laut Programmier-Skript (Kap. 1.5) wird Mikrocontroller im Teil Computertechnik geprüft und hat einen deutlich kleineren Anteil. Das LCD-Kapitel (Mikrocontroller Kap. 4) ist hier nicht eingeplant."
+}

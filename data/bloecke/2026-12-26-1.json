@@ -1,0 +1,133 @@
+{
+ "id": "2026-12-26-1",
+ "datum": "2026-12-26",
+ "block": 1,
+ "fach": "programmieren",
+ "titel": "Operatoren und Kontrollstrukturen",
+ "beschreibung": "Du sagst die Ausgabe kurzer Ausdrücke sicher voraus und schreibst Verzweigungen und Schleifen ohne Nachschlagen.",
+ "dauerMin": 120,
+ "abfrageVon": null,
+ "themen": [
+  {
+   "id": "t1",
+   "titel": "Ausdrücke, Auswertungsreihenfolge, Arithmetik",
+   "skript": "Kap. 7.1–7.4, S. 213–225",
+   "lernziel": "Ganzzahldivision, Modulo und Vorzeichen in Ausdrücken richtig auswerten."
+  },
+  {
+   "id": "t2",
+   "titel": "Inkrement, Vergleich, logische Operatoren",
+   "skript": "Kap. 7.4, S. 226–230",
+   "lernziel": "Prä- und Postinkrement unterscheiden, Gleitkommazahlen nicht mit `==` vergleichen, Kurzschlussauswertung erklären."
+  },
+  {
+   "id": "t3",
+   "titel": "Bitoperatoren",
+   "skript": "Kap. 7.4, S. 230–233",
+   "lernziel": "Einzelne Bits mit Masken setzen, löschen und umschalten, Bits verschieben."
+  },
+  {
+   "id": "t4",
+   "titel": "Bedingungsoperator und `sizeof`",
+   "skript": "Kap. 7.4, S. 234–235"
+  },
+  {
+   "id": "t5",
+   "titel": "`if`, `else` und `switch`",
+   "skript": "Kap. 8.1–8.2, S. 237–246",
+   "lernziel": "Alle Fälle einer Verzweigung abdecken und `break` im `switch` richtig setzen."
+  },
+  {
+   "id": "t6",
+   "titel": "Schleifen, `break`, `continue`",
+   "skript": "Kap. 8.3–8.6, S. 247–256",
+   "lernziel": "`while`, `do-while` und `for` ineinander umschreiben."
+  }
+ ],
+ "aufgaben": [
+  {
+   "id": "a1",
+   "art": "praktikum",
+   "stufe": "kern",
+   "text": "Programmieraufgaben 07.04 a–c: Multiplikation, Modulo, Vorzeichen",
+   "themen": [
+    "t1"
+   ],
+   "quelle": "Skript S. 223–225",
+   "details": "Code im Repo-Ordner mit `clang -o p p.c` übersetzen. Die erwartete Ausgabe steht im Skript direkt unter der Aufgabe, eine Musterlösung nicht."
+  },
+  {
+   "id": "a2",
+   "art": "praktikum",
+   "stufe": "kern",
+   "text": "Programmieraufgaben 07.04 d–j: Inkrement, Vergleiche, Kurzschlussauswertung",
+   "themen": [
+    "t2"
+   ],
+   "quelle": "Skript S. 226–230"
+  },
+  {
+   "id": "a3",
+   "art": "praktikum",
+   "stufe": "kern",
+   "text": "Programmieraufgaben 07.04 k–m: Bits setzen, löschen, ändern und Halbbytes vertauschen",
+   "themen": [
+    "t3"
+   ],
+   "quelle": "Skript S. 231–233"
+  },
+  {
+   "id": "a4",
+   "art": "praktikum",
+   "stufe": "kern",
+   "text": "Programmieraufgaben 07.04 n–o: Bedingungsoperator und Funktion `sign`",
+   "themen": [
+    "t4"
+   ],
+   "quelle": "Skript S. 234–235"
+  },
+  {
+   "id": "a5",
+   "art": "praktikum",
+   "stufe": "kern",
+   "text": "Programmieraufgaben 08.01 a–b: `if`/`else` und quadratische Gleichung",
+   "themen": [
+    "t5"
+   ],
+   "quelle": "Skript S. 238–240",
+   "details": "Bei 08.01 b alle Fälle prüfen, die das Skript unter der Aufgabe aufzählt."
+  },
+  {
+   "id": "a6",
+   "art": "praktikum",
+   "stufe": "kern",
+   "text": "Programmieraufgaben 08.02 a–c: `switch` und Taschenrechner",
+   "themen": [
+    "t5"
+   ],
+   "quelle": "Skript S. 242–245"
+  },
+  {
+   "id": "a7",
+   "art": "praktikum",
+   "stufe": "kern",
+   "text": "Programmieraufgaben 08.03 a, c, 08.04 a–b, 08.05 a–d, 08.06 a–b: Schleifen",
+   "themen": [
+    "t6"
+   ],
+   "quelle": "Skript S. 247–256"
+  },
+  {
+   "id": "a8",
+   "art": "praktikum",
+   "stufe": "bonus",
+   "text": "Programmieraufgabe 08.03 b: `while`-Schleife im Maschinencode",
+   "themen": [
+    "t6"
+   ],
+   "quelle": "Skript S. 248–249"
+  }
+ ],
+ "karten": "Lernset Programmierpraktikum, Kapitel „Operatoren“ und „Kontrollstrukturen“",
+ "ablauf": "5 min Abfrage, 10 min Slideshow, 90 min Themen und Aufgaben, 15 min Abschlussabfrage. Seiten sind die gedruckten im Skript „Programmieren in C“, die PDF-Seite ist jeweils 12 kleiner. Laut Skript (Kap. 1.4) zählt, dass du die Aufgaben unter Zeitdruck fehlerfrei nachprogrammieren kannst: erst ohne Vorlage, mit Uhr."
+}

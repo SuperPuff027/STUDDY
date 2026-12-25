@@ -1,0 +1,95 @@
+{
+ "id": "2027-01-09-1",
+ "datum": "2027-01-09",
+ "block": 1,
+ "fach": "programmieren",
+ "titel": "Arrays",
+ "beschreibung": "Du legst Arrays an, durchläufst sie in Funktionen und rechnest Adressen mehrdimensionaler Arrays aus.",
+ "dauerMin": 120,
+ "abfrageVon": "2027-01-08-1",
+ "themen": [
+  {
+   "id": "t1",
+   "titel": "Deklaration und Initialisierung",
+   "skript": "Kap. 9.1–9.2, S. 257–260"
+  },
+  {
+   "id": "t2",
+   "titel": "Adress-Arithmetik und mehrdimensionale Arrays",
+   "skript": "Kap. 9.3, S. 261–265",
+   "lernziel": "Die Adresse eines Elements aus Startadresse, Index und Elementgröße berechnen."
+  },
+  {
+   "id": "t3",
+   "titel": "Ende-Markierung, `argc` und `argv`",
+   "skript": "Kap. 9.4, S. 266–273"
+  },
+  {
+   "id": "t4",
+   "titel": "Arrays an Funktionen übergeben",
+   "skript": "Kap. 9.5, S. 274–287",
+   "lernziel": "Ein Array mit Länge an eine Funktion geben und darin ändern."
+  },
+  {
+   "id": "t5",
+   "titel": "Arrays kopieren, geschachtelte Schleifen",
+   "skript": "Kap. 9.6, S. 288–290"
+  }
+ ],
+ "aufgaben": [
+  {
+   "id": "a1",
+   "art": "praktikum",
+   "stufe": "kern",
+   "text": "Programmieraufgaben 09.02 a–b und 09.03 a–g: Initialisierung, Adressen, mehrdimensionale Arrays",
+   "themen": [
+    "t1",
+    "t2"
+   ],
+   "quelle": "Skript S. 260–265",
+   "details": "Code im Repo-Ordner mit `clang -o p p.c` übersetzen. Die erwartete Ausgabe steht im Skript direkt unter der Aufgabe, eine Musterlösung nicht."
+  },
+  {
+   "id": "a2",
+   "art": "praktikum",
+   "stufe": "kern",
+   "text": "Programmieraufgaben 09.04 a–k: `argc`, `argv`, `atoi`, Eingabe in ein `char`-Array",
+   "themen": [
+    "t3"
+   ],
+   "quelle": "Skript S. 267–273"
+  },
+  {
+   "id": "a3",
+   "art": "praktikum",
+   "stufe": "kern",
+   "text": "Programmieraufgaben 09.05 a–e: Vektor einlesen, Skalarprodukt, `negate_evens`, `square_odd`, `zero_negatives`",
+   "themen": [
+    "t4"
+   ],
+   "quelle": "Skript S. 274–281"
+  },
+  {
+   "id": "a4",
+   "art": "praktikum",
+   "stufe": "kern",
+   "text": "Programmieraufgaben 09.05 f–i: Zahl als Binär- und Hex-String, `float` binär, römische Zahlen",
+   "themen": [
+    "t4"
+   ],
+   "quelle": "Skript S. 282–287"
+  },
+  {
+   "id": "a5",
+   "art": "praktikum",
+   "stufe": "kern",
+   "text": "Programmieraufgaben 09.06 a–d: Arrays kopieren, Duplikate",
+   "themen": [
+    "t5"
+   ],
+   "quelle": "Skript S. 288–290"
+  }
+ ],
+ "karten": "Lernset Programmierpraktikum, Kapitel „Funktionen, Arrays, Zeiger, Strukturen“",
+ "ablauf": "5 min Abfrage, 10 min Slideshow, 90 min Themen und Aufgaben, 15 min Abschlussabfrage. Seiten sind die gedruckten im Skript „Programmieren in C“, die PDF-Seite ist jeweils 12 kleiner. Laut Skript (Kap. 1.4) zählt, dass du die Aufgaben unter Zeitdruck fehlerfrei nachprogrammieren kannst: erst ohne Vorlage, mit Uhr."
+}

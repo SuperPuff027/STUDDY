@@ -39,20 +39,30 @@
    "id": "a1",
    "art": "praktikum",
    "stufe": "kern",
-   "text": "Programmieraufgabe 04.05: Die Haupt-Funktion `main`",
-   "quelle": "Skript ab S. 69"
+   "text": "Programmieraufgaben 04.05 a–d: `main`, `return`, Rückgabewert und Befehlsverkettung in der Shell",
+   "quelle": "Skript S. 83–87",
+   "details": "Code im Repo-Ordner mit `clang -o p p.c` übersetzen. Die erwartete Ausgabe steht im Skript direkt unter der Aufgabe, eine Musterlösung nicht."
   },
   {
    "id": "a2",
    "art": "praktikum",
    "stufe": "kern",
-   "text": "Programmieraufgabe 04.06: Die Funktion `printf`"
+   "text": "Programmieraufgaben 04.06 a–l: `printf`, Umwandlungsspezifizierer, Integer Promotion, Längenangabe `hh`",
+   "quelle": "Skript S. 88–97"
+  },
+  {
+   "id": "a4",
+   "art": "praktikum",
+   "stufe": "kern",
+   "text": "Programmieraufgaben 04.06 m–w: Längenangaben, Breite, Genauigkeit, Flags, `%n`",
+   "quelle": "Skript S. 98–105"
   },
   {
    "id": "a3",
    "art": "praktikum",
-   "stufe": "kern",
-   "text": "Programmieraufgaben 04.07 Escaping und 04.08 Kommentare"
+   "stufe": "bonus",
+   "text": "Programmieraufgaben 04.07 a–c Escaping und 04.08 a Kommentare",
+   "quelle": "Skript S. 106–111"
   }
  ],
  "zfLinks": [

@@ -6,7 +6,7 @@
  "titel": "Zahlendarstellung und arithmetische Schaltungen",
  "beschreibung": "Du rechnest sicher zwischen Zahlensystemen um und verstehst, wie Hardware addiert und multipliziert.",
  "dauerMin": 120,
- "abfrageVon": null,
+ "abfrageVon": "2026-12-26-2",
  "themen": [
   {
    "id": "t1",
