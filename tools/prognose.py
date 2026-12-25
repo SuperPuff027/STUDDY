@@ -213,5 +213,5 @@ DT = {
 FEHLT = [
     {'fach': 'analysis', 'text': 'Das Altklausurenheft liegt mir nicht vor.', 'brauche': 'das Heft GOP 1 (LA.pdf)'},
     {'fach': 'linalg', 'text': 'Das Altklausurenheft liegt mir nicht vor. Laut Fachschaft sind die alten Klausuren wegen des Lehrstuhlwechsels nur ein grober Anhaltspunkt.', 'brauche': 'das Heft GOP 1 (LA.pdf)'},
-    {'fach': 'programmieren', 'text': 'Es gibt keine Probe- oder Altklausur.', 'brauche': None},
+    {'fach': 'programmieren', 'text': 'Es gibt keine Probe- oder Altklausur. Laut Skript (Kap. 1.5, S. 17–19) ist der Teil Programmieren eine Moodle-Prüfung am Rechner, etwa 45 Minuten, ohne Hilfsmittel. Der Code wird mit Testdaten geprüft, und du darfst ohne Punktabzug korrigieren, bis er läuft. Die Aufgabentypen werden vor der Prüfung bekannt gegeben. Wichtig sind vor allem die Programmieraufgaben vom Ende des Semesters.', 'brauche': 'die angekündigten Aufgabentypen, sobald sie in Moodle stehen'},
 ]

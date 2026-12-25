@@ -11,27 +11,27 @@
   {
    "id": "t1",
    "titel": "Objekt, Deklaration, Definition",
-   "skript": "Kap. 5.1–5.3"
+   "skript": "Kap. 5.1–5.3, S. 112–116"
   },
   {
    "id": "t2",
    "titel": "Ganzzahl- und Gleitkommatypen",
-   "skript": "Kap. 5.4"
+   "skript": "Kap. 5.4, S. 117–131"
   },
   {
    "id": "t3",
    "titel": "Literale, Präfixe, Suffixe",
-   "skript": "Kap. 5.6"
+   "skript": "Kap. 5.6, S. 136–147"
   },
   {
    "id": "t4",
    "titel": "Zeichenketten im Speicher",
-   "skript": "Kap. 5.6"
+   "skript": "Kap. 5.6, S. 152–156"
   },
   {
    "id": "t5",
    "titel": "Zeichenkodierung (UTF-8, UTF-16)",
-   "skript": "Kap. 5"
+   "skript": "Kap. 5.6, S. 148–151"
   }
  ],
  "aufgaben": [
@@ -68,5 +68,5 @@
   }
  ],
  "karten": "Lernset Programmierpraktikum, Kapitel 5, dazu „Variablen und Datentypen“ und „Literale und Zeichen“",
- "ablauf": "5 min Abfrage, 10 min Slideshow, 90 min Themen und Aufgaben, 15 min Abschlussabfrage."
+ "ablauf": "5 min Abfrage, 10 min Slideshow, 90 min Themen und Aufgaben, 15 min Abschlussabfrage. Skriptseiten sind die gedruckten im Skript „Programmieren in C“, die PDF-Seite ist jeweils 12 kleiner."
 }

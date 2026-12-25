@@ -188,17 +188,17 @@ block('2026-12-27', 2, 'computertechnik', 'Zahlendarstellung und arithmetische S
 
 block('2026-12-29', 1, 'programmieren', 'Funktionen und Programmaufbau',
       'Du verstehst den Weg vom Quellcode zum laufenden Programm und schreibst eigene Funktionen in C.', [
-          th('t1', 'Programmausführung und Speicher', 'Kap. 2'),
-          th('t2', 'Toolchain: Präprozessor, Compiler, Linker', 'Kap. 3'),
-          th('t3', 'Shell und git', 'Kap. 3'),
-          th('t4', 'Funktionen, Parameter, Rückgabewert', 'Kap. 4'),
-          th('t5', '`printf` und Formatangaben', 'Kap. 4'),
+          th('t1', 'Programmausführung und Speicher', 'Kap. 2.1–2.6, S. 20–34'),
+          th('t2', 'Toolchain: Präprozessor, Compiler, Linker', 'Kap. 3.2, S. 51–68'),
+          th('t3', 'Shell und git', 'Kap. 2.7 und 3.3, S. 34–50 und 69–72'),
+          th('t4', 'Funktionen, Parameter, Rückgabewert', 'Kap. 4.1–4.5, S. 73–87'),
+          th('t5', '`printf`, Escaping, Kommentare', 'Kap. 4.6–4.8, S. 88–111'),
       ], [
           au('a1', 'praktikum', 'Programmieraufgabe 04.05: Die Haupt-Funktion `main`', quelle='Skript ab S. 69'),
           au('a2', 'praktikum', 'Programmieraufgabe 04.06: Die Funktion `printf`'),
           au('a3', 'praktikum', 'Programmieraufgaben 04.07 Escaping und 04.08 Kommentare'),
       ], zfLinks=[zl('pr24', 1, 'Zusammenfassung Kapitel 2–4'), zl('praufg', 3, 'Programmieraufgaben 04: was zu tun ist (S. 3–11)'), zl('prsyn', 6, 'C-Syntax: printf (S. 6)')],
-      karten='Lernset Programmierpraktikum, Kapitel 2 bis 4, dazu „Funktionen, Arrays, Zeiger, Strukturen“', ablauf=ABLAUF)
+      karten='Lernset Programmierpraktikum, Kapitel 2 bis 4, dazu „Funktionen, Arrays, Zeiger, Strukturen“', ablauf=ABLAUF + ' Skriptseiten sind die gedruckten im Skript „Programmieren in C“, die PDF-Seite ist jeweils 12 kleiner.')
 
 block('2027-01-02', 1, 'computertechnik', 'Universalrechner, Befehlssätze und MMIX',
       'Du liest und schreibst kurze MMIX-Programme und weißt, was der Prozessor dabei tut.', [
@@ -221,17 +221,17 @@ block('2027-01-02', 1, 'computertechnik', 'Universalrechner, Befehlssätze und M
 
 block('2027-01-05', 1, 'programmieren', 'Datentypen und Variablen',
       'Du wählst den richtigen Datentyp und weißt, wie Werte im Speicher liegen.', [
-          th('t1', 'Objekt, Deklaration, Definition', 'Kap. 5.1–5.3'),
-          th('t2', 'Ganzzahl- und Gleitkommatypen', 'Kap. 5.4'),
-          th('t3', 'Literale, Präfixe, Suffixe', 'Kap. 5.6'),
-          th('t4', 'Zeichenketten im Speicher', 'Kap. 5.6'),
-          th('t5', 'Zeichenkodierung (UTF-8, UTF-16)', 'Kap. 5'),
+          th('t1', 'Objekt, Deklaration, Definition', 'Kap. 5.1–5.3, S. 112–116'),
+          th('t2', 'Ganzzahl- und Gleitkommatypen', 'Kap. 5.4, S. 117–131'),
+          th('t3', 'Literale, Präfixe, Suffixe', 'Kap. 5.6, S. 136–147'),
+          th('t4', 'Zeichenketten im Speicher', 'Kap. 5.6, S. 152–156'),
+          th('t5', 'Zeichenkodierung (UTF-8, UTF-16)', 'Kap. 5.6, S. 148–151'),
       ], [
           au('a1', 'praktikum', 'Programmieraufgabe 05.04: Typspezifizierer', quelle='Skript S. 112–156'),
           au('a2', 'praktikum', 'Programmieraufgabe 05.05: Bezeichner'),
           au('a3', 'praktikum', 'Programmieraufgabe 05.06: Literale'),
       ], zfLinks=[zl('pr5', 1, 'Zusammenfassung Kapitel 5'), zl('praufg', 12, 'Programmieraufgaben 05: was zu tun ist (S. 12–18)')],
-      karten='Lernset Programmierpraktikum, Kapitel 5, dazu „Variablen und Datentypen“ und „Literale und Zeichen“', ablauf=ABLAUF)
+      karten='Lernset Programmierpraktikum, Kapitel 5, dazu „Variablen und Datentypen“ und „Literale und Zeichen“', ablauf=ABLAUF + ' Skriptseiten sind die gedruckten im Skript „Programmieren in C“, die PDF-Seite ist jeweils 12 kleiner.')
 
 # ---------------------------------------------------------------- Analysis 1
 HEFT = 'Heft GOP 1'

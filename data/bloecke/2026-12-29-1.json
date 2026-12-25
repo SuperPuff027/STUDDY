@@ -11,27 +11,27 @@
   {
    "id": "t1",
    "titel": "Programmausführung und Speicher",
-   "skript": "Kap. 2"
+   "skript": "Kap. 2.1–2.6, S. 20–34"
   },
   {
    "id": "t2",
    "titel": "Toolchain: Präprozessor, Compiler, Linker",
-   "skript": "Kap. 3"
+   "skript": "Kap. 3.2, S. 51–68"
   },
   {
    "id": "t3",
    "titel": "Shell und git",
-   "skript": "Kap. 3"
+   "skript": "Kap. 2.7 und 3.3, S. 34–50 und 69–72"
   },
   {
    "id": "t4",
    "titel": "Funktionen, Parameter, Rückgabewert",
-   "skript": "Kap. 4"
+   "skript": "Kap. 4.1–4.5, S. 73–87"
   },
   {
    "id": "t5",
-   "titel": "`printf` und Formatangaben",
-   "skript": "Kap. 4"
+   "titel": "`printf`, Escaping, Kommentare",
+   "skript": "Kap. 4.6–4.8, S. 88–111"
   }
  ],
  "aufgaben": [
@@ -73,5 +73,5 @@
   }
  ],
  "karten": "Lernset Programmierpraktikum, Kapitel 2 bis 4, dazu „Funktionen, Arrays, Zeiger, Strukturen“",
- "ablauf": "5 min Abfrage, 10 min Slideshow, 90 min Themen und Aufgaben, 15 min Abschlussabfrage."
+ "ablauf": "5 min Abfrage, 10 min Slideshow, 90 min Themen und Aufgaben, 15 min Abschlussabfrage. Skriptseiten sind die gedruckten im Skript „Programmieren in C“, die PDF-Seite ist jeweils 12 kleiner."
 }
