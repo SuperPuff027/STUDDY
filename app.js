@@ -230,11 +230,20 @@
   /* ---------- Heute ---------- */
   function blockCard(b) {
     const p = progress(b), done = isDone(b);
-    return `<button class="blockcard fade-in" data-go="#b/${esc(b.id)}" style="${fc(b.fach)}">
+    return `<div class="bcwrap fade-in" style="${fc(b.fach)}"><button class="blockcard" data-go="#b/${esc(b.id)}">
       <div class="band"><span class="sym">${sym(b.fach)}</span><span class="fach">${esc(fach(b.fach).name)}</span><span class="nr">Block ${b.block}</span></div>
       <div class="body"><h2>${fmt(b.titel)}</h2><p>${fmt(b.beschreibung)}</p>
       <div class="meta"><span>${Math.round((b.dauerMin || 120) / 60)} h</span><div class="bar"><i style="width:${Math.round(p * 100)}%"></i></div>
-      ${done ? '<span class="pill done">fertig</span>' : `<span>${Math.round(p * 100)} %</span>`}</div></div></button>`;
+      ${done ? '<span class="pill done">fertig</span>' : `<span>${Math.round(p * 100)} %</span>`}</div></div></button>${quickRow(b)}</div>`;
+  }
+  // Direkt-Knöpfe unter der Blockkarte: Abfrage, Slideshow, Abschlussabfrage
+  function quickRow(b) {
+    const s = bs(b.id), btn = (step, label, ok) => `<button class="qb ${ok ? 'done' : ''}" data-go="#b/${esc(b.id)}/${step}">${ok ? ICON.check || '' : ''}${label}</button>`;
+    const q = [];
+    if (vorabSource(b)) q.push(btn('vorab', 'Kurze Abfrage', s.vorab));
+    if ((b.folien || []).length) q.push(btn('folien', 'Slideshow', s.seen));
+    if ((b.fragen || []).length) q.push(btn('quiz', 'Abschlussabfrage', s.quiz));
+    return q.length ? `<div class="quick">${q.join('')}</div>` : '<div class="quick none">Slideshow und Abfrage für diesen Block kommen noch.</div>';
   }
   function renderToday() {
     const d = today(), t = dayInfo(d);
