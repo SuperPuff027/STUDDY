@@ -240,7 +240,7 @@
   function quickRow(b) {
     const s = bs(b.id), btn = (step, label, ok) => `<button class="qb ${ok ? 'done' : ''}" data-go="#b/${esc(b.id)}/${step}">${ok ? ICON.check || '' : ''}${label}</button>`;
     const q = [];
-    if (vorabSource(b)) q.push(btn('vorab', 'Kurze Abfrage', s.vorab));
+    if (hasVorab(b)) q.push(btn('vorab', 'Abfrage vorher', s.vorab));
     if ((b.folien || []).length) q.push(btn('folien', 'Slideshow', s.seen));
     if ((b.fragen || []).length) q.push(btn('quiz', 'Abschlussabfrage', s.quiz));
     return q.length ? `<div class="quick">${q.join('')}</div>` : '<div class="quick none">Slideshow und Abfrage für diesen Block kommen noch.</div>';
@@ -345,14 +345,35 @@
   /* ---------- Block ---------- */
   function vorabSource(b) {
     const src = b.abfrageVon && blocks[b.abfrageVon];
-    if (!src || !(src.fragen || []).length || !isDone(src)) return null;
+    if (!src || !(src.fragen || []).length) return null;
     return src;
+  }
+  // Abfrage vorher: Wiederholung vom letzten Lerntag und/oder Einstiegsfragen zum heutigen Block
+  const hasVorab = b => !!(vorabSource(b) || (b.fragen || []).length);
+  function vorabText(b) {
+    const v = bs(b.id).vorab, src = vorabSource(b), hasV = (b.fragen || []).length;
+    if (v) {
+      if (v.skipped && !v.vortest) return 'übersprungen';
+      const parts = [];
+      if (v.n) parts.push(`Wiederholung ${v.richtig} von ${v.n}`);
+      if (v.vortest) parts.push(`Einstieg ${v.vortest.richtig} von ${v.vortest.n}`);
+      return parts.join(' · ') + ' · nochmal';
+    }
+    const parts = [];
+    if (src) parts.push(`3 Fragen zu „${plain(src.titel)}“`);
+    if (hasV) parts.push('3 Fragen zum heutigen Thema, bevor du es lernst');
+    return parts.join(', dann ') + '. Etwa 5 min';
+  }
+  function pickVortest(b) {
+    const byTheme = {};
+    for (const q of shuffle(b.fragen || [])) (byTheme[q.thema] = byTheme[q.thema] || []).push(q);
+    return shuffle(Object.keys(byTheme)).slice(0, 3).map(t => byTheme[t].find(q => q.typ !== 'reihenfolge') || byTheme[t][0]);
   }
   function renderBlock(b) {
     const s = bs(b.id), p = progress(b), src = vorabSource(b);
     const hasFolien = (b.folien || []).length > 0, hasFragen = (b.fragen || []).length > 0;
     const steps = [];
-    if (src) steps.push(stepBtn('vorab', s.vorab ? 'done' : '', 'Kurze Abfrage', s.vorab ? (s.vorab.skipped ? 'übersprungen' : `${s.vorab.richtig} von ${s.vorab.n} richtig`) : `3 Fragen zu „${plain(src.titel)}“, höchstens 5 min`));
+    if (hasVorab(b)) steps.push(stepBtn('vorab', s.vorab ? 'done' : '', 'Abfrage vorher', vorabText(b)));
     if (hasFolien) steps.push(stepBtn('folien', s.seen ? 'done' : '', 'Slideshow', s.seen ? 'angesehen · nochmal ansehen' : 'Das kommt heute dran, etwa 10 min'));
     if (hasFragen) steps.push(stepBtn('quiz', s.quiz ? 'done' : '', 'Abschlussabfrage', s.quiz ? `${s.quiz.pct} % · ${STUFE[s.quiz.stufe].name} · nochmal` : '8 Fragen mit Auflösung, etwa 15 min'));
     const hasZf = (b.themen || []).some(t => t.zusammenfassung);
@@ -455,7 +476,7 @@
   /* ---------- Block starten: Abfrage → Slideshow → Themenliste ---------- */
   function startFlow(b) {
     const s = bs(b.id);
-    if (vorabSource(b) && !s.vorab) return go(`#b/${b.id}/vorab`);
+    if (hasVorab(b) && !s.vorab) return go(`#b/${b.id}/vorab`);
     if ((b.folien || []).length && !s.seen) return go(`#b/${b.id}/folien`);
     go(`#b/${b.id}`);
   }
@@ -580,7 +601,7 @@
       const q = list[i];
       const th = (b.themen || []).find(t => t.id === q.thema);
       let input = '';
-      if (q.typ === 'auswahl') input = `<div class="opts" id="opts">${q.optionen.map((o, k) => `<button class="opt" data-a="${k}"><span class="l">${'ABCDEF'[k]}</span><span>${fmt(o)}</span></button>`).join('')}</div>`;
+      if (q.typ === 'auswahl') input = `<div class="opts" id="opts">${shuffle(q.optionen.map((o, k) => k)).map((k, pos) => `<button class="opt" data-a="${k}"><span class="l">${'ABCDEF'[pos]}</span><span>${fmt(q.optionen[k])}</span></button>`).join('')}</div>`;
       else if (q.typ === 'wahrfalsch') input = `<div class="opts" id="opts"><button class="opt" data-a="1"><span class="l">W</span><span>Wahr</span></button><button class="opt" data-a="0"><span class="l">F</span><span>Falsch</span></button></div>`;
       else if (q.typ === 'zahl') input = `<form class="numin" id="numf"><input id="num" inputmode="decimal" autocomplete="off" placeholder="Zahl" aria-label="Antwort">${q.einheit ? `<span class="unit">${fmt(q.einheit)}</span>` : ''}</form><button class="btn wide" id="numok">Prüfen</button>`;
       else if (q.typ === 'reihenfolge') {
@@ -662,23 +683,37 @@
   }
   const fmtNum = v => String(Math.round(v * 1e6) / 1e6).replace('.', ',');
 
-  // Abfrage vor dem Block: 3 Fragen aus dem Block des letzten Lerntags, falsche zuerst
+  // Abfrage vor dem Block: erst 3 Fragen aus dem Block des letzten Lerntags (falsche zuerst),
+  // dann 3 Einstiegsfragen zum heutigen Block. Die Einstiegsfragen sind der Vorher-Wert für die Einschätzung.
   function openVorab(b) {
-    const src = vorabSource(b);
-    if (!src) return go('#b/' + b.id);
+    const src = vorabSource(b), s = bs(b.id);
+    const after = () => { if ((b.folien || []).length && !s.seen) go(`#b/${b.id}/folien`); else go('#b/' + b.id); };
+    const res = { n: 0, richtig: 0, skipped: 0, at: Date.now(), von: src ? src.id : null };
+    const teil2 = () => {
+      const vl = pickVortest(b);
+      if (!vl.length) { s.vorab = res; save(); return after(); }
+      runQuiz({
+        b, list: vl, kicker: 'Einstieg · ' + plain(b.titel), timeLimit: 180,
+        done(ans, skipped) {
+          if (!(skipped && ans.length < vl.length)) res.vortest = { n: ans.length, richtig: ans.filter(a => a.ok).length, answers: ans, at: Date.now() };
+          else res.skipped = 1;
+          s.vorab = res; save(); after();
+        },
+      });
+      actions.quizClose = () => { clearInterval(timerId); s.vorab = res; save(); go('#b/' + b.id); };
+    };
+    if (!src) return teil2();
     const last = bs(src.id).quiz;
     const wrongIds = last ? last.answers.filter(a => !a.ok).map(a => a.id) : [];
-    const pool = src.fragen;
-    const first = shuffle(pool.filter(q => wrongIds.includes(q.id)));
-    const rest = shuffle(pool.filter(q => !wrongIds.includes(q.id)));
+    const first = shuffle(src.fragen.filter(q => wrongIds.includes(q.id)));
+    const rest = shuffle(src.fragen.filter(q => !wrongIds.includes(q.id)));
     const list = first.concat(rest).slice(0, 3);
     runQuiz({
-      b: src, list, kicker: 'Kurze Abfrage · ' + plain(src.titel), timeLimit: 300,
+      b: src, list, kicker: 'Wiederholung · ' + plain(src.titel), timeLimit: 180,
       done(ans, skipped) {
-        const s = bs(b.id);
-        s.vorab = { n: list.length, richtig: ans.filter(a => a.ok).length, skipped: skipped && ans.length < list.length ? 1 : 0, at: Date.now(), von: src.id };
-        save();
-        if ((b.folien || []).length && !s.seen) go(`#b/${b.id}/folien`); else go('#b/' + b.id);
+        res.n = ans.length; res.richtig = ans.filter(a => a.ok).length;
+        if (skipped && ans.length < list.length) res.skipped = 1;
+        teil2();
       },
     });
     // Abbrechen soll zum aktuellen, nicht zum alten Block führen
@@ -687,8 +722,8 @@
 
   // Abschlussabfrage: 8 Fragen, jedes Thema möglichst vertreten, nicht dieselben wie beim letzten Mal zuerst
   function pickQuiz(b) {
-    const pool = b.fragen || [], last = bs(b.id).quiz;
-    const lastIds = last ? last.answers.map(a => a.id) : [];
+    const pool = b.fragen || [], last = bs(b.id).quiz, v = bs(b.id).vorab;
+    const lastIds = (last ? last.answers.map(a => a.id) : []).concat(v && v.vortest ? v.vortest.answers.map(a => a.id) : []);
     const byTheme = {};
     for (const q of shuffle(pool)) (byTheme[q.thema] = byTheme[q.thema] || []).push(q);
     for (const k in byTheme) byTheme[k].sort((x, y) => lastIds.includes(x.id) - lastIds.includes(y.id));
@@ -747,10 +782,24 @@
       <div class="result fade-in"><img class="buddy" src="icons/buddy.svg" alt=""><div class="pct">${q.pct} %</div><div class="stufe ${STUFE[q.stufe].cls}">${STUFE[q.stufe].name}</div>
       <p class="note" style="text-align:center">${q.richtig} von ${q.n} richtig · Gefühl: ${{ unsicher: 'unsicher', mittel: 'einigermaßen sicher', sicher: 'sicher' }[q.gefuehl]}</p></div>
       ${honest}
+      ${vergleich(b, q)}
       ${best ? `<div class="box"><div class="k">Stärkstes Thema</div><p>${fmt(best.t.titel)} <span class="tag">${best.ok} von ${best.n}</span></p>${worst && worst.id !== best.id ? `<div class="k" style="margin-top:8px">Schwächstes Thema</div><p>${fmt(worst.t.titel)} <span class="tag">${worst.ok} von ${worst.n}</span></p>` : ''}</div>` : ''}
       <div class="box"><div class="k">Vorschlag</div>${advice}</div>
       ${newStone ? `<p class="note" style="text-align:center">Ein neuer ${esc(fach(b.fach).name)}-Stein liegt auf deinem Turm.</p>` : ''}
       <div class="grow"></div><button class="btn wide" data-go="#b/${esc(b.id)}">Zurück zum Block</button></div></div>`);
+  }
+  function vergleich(b, q) {
+    const v = bs(b.id).vorab, vt = v && v.vortest;
+    if (!vt || !vt.n) return '<div class="box"><div class="k">Vorher und nachher</div><p>Kein Vorher-Wert: Die Einstiegsfragen in der „Abfrage vorher“ wurden für diesen Block nicht gemacht.</p></div>';
+    const vp = Math.round(vt.richtig / vt.n * 100), d = q.pct - vp;
+    const rows = themeScores(b, vt.answers).map(x => {
+      const nach = themeScores(b, q.answers).find(y => y.id === x.id);
+      return `<p>${fmt(x.t.titel)} <span class="tag">vorher ${x.ok} von ${x.n}</span>${nach ? ` <span class="tag">nachher ${nach.ok} von ${nach.n}</span>` : ''}</p>`;
+    }).join('');
+    const satz = d > 0 ? `Du hast dich um ${d} Prozentpunkte verbessert.` : d === 0 ? 'Gleich wie vorher. Die Themen unten zeigen, wo es hakt.' : `${-d} Prozentpunkte weniger als vorher. Die Einstiegsfragen waren nur 3, das schwankt; schau dir die Themen unten an.`;
+    return `<div class="box"><div class="k">Vorher und nachher</div>
+      <div class="vn"><div><b>${vp} %</b><span>vorher<br>${vt.richtig} von ${vt.n}</span></div><div class="arr">→</div><div><b>${q.pct} %</b><span>nachher<br>${q.richtig} von ${q.n}</span></div></div>
+      <p>${satz}</p>${rows}</div>`;
   }
   const themeLink = (b, t) => t.zusammenfassung ? `<a href="#kz/${esc(b.id)}/${esc(t.id)}">${fmt(t.titel)}</a>` : `<b>${fmt(t.titel)}</b>`;
 

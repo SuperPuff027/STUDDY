@@ -314,3 +314,8 @@ pre code { background: none; padding: 0; color: inherit; }
 .quick .qb svg { width: 16px; height: 16px; }
 .quick .qb.done { background: transparent; box-shadow: inset 0 0 0 2px var(--fc); }
 .quick.none { color: var(--ink2); font-size: 14px; }
+
+.vn { display: flex; align-items: center; justify-content: center; gap: 18px; margin: 8px 0 10px; text-align: center; }
+.vn b { display: block; font: 800 30px var(--head); }
+.vn span { font-size: 13px; color: var(--ink2); }
+.vn .arr { font: 800 26px var(--head); color: var(--ink2); }
