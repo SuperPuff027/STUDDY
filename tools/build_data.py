@@ -242,25 +242,18 @@ block('2027-01-05', 1, 'programmieren', 'Datentypen und Variablen',
 # ---------------------------------------------------------------- Programmieren und Mikrocontroller aus den Skripten (Ruhetage umgebaut)
 PRA = ABLAUF + ' Seiten sind die gedruckten im Skript „Programmieren in C“, die PDF-Seite ist jeweils 12 kleiner. Laut Skript (Kap. 1.4) zählt, dass du die Aufgaben unter Zeitdruck fehlerfrei nachprogrammieren kannst: erst ohne Vorlage, mit Uhr.'
 
-block('2026-12-26', 1, 'programmieren', 'Operatoren und Kontrollstrukturen',
-      'Du sagst die Ausgabe kurzer Ausdrücke sicher voraus und schreibst Verzweigungen und Schleifen ohne Nachschlagen.', [
+block('2026-12-26', 1, 'programmieren', 'Ausdrücke und Operatoren',
+      'Du sagst die Ausgabe kurzer Ausdrücke sicher voraus: Arithmetik, Vergleiche, logische und Bit-Operatoren.', [
           th('t1', 'Ausdrücke, Auswertungsreihenfolge, Arithmetik', 'Kap. 7.1–7.4, S. 213–225', 'Ganzzahldivision, Modulo und Vorzeichen in Ausdrücken richtig auswerten.'),
           th('t2', 'Inkrement, Vergleich, logische Operatoren', 'Kap. 7.4, S. 226–230', 'Prä- und Postinkrement unterscheiden, Gleitkommazahlen nicht mit `==` vergleichen, Kurzschlussauswertung erklären.'),
           th('t3', 'Bitoperatoren', 'Kap. 7.4, S. 230–233', 'Einzelne Bits mit Masken setzen, löschen und umschalten, Bits verschieben.'),
           th('t4', 'Bedingungsoperator und `sizeof`', 'Kap. 7.4, S. 234–235'),
-          th('t5', '`if`, `else` und `switch`', 'Kap. 8.1–8.2, S. 237–246', 'Alle Fälle einer Verzweigung abdecken und `break` im `switch` richtig setzen.'),
-          th('t6', 'Schleifen, `break`, `continue`', 'Kap. 8.3–8.6, S. 247–256', '`while`, `do-while` und `for` ineinander umschreiben.'),
       ], [
           au('a1', 'praktikum', 'Programmieraufgaben 07.04 a–c: Multiplikation, Modulo, Vorzeichen', quelle='Skript S. 223–225', themen=['t1'], details=PRH_A),
           au('a2', 'praktikum', 'Programmieraufgaben 07.04 d–j: Inkrement, Vergleiche, Kurzschlussauswertung', quelle='Skript S. 226–230', themen=['t2']),
           au('a3', 'praktikum', 'Programmieraufgaben 07.04 k–m: Bits setzen, löschen, ändern und Halbbytes vertauschen', quelle='Skript S. 231–233', themen=['t3']),
           au('a4', 'praktikum', 'Programmieraufgaben 07.04 n–o: Bedingungsoperator und Funktion `sign`', quelle='Skript S. 234–235', themen=['t4']),
-          au('a5', 'praktikum', 'Programmieraufgaben 08.01 a–b: `if`/`else` und quadratische Gleichung', quelle='Skript S. 238–240', themen=['t5'],
-             details='Bei 08.01 b alle Fälle prüfen, die das Skript unter der Aufgabe aufzählt.'),
-          au('a6', 'praktikum', 'Programmieraufgaben 08.02 a–c: `switch` und Taschenrechner', quelle='Skript S. 242–245', themen=['t5']),
-          au('a7', 'praktikum', 'Programmieraufgaben 08.03 a, c, 08.04 a–b, 08.05 a–d, 08.06 a–b: Schleifen', quelle='Skript S. 247–256', themen=['t6']),
-          au('a8', 'praktikum', 'Programmieraufgabe 08.03 b: `while`-Schleife im Maschinencode', 'bonus', quelle='Skript S. 248–249', themen=['t6']),
-      ], karten='Lernset Programmierpraktikum, Kapitel „Operatoren“ und „Kontrollstrukturen“', ablauf=PRA)
+      ], karten='Lernset Programmierpraktikum, Kapitel „Operatoren“', ablauf=PRA)
 
 block('2026-12-26', 2, 'computertechnik', 'Mikrocontroller: Ports, Interrupts, Timer',
       'Du steuerst Ein- und Ausgänge über die Spezialregister und erklärst, wie ein Interrupt den Programmablauf unterbricht.', [
@@ -307,7 +300,19 @@ block('2026-12-31', 2, 'programmieren', 'Typumwandlung, Zeiger, `const`',
           au('a4', 'praktikum', 'Programmieraufgaben 05.09 a–f: `const` mit Zeigern, `volatile` im Maschinencode', 'bonus', quelle='Skript S. 179–183', themen=['t5']),
       ], karten='Lernset Programmierpraktikum, Kapitel „Funktionen, Arrays, Zeiger, Strukturen“', ablauf=PRA)
 
-block('2027-01-09', 1, 'programmieren', 'Arrays',
+block('2027-01-09', 1, 'programmieren', 'Kontrollstrukturen',
+      'Du schreibst Verzweigungen und Schleifen ohne Nachschlagen und deckst alle Fälle ab.', [
+          th('t1', '`if`, `else` und `switch`', 'Kap. 8.1–8.2, S. 237–246', 'Alle Fälle einer Verzweigung abdecken und `break` im `switch` richtig setzen.'),
+          th('t2', 'Schleifen, `break`, `continue`', 'Kap. 8.3–8.6, S. 247–256', '`while`, `do-while` und `for` ineinander umschreiben.'),
+      ], [
+          au('a1', 'praktikum', 'Programmieraufgaben 08.01 a–b: `if`/`else` und quadratische Gleichung', quelle='Skript S. 238–240', themen=['t1'],
+             details='Bei 08.01 b alle Fälle prüfen, die das Skript unter der Aufgabe aufzählt.'),
+          au('a2', 'praktikum', 'Programmieraufgaben 08.02 a–c: `switch` und Taschenrechner', quelle='Skript S. 242–245', themen=['t1']),
+          au('a3', 'praktikum', 'Programmieraufgaben 08.03 a, c, 08.04 a–b, 08.05 a–d, 08.06 a–b: Schleifen', quelle='Skript S. 247–256', themen=['t2']),
+          au('a4', 'praktikum', 'Programmieraufgabe 08.03 b: `while`-Schleife im Maschinencode', 'bonus', quelle='Skript S. 248–249', themen=['t2']),
+      ], karten='Lernset Programmierpraktikum, Kapitel „Kontrollstrukturen“', ablauf=PRA)
+
+block('2027-01-09', 2, 'programmieren', 'Arrays',
       'Du legst Arrays an, durchläufst sie in Funktionen und rechnest Adressen mehrdimensionaler Arrays aus.', [
           th('t1', 'Deklaration und Initialisierung', 'Kap. 9.1–9.2, S. 257–260'),
           th('t2', 'Adress-Arithmetik und mehrdimensionale Arrays', 'Kap. 9.3, S. 261–265', 'Die Adresse eines Elements aus Startadresse, Index und Elementgröße berechnen.'),
@@ -322,7 +327,7 @@ block('2027-01-09', 1, 'programmieren', 'Arrays',
           au('a5', 'praktikum', 'Programmieraufgaben 09.06 a–d: Arrays kopieren, Duplikate', quelle='Skript S. 288–290', themen=['t5']),
       ], karten='Lernset Programmierpraktikum, Kapitel „Funktionen, Arrays, Zeiger, Strukturen“', ablauf=PRA)
 
-block('2027-01-09', 2, 'programmieren', 'Zeichenketten und Strukturen',
+block('2027-01-11', 1, 'programmieren', 'Zeichenketten und Strukturen',
       'Du schreibst die Standardfunktionen für Zeichenketten selbst und arbeitest mit Strukturen.', [
           th('t1', 'Zeichenketten mit eigenen Funktionen bearbeiten', 'Kap. 9.7, S. 291–304', '`strlen`, `strcpy`, `strcat`, `strcmp`, `strchr` und `strrchr` ohne Bibliothek schreiben.'),
           th('t2', '`sscanf` und Dateien einlesen', 'Kap. 9.7, S. 305–307'),
@@ -668,7 +673,7 @@ SAETZE = {
     '2026-12-27': 'Zweitore und Zahlen.',
     '2026-12-28': 'Ab heute beginnt jeder Block mit drei kurzen Fragen zum letzten Lerntag.',
     '2026-12-29': 'Programmieren und Lineare Algebra.',
-    '2026-12-26': 'Der erste Lerntag: Operatoren, Schleifen und der Mikrocontroller. Zwei Blöcke, je zwei Stunden.',
+    '2026-12-26': 'Der erste Lerntag: Operatoren (Kap. 7) und der Mikrocontroller. Zwei Blöcke, je zwei Stunden.',
     '2026-12-30': 'Operationsverstärker und Folgen.',
     '2026-12-31': 'Der letzte Lerntag des Jahres, zweimal Programmieren. Morgen ist frei.',
     '2027-01-02': 'Zurück vom Ruhetag. Die Abfrage holt den 31.12. zurück.',
@@ -678,7 +683,8 @@ SAETZE = {
     '2027-01-06': 'Der letzte Tag der Ferienblöcke.',
     '2027-01-07': 'Kapitel 7.10 und Pipelining. Beide stehen in deinem Plan für diese Woche.',
     '2027-01-08': 'Ersatzschaltungen, Dualität und Cache.',
-    '2027-01-09': 'Arrays, Zeichenketten und Strukturen. Morgen ist frei.',
+    '2027-01-09': 'Kontrollstrukturen und Arrays. Morgen ist frei.',
+    '2027-01-11': 'Ein Block: Zeichenketten und Strukturen.',
     '2027-01-18': 'Reaktanzen und Schaltnetze.',
     '2027-01-19': 'Wechselstromrechnung und Timing.',
     '2027-01-20': 'Nur ein Block: Zustandsautomaten. Bis zur Probeklausur am 31.1. gibt es danach keine festen Blöcke.',

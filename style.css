@@ -319,3 +319,6 @@ pre code { background: none; padding: 0; color: inherit; }
 .vn b { display: block; font: 800 30px var(--head); }
 .vn span { font-size: 13px; color: var(--ink2); }
 .vn .arr { font: 800 26px var(--head); color: var(--ink2); }
+
+.slide.dark code { background: rgba(255,255,255,.16); color: #fff; }
+.slide code { color: inherit; }

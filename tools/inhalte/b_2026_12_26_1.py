@@ -1,4 +1,4 @@
-# Programmieren: Operatoren und Kontrollstrukturen (26.12., Block 1)
+# Programmieren: Ausdrücke und Operatoren, Kap. 7 (26.12., Block 1)
 # Alle Zahlen mit gcc nachgerechnet. Keine Frage löst eine Skript-Aufgabe 07.04 oder 08.xx (andere Werte und Beispiele).
 
 FOLIEN = [
@@ -20,17 +20,6 @@ FOLIEN = [
         {'liste': ['**setzen:** `x |= (1 << i)`', '**löschen:** `x &= ~(1 << i)`', '**umschalten:** `x ^= (1 << i)`', '**prüfen:** `if (x & (1 << i))`']},
         {'text': '`1 << i` ist eine Maske mit genau einer 1 an Stelle $i$. Die übrigen Bits bleiben unverändert.'},
     ]},
-    {'titel': 'Verzweigen', 'teile': [
-        {'text': '`if`/`else if`/`else` für Bereiche und Bedingungen, `switch` für feste ganzzahlige Werte.'},
-        {'text': '`cond ? a : b` ist ein Ausdruck und liefert `a` oder `b`.'},
-    ]},
-    {'typ': 'falle', 'titel': '`switch` fällt durch', 'teile': [
-        {'big': 'Ohne `break` läuft der Code in den nächsten `case` weiter.'},
-        {'text': 'Und `if (a = 0)` ist eine Zuweisung, keine Abfrage: Die Bedingung ist immer falsch, und `a` ist danach 0.'},
-    ]},
-    {'titel': 'Drei Schleifen, eine Idee', 'teile': [
-        {'liste': ['`while`: prüft vor jedem Durchlauf', '`do … while`: läuft mindestens einmal', '`for (Init; Bedingung; Schritt)`: Zähler an einer Stelle', '`break` verlässt die Schleife, `continue` springt zum nächsten Durchlauf']},
-    ]},
 ]
 
 THEMEN_EXTRA = {
@@ -47,12 +36,6 @@ THEMEN_EXTRA = {
 - Ein Halbbyte ausmaskieren: `x & 0x0F` (untere 4 Bit)'''},
     't4': {'zusammenfassung': '''- `Bedingung ? A : B` wertet nur einen der beiden Ausdrücke aus
 - `sizeof` liefert die Größe in Byte als `size_t`, Ausgabe mit `%zu`; `sizeof(char)` ist immer 1'''},
-    't5': {'zusammenfassung': '''- `if`/`else`: Alle Fälle abdecken, auch Grenzfälle wie Division durch 0
-- `switch` nur für ganzzahlige Werte; ohne `break` fällt die Ausführung in den nächsten `case`
-- `default` fängt alles andere ab'''},
-    't6': {'zusammenfassung': '''- `while` kann 0-mal laufen, `do-while` läuft mindestens einmal
-- `for`: Initialisierung einmal, dann Bedingung, Rumpf, Schritt, Bedingung, …
-- `break` beendet die innerste Schleife, `continue` überspringt den Rest des Durchlaufs'''},
 }
 
 FRAGEN = [
@@ -87,17 +70,4 @@ FRAGEN = [
      'erklaerung': '`3 > 3` ist falsch, also wird der Ausdruck hinter dem Doppelpunkt genommen.'},
     {'id': 'f14', 'thema': 't4', 'typ': 'zahl', 'frage': 'Welchen Wert hat `sizeof(char)`?', 'richtig': 1, 'toleranz': 0,
      'erklaerung': '`sizeof` zählt in Einheiten von `char`. `sizeof(char)` ist deshalb immer 1.'},
-    {'id': 'f15', 'thema': 't5', 'typ': 'zahl', 'frage': '`int a = 2, x = 0; switch (a) { case 1: x += 1; case 2: x += 2; case 3: x += 3; break; default: x += 10; }` Welchen Wert hat `x`?', 'richtig': 5, 'toleranz': 0,
-     'erklaerung': 'Einstieg bei `case 2`: $x = 2$. Ohne `break` geht es in `case 3` weiter: $x = 5$. Erst dort steht `break`.'},
-    {'id': 'f16', 'thema': 't5', 'typ': 'wahrfalsch', 'frage': '`int a = 5; if (a = 0) { … }` Der Block wird nie ausgeführt.', 'richtig': True,
-     'erklaerung': '`a = 0` ist eine Zuweisung mit dem Wert 0, also immer falsch. Gemeint war meistens `a == 0`.'},
-    {'id': 'f17', 'thema': 't6', 'typ': 'zahl', 'frage': 'Wie oft läuft `for (int i = 0; i < 10; i += 3)`?', 'richtig': 4, 'toleranz': 0,
-     'erklaerung': '$i = 0, 3, 6, 9$. Bei $i = 12$ ist die Bedingung falsch.'},
-    {'id': 'f18', 'thema': 't6', 'typ': 'zahl', 'frage': '`int n = 5; do { n++; } while (n < 0);` Welchen Wert hat `n` danach?', 'richtig': 6, 'toleranz': 0,
-     'erklaerung': '`do-while` läuft mindestens einmal, erst danach wird geprüft.'},
-    {'id': 'f19', 'thema': 't6', 'typ': 'zahl', 'frage': '`int s = 0; for (int i = 1; i <= 6; i++) { if (i % 2 == 0) continue; s += i; }` Welchen Wert hat `s`?', 'richtig': 9, 'toleranz': 0,
-     'erklaerung': 'Gerade $i$ werden übersprungen: $1 + 3 + 5 = 9$.'},
-    {'id': 'f20', 'thema': 't6', 'typ': 'reihenfolge', 'frage': 'Bring den Ablauf einer `for`-Schleife in die richtige Reihenfolge.',
-     'schritte': ['Initialisierung, einmal', 'Bedingung prüfen', 'Rumpf ausführen', 'Schritt ausführen, etwa `i++`', 'Bedingung erneut prüfen'],
-     'erklaerung': 'Die Initialisierung läuft nur einmal. Danach wiederholt sich Bedingung, Rumpf, Schritt, bis die Bedingung falsch ist.'},
 ]
