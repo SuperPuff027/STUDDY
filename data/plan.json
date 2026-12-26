@@ -174,6 +174,10 @@
    "art": "frei"
   },
   {
+   "datum": "2027-01-17",
+   "art": "frei"
+  },
+  {
    "datum": "2027-01-18",
    "bloecke": [
     "2027-01-18-1",
@@ -197,12 +201,24 @@
    "satz": "Nur ein Block: Zustandsautomaten. Bis zur Probeklausur am 31.1. gibt es danach keine festen Blöcke."
   },
   {
+   "datum": "2027-01-24",
+   "art": "frei"
+  },
+  {
+   "datum": "2027-01-30",
+   "art": "frei"
+  },
+  {
    "datum": "2027-01-31",
    "art": "probe",
    "faecher": [
     "schaltungstheorie"
    ],
    "titel": "Probeklausur Schaltungstheorie WS 25/26"
+  },
+  {
+   "datum": "2027-02-07",
+   "art": "frei"
   },
   {
    "datum": "2027-02-09",
@@ -212,6 +228,10 @@
     "programmieren"
    ],
    "titel": "Klausur Computertechnik und Programmieren"
+  },
+  {
+   "datum": "2027-02-10",
+   "art": "frei"
   },
   {
    "datum": "2027-02-15",
@@ -238,6 +258,10 @@
    "titel": "Klausur Schaltungstheorie"
   },
   {
+   "datum": "2027-02-19",
+   "art": "frei"
+  },
+  {
    "datum": "2027-02-23",
    "art": "klausur",
    "faecher": [
@@ -259,7 +283,8 @@
    "von": "2027-01-07",
    "bis": "2027-01-17",
    "frei": [
-    "2027-01-10"
+    "2027-01-10",
+    "2027-01-17"
    ],
    "schwerpunkte": [
     {
@@ -275,6 +300,10 @@
   {
    "von": "2027-01-18",
    "bis": "2027-01-31",
+   "frei": [
+    "2027-01-24",
+    "2027-01-30"
+   ],
    "schwerpunkte": [
     {
      "fach": "schaltungstheorie",
@@ -289,6 +318,9 @@
   {
    "von": "2027-02-01",
    "bis": "2027-02-08",
+   "frei": [
+    "2027-02-07"
+   ],
    "schwerpunkte": [
     {
      "fach": "computertechnik",
@@ -303,6 +335,9 @@
   {
    "von": "2027-02-10",
    "bis": "2027-02-14",
+   "frei": [
+    "2027-02-10"
+   ],
    "schwerpunkte": [
     {
      "fach": "analysis",
@@ -323,6 +358,9 @@
   {
    "von": "2027-02-19",
    "bis": "2027-02-22",
+   "frei": [
+    "2027-02-19"
+   ],
    "schwerpunkte": [
     {
      "fach": "linalg",

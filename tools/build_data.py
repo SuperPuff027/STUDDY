@@ -683,7 +683,7 @@ SAETZE = {
     '2027-01-19': 'Wechselstromrechnung und Timing.',
     '2027-01-20': 'Nur ein Block: Zustandsautomaten. Bis zur Probeklausur am 31.1. gibt es danach keine festen Blöcke.',
 }
-FREI = ['2026-12-24', '2027-01-01', '2027-01-10']  # höchstens ein Ruhetag pro Woche
+FREI = ['2026-12-24', '2027-01-01', '2027-01-10', '2027-01-17', '2027-01-24', '2027-01-30', '2027-02-07', '2027-02-10', '2027-02-19']  # höchstens ein Ruhetag pro Woche
 KLAUSUREN = [
     ('2027-02-09', ['computertechnik', 'programmieren'], 'Klausur Computertechnik und Programmieren'),
     ('2027-02-15', ['analysis'], 'Klausur Analysis 1'),
@@ -697,18 +697,18 @@ PROBEN = [
     ('2027-02-16', ['schaltungstheorie'], 'Probeklausur Schaltungstheorie WS 24/25'),
 ]
 ZEITRAEUME = [
-    {'von': '2027-01-07', 'bis': '2027-01-17', 'frei': ['2027-01-10'], 'schwerpunkte': [
+    {'von': '2027-01-07', 'bis': '2027-01-17', 'frei': ['2027-01-10', '2027-01-17'], 'schwerpunkte': [
         {'fach': 'schaltungstheorie', 'text': 'Kapitel 7.10 (Aufgaben WS 24/25 W A1, WS 23/24 W A1 e–h), Ersatzschaltungen, Dualität'},
         {'fach': 'computertechnik', 'text': 'Pipelining, Cache'}]},
-    {'von': '2027-01-18', 'bis': '2027-01-31', 'schwerpunkte': [
+    {'von': '2027-01-18', 'bis': '2027-01-31', 'frei': ['2027-01-24', '2027-01-30'], 'schwerpunkte': [
         {'fach': 'schaltungstheorie', 'text': 'Reaktanzen, Wechselstromrechnung. 31.1. Probeklausur WS 25/26'},
         {'fach': 'digitaltechnik', 'text': 'Schaltnetze, Schaltwerke, Speicher'}]},
-    {'von': '2027-02-01', 'bis': '2027-02-08', 'schwerpunkte': [
+    {'von': '2027-02-01', 'bis': '2027-02-08', 'frei': ['2027-02-07'], 'schwerpunkte': [
         {'fach': 'computertechnik', 'text': 'Computertechnik und Programmieren'},
         {'fach': 'digitaltechnik', 'text': 'kurz Digitaltechnik'}]},
-    {'von': '2027-02-10', 'bis': '2027-02-14', 'schwerpunkte': [{'fach': 'analysis', 'text': 'Analysis 1'}]},
+    {'von': '2027-02-10', 'bis': '2027-02-14', 'frei': ['2027-02-10'], 'schwerpunkte': [{'fach': 'analysis', 'text': 'Analysis 1'}]},
     {'von': '2027-02-16', 'bis': '2027-02-17', 'schwerpunkte': [{'fach': 'schaltungstheorie', 'text': 'Probeklausur WS 24/25, Fehlerliste, CheatSheet'}]},
-    {'von': '2027-02-19', 'bis': '2027-02-22', 'schwerpunkte': [
+    {'von': '2027-02-19', 'bis': '2027-02-22', 'frei': ['2027-02-19'], 'schwerpunkte': [
         {'fach': 'linalg', 'text': 'Lineare Algebra'}, {'fach': 'digitaltechnik', 'text': 'etwas Digitaltechnik'}]},
     {'von': '2027-02-24', 'bis': '2027-02-24', 'schwerpunkte': [{'fach': 'digitaltechnik', 'text': 'Digitaltechnik'}]},
 ]
