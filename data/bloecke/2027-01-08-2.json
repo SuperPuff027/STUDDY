@@ -11,21 +11,25 @@
   {
    "id": "t1",
    "titel": "Motivation, Speicherhierarchie, Begriffe",
-   "skript": "Kap. 8.1–8.3, S. 299–304"
+   "skript": "Kap. 8.1–8.3, S. 299–304",
+   "pdf": "data/zf/2027-01-08-2/t1.pdf"
   },
   {
    "id": "t2",
    "titel": "Direkt abgebildeter Cache",
-   "skript": "Kap. 8.4, S. 305–307"
+   "skript": "Kap. 8.4, S. 305–307",
+   "pdf": "data/zf/2027-01-08-2/t2.pdf"
   },
   {
    "id": "t3",
    "titel": "Voll- und set-assoziativer Cache",
-   "skript": "Kap. 8.5–8.6, S. 308–311"
+   "skript": "Kap. 8.5–8.6, S. 308–311",
+   "pdf": "data/zf/2027-01-08-2/t3.pdf"
   },
   {
    "id": "t4",
-   "titel": "Komponenten: Festplatte, Netzteil, Harvard und von Neumann"
+   "titel": "Komponenten: Festplatte, Netzteil, Harvard und von Neumann",
+   "pdf": "data/zf/2027-01-08-2/t4.pdf"
   }
  ],
  "aufgaben": [

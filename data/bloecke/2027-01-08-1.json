@@ -11,32 +11,38 @@
   {
    "id": "t1",
    "titel": "Dualität von Eintoren",
-   "skript": "Kap. 3.2.4, S. 18–20"
+   "skript": "Kap. 3.2.4, S. 18–20",
+   "pdf": "data/zf/2027-01-08-1/t1.pdf"
   },
   {
    "id": "t2",
    "titel": "Eintorgrundschaltungen und Kennlinienaddition",
-   "skript": "Kap. 3.5, S. 27–34"
+   "skript": "Kap. 3.5, S. 27–34",
+   "pdf": "data/zf/2027-01-08-1/t2.pdf"
   },
   {
    "id": "t3",
    "titel": "Lineare Quellen",
-   "skript": "Kap. 3.6, S. 34–38"
+   "skript": "Kap. 3.6, S. 34–38",
+   "pdf": "data/zf/2027-01-08-1/t3.pdf"
   },
   {
    "id": "t4",
    "titel": "Dioden und stückweise lineare Widerstände",
-   "skript": "Kap. 3.4 und 3.7, S. 25–27 und 38–41"
+   "skript": "Kap. 3.4 und 3.7, S. 25–27 und 38–41",
+   "pdf": "data/zf/2027-01-08-1/t4.pdf"
   },
   {
    "id": "t5",
    "titel": "Duales Netzwerk",
-   "skript": "Kap. 8.1, S. 165–167"
+   "skript": "Kap. 8.1, S. 165–167",
+   "pdf": "data/zf/2027-01-08-1/t5.pdf"
   },
   {
    "id": "t6",
    "titel": "Zweipolersatzschaltungen",
-   "skript": "Kap. 8.3.2, S. 171–174"
+   "skript": "Kap. 8.3.2, S. 171–174",
+   "pdf": "data/zf/2027-01-08-1/t6.pdf"
   }
  ],
  "aufgaben": [
