@@ -10,23 +10,28 @@
  "themen": [
   {
    "id": "t1",
-   "titel": "Funktionsgrenzwerte"
+   "titel": "Funktionsgrenzwerte",
+   "pdf": "data/zf/2027-01-03-1/t1.pdf"
   },
   {
    "id": "t2",
-   "titel": "Stetigkeit und stetige Fortsetzung"
+   "titel": "Stetigkeit und stetige Fortsetzung",
+   "pdf": "data/zf/2027-01-03-1/t2.pdf"
   },
   {
    "id": "t3",
-   "titel": "Zwischenwertsatz"
+   "titel": "Zwischenwertsatz",
+   "pdf": "data/zf/2027-01-03-1/t3.pdf"
   },
   {
    "id": "t4",
-   "titel": "Reihen in ℂ und komplexe Exponentialfunktion"
+   "titel": "Reihen in ℂ und komplexe Exponentialfunktion",
+   "pdf": "data/zf/2027-01-03-1/t4.pdf"
   },
   {
    "id": "t5",
-   "titel": "Potenzreihen und Konvergenzradius"
+   "titel": "Potenzreihen und Konvergenzradius",
+   "pdf": "data/zf/2027-01-03-1/t5.pdf"
   }
  ],
  "aufgaben": [

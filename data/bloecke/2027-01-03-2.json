@@ -11,27 +11,32 @@
   {
    "id": "t1",
    "titel": "Matrizenrechnung",
-   "skript": "Kap. 9–13"
+   "skript": "Kap. 9–13",
+   "pdf": "data/zf/2027-01-03-2/t1.pdf"
   },
   {
    "id": "t2",
    "titel": "Inverse mit Gauß-Jordan",
-   "skript": "Kap. 9–13"
+   "skript": "Kap. 9–13",
+   "pdf": "data/zf/2027-01-03-2/t2.pdf"
   },
   {
    "id": "t3",
    "titel": "Unterraum prüfen",
-   "skript": "Kap. 9–13"
+   "skript": "Kap. 9–13",
+   "pdf": "data/zf/2027-01-03-2/t3.pdf"
   },
   {
    "id": "t4",
    "titel": "Kern, Zeilen- und Spaltenraum",
-   "skript": "Kap. 9–13"
+   "skript": "Kap. 9–13",
+   "pdf": "data/zf/2027-01-03-2/t4.pdf"
   },
   {
    "id": "t5",
    "titel": "Rangsatz",
-   "skript": "Kap. 9–13"
+   "skript": "Kap. 9–13",
+   "pdf": "data/zf/2027-01-03-2/t5.pdf"
   }
  ],
  "aufgaben": [
