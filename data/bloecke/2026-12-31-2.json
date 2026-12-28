@@ -17,7 +17,8 @@
      "seite": 16,
      "text": "Rezept 9.1 (S. 16)"
     }
-   ]
+   ],
+   "pdf": "data/zf/2026-12-31-2/t1.pdf"
   },
   {
    "id": "t2",
@@ -28,7 +29,8 @@
      "seite": 16,
      "text": "Rezepte 9.2–9.6 (S. 16–17)"
     }
-   ]
+   ],
+   "pdf": "data/zf/2026-12-31-2/t2.pdf"
   },
   {
    "id": "t3",
@@ -39,7 +41,8 @@
      "seite": 17,
      "text": "Rezept 9.7 (S. 17)"
     }
-   ]
+   ],
+   "pdf": "data/zf/2026-12-31-2/t3.pdf"
   },
   {
    "id": "t4",
@@ -50,7 +53,8 @@
      "seite": 19,
      "text": "Rezepte 10.1 und 10.2 (S. 19)"
     }
-   ]
+   ],
+   "pdf": "data/zf/2026-12-31-2/t4.pdf"
   }
  ],
  "aufgaben": [

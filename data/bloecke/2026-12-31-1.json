@@ -11,27 +11,32 @@
   {
    "id": "t1",
    "titel": "Modell und drei Bereiche",
-   "skript": "S. 94–98"
+   "skript": "S. 94–98",
+   "pdf": "data/zf/2026-12-31-1/t1.pdf"
   },
   {
    "id": "t2",
    "titel": "Nullormodell",
-   "skript": "S. 98–99"
+   "skript": "S. 98–99",
+   "pdf": "data/zf/2026-12-31-1/t2.pdf"
   },
   {
    "id": "t3",
    "titel": "Grundschaltungen",
-   "skript": "S. 99–105"
+   "skript": "S. 99–105",
+   "pdf": "data/zf/2026-12-31-1/t3.pdf"
   },
   {
    "id": "t4",
    "titel": "Stückweise lineare Widerstände",
-   "skript": "S. 105–108"
+   "skript": "S. 105–108",
+   "pdf": "data/zf/2026-12-31-1/t4.pdf"
   },
   {
    "id": "t5",
    "titel": "Lineare OpAmp-Schaltungen",
-   "skript": "S. 108–116"
+   "skript": "S. 108–116",
+   "pdf": "data/zf/2026-12-31-1/t5.pdf"
   }
  ],
  "aufgaben": [
