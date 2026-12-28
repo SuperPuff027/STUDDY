@@ -1,4 +1,4 @@
-# Programmieren: Funktionen, call by reference, scanf, Kap. 6 (31.12., Block 1)
+# Programmieren: Funktionen, call by reference, scanf, Kap. 6 (1.1., Block 1)
 # Zahlen mit gcc nachgerechnet. Andere Beispiele als in den Skript-Aufgaben 06.01–06.05.
 
 FOLIEN = [

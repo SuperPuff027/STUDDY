@@ -1,152 +1,159 @@
-# Analysis: Induktion, Supremum, komplexe Zahlen (28.12., Block 1)
-# Die Altklausuraufgaben dieses Blocks liegen nur im Altklausurenheft vor; die Abfragen nutzen eigene Zahlen.
+# Schaltungstheorie: Zweitore und Mehrtore (28.12., Block 1)
+# Schreibweise wie im Skriptum: Kettenmatrix mit -i2, ü als Übersetzungsverhältnis, R_d Gyrationswiderstand.
 
 FOLIEN = [
-    {'titel': 'Induktion ist eine Dominokette', 'teile': [
-        {'liste': ['**Anfang:** Die Aussage stimmt für $n = 1$.', '**Annahme:** Sie stimmt für ein festes $n$.', '**Schritt:** Daraus folgt sie für $n + 1$.']},
-        {'big': 'Im Schritt muss die Annahme sichtbar vorkommen.'},
+    {'titel': 'Ein Zweitor, vier Größen', 'teile': [
+        {'bild': 'schaltbilder/zweitor.svg', 'alt': 'Zweitor mit Tor 1 und Tor 2'},
+        {'text': 'An jedem Tor eine Spannung und ein Strom: $u_1, i_1, u_2, i_2$.'},
+        {'big': 'Zwei davon gibst du vor, die anderen zwei folgen daraus.'},
     ]},
-    {'titel': 'Ein Schritt zum Mitlesen', 'teile': [
-        {'formel': r'\sum_{k=1}^{n} (2k-1) = n^2'},
-        {'formel': r'\sum_{k=1}^{n+1} (2k-1) = \underbrace{n^2}_{\text{Annahme}} + (2n+1) = (n+1)^2'},
-        {'text': 'Summe für $n+1$ aufspalten: die ersten $n$ Glieder plus das neue. Dann die Annahme einsetzen.'},
+    {'titel': 'Welche Matrix wofür', 'teile': [
+        {'formel': r'\boldsymbol u = R\,\boldsymbol i \qquad \boldsymbol i = G\,\boldsymbol u'},
+        {'text': '$R$ gibt Spannungen aus Strömen, $G$ Ströme aus Spannungen. Existieren beide, ist $R = G^{-1}$.'},
+        {'formel': r'\begin{bmatrix}u_1\\ i_1\end{bmatrix} = A\begin{bmatrix}u_2\\ -i_2\end{bmatrix}'},
+        {'text': '$A$ verbindet Tor 1 mit Tor 2. Dazu die Hybridformen $H$ und $H\'$.'},
     ]},
-    {'titel': 'Supremum: die kleinste obere Schranke', 'teile': [
-        {'formel': r'M = \Big\{1 - \tfrac1n : n \in \mathbb N\Big\}'},
-        {'text': '$\\sup M = 1$, aber $1 \\notin M$. Also gibt es kein Maximum.'},
-        {'text': '$\\inf M = 0 = \\min M$, denn $n = 1$ liefert die $0$.'},
-        {'big': 'Liegt das Supremum in der Menge, ist es das Maximum.'},
+    {'titel': 'So misst du ein Element', 'teile': [
+        {'formel': r'g_{21} = \left.\frac{i_2}{u_1}\right|_{u_2 = 0}'},
+        {'text': 'Eine Größe anlegen, die andere steuernde Größe auf null setzen. Bei $G$ heißt null: Kurzschluss. Bei $R$ heißt null: Leerlauf.'},
+        {'formel': r'r_{12} = \left.\frac{u_1}{i_2}\right|_{i_1 = 0}'},
     ]},
-    {'titel': 'Komplexe Zahlen zwei Mal', 'teile': [
-        {'bild': 'schaltbilder/an-polardarstellung.svg', 'alt': 'Polardarstellung'},
-        {'formel': r'z = a + bi = r\,e^{i\varphi}, \quad r = \sqrt{a^2+b^2}'},
-        {'text': 'Addieren geht kartesisch, Multiplizieren und Potenzieren polar.'},
+    {'titel': 'Eigenschaften ablesen', 'teile': [
+        {'liste': ['**reziprok:** $R = R^{\\mathrm T}$, $G = G^{\\mathrm T}$ oder $\\det A = 1$',
+                   '**antireziprok:** $\\det A = -1$',
+                   '**verlustlos:** $R = -R^{\\mathrm T}$, also $\\boldsymbol u^{\\mathrm T}\\boldsymbol i = 0$',
+                   '**umkehrbar:** zusätzlich $r_{11} = r_{22}$']},
     ]},
-    {'titel': 'Rechnen', 'teile': [
-        {'formel': r'(2+i)(1-3i) = 2 - 6i + i - 3i^2 = 5 - 5i'},
-        {'formel': r'\frac{z}{w} = \frac{z\,\bar w}{|w|^2}'},
-        {'text': 'Beim Teilen mit dem konjugierten Nenner erweitern. Dann ist der Nenner reell.'},
+    {'titel': 'Die Spezialisten', 'teile': [
+        {'bild': 'schaltbilder/uebertrager.svg', 'alt': 'Idealer Übertrager'},
+        {'text': '**Übertrager:** $u_1 = ü\\,u_2$, $i_2 = -ü\\,i_1$. Macht aus $R$ am Ausgang $ü^2 R$ am Eingang.'},
+        {'text': '**Gyrator:** macht aus $R$ den dualen Widerstand $R_d^2 / R$.'},
+        {'text': '**Nullor:** $A = \\boldsymbol 0$. **NIK:** macht aus $R$ einen negativen Widerstand $-k^2 R$.'},
     ]},
-    {'titel': 'Potenzen und Wurzeln', 'teile': [
-        {'formel': r'\big(r e^{i\varphi}\big)^n = r^n e^{in\varphi}'},
-        {'formel': r'(1+i)^8 = (\sqrt2)^8\, e^{i\,2\pi} = 16'},
-        {'text': '$z^n = w$ hat für $w \\ne 0$ genau $n$ Lösungen. Sie liegen als regelmäßiges $n$-Eck auf einem Kreis.'},
-        {'formel': r'z_k = \sqrt[n]{|w|}\; e^{\,i\frac{\varphi + 2\pi k}{n}}, \quad k = 0, \ldots, n-1'},
+    {'titel': 'Zusammenschalten', 'teile': [
+        {'formel': r'\text{parallel: } G = G_1 + G_2'},
+        {'formel': r'\text{in Serie: } R = R_1 + R_2'},
+        {'formel': r'\text{in Kette: } A = A_1\,A_2'},
+        {'text': 'Addieren gilt nur, wenn an allen Teilzweitoren die Torbedingung erfüllt ist.'},
     ]},
-    {'typ': 'falle', 'titel': 'arctan kennt den Quadranten nicht', 'teile': [
-        {'formel': r'\arg(-1+i) = \tfrac{3\pi}{4}, \;\text{nicht}\; \arctan(-1) = -\tfrac{\pi}{4}'},
-        {'big': 'Erst die Zahl skizzieren, dann den Winkel ablesen.'},
-        {'text': 'Mit $\\varphi = \\pm\\arccos\\frac{a}{r}$ (Vorzeichen von $b$) bist du auf der sicheren Seite.'},
+    {'titel': 'Mehrtore: dieselben Ideen, größere Matrizen', 'teile': [
+        {'text': 'Ein $p$-Tor hat $2p$ Größen und einen Betriebsraum der Dimension $p$.'},
+        {'formel': r'\text{höchstens } \binom{2p}{p} \text{ explizite Formen}'},
+        {'text': 'Reziprok heißt weiter $R = R^{\\mathrm T}$, verlustlos $R = -R^{\\mathrm T}$.'},
+    ]},
+    {'typ': 'falle', 'titel': 'In der Kettenbeschreibung steht −i₂', 'teile': [
+        {'formel': r'\begin{bmatrix}u_1\\ i_1\end{bmatrix} = A\begin{bmatrix}u_2\\ \boldsymbol{-}\,i_2\end{bmatrix}'},
+        {'big': 'Wer das Minus vergisst, verliert die Aufgabe.'},
+        {'text': 'Es sorgt dafür, dass bei der Kettenschaltung einfach $A_1 A_2$ herauskommt.'},
     ]},
 ]
 
 THEMEN_EXTRA = {
     't1': {
-        'zusammenfassung': '''Drei Teile, sauber getrennt:
+        'zusammenfassung': '''Ein Zweitor hat vier Größen $u_1, i_1, u_2, i_2$. Ein streng lineares Zweitor legt zwei davon durch die anderen zwei fest. Es gibt sechs explizite Formen:
 
-- **Induktionsanfang:** Aussage für das kleinste $n$ nachrechnen
-- **Induktionsannahme:** Aussage gilt für ein festes $n$
-- **Induktionsschritt:** linke Seite für $n + 1$ hinschreiben, auf den Fall $n$ zurückführen, Annahme einsetzen, bis die rechte Seite für $n + 1$ dasteht
+- $\\boldsymbol u = R\\,\\boldsymbol i$ (stromgesteuert), $\\boldsymbol i = G\\,\\boldsymbol u$ (spannungsgesteuert)
+- Hybrid: $[u_1, i_2]^{\\mathrm T} = H\\,[i_1, u_2]^{\\mathrm T}$, invers hybrid mit $H'$
+- Kette: $[u_1, i_1]^{\\mathrm T} = A\\,[u_2, -i_2]^{\\mathrm T}$, invers mit $A'$
 
-Beispiel: $\\sum_{k=1}^{n}(2k-1) = n^2$. Schritt: $\\sum_{k=1}^{n+1}(2k-1) = n^2 + (2n+1) = (n+1)^2$.
+**Messvorschrift:** Ein Element ist ein Quotient zweier Größen, während die andere unabhängige Größe null ist.
 
-**Teilbarkeit:** $A(n+1) = c \\cdot A(n) + \\text{Rest}$, und der Rest ist durch $m$ teilbar.
+$$g_{21} = \\left.\\frac{i_2}{u_1}\\right|_{u_2=0} \\qquad r_{11} = \\left.\\frac{u_1}{i_1}\\right|_{i_2=0}$$
 
-**Zweistufige Rekursion:** zwei Anfangswerte prüfen, Annahme für $n-1$ und $n$.
-
-Der Schritt muss für jedes $n$ ab dem Anfang funktionieren, auch für das kleinste.''',
-        'karten': [('analysis-1', 'Vollständige Induktion'), ('analysis-1', 'Teilbarkeit per Induktion'), ('analysis-1', 'Induktion bei zweistufiger Rekursion'), ('analysis-1', 'Typischer Induktionsfehler')],
+Spannung null heißt Kurzschluss, Strom null heißt Leerlauf. Existieren $R$ und $G$, gilt $R = G^{-1}$.''',
+        'bilder': ['schaltbilder/zweitor.svg'],
+        'karten': [('schaltungstheorie', 'Leitwertsmatrix $G$'), ('schaltungstheorie', 'Widerstandsmatrix $R$'), ('schaltungstheorie', 'Kettenmatrix $A$'), ('schaltungstheorie', 'Hybridmatrix $H$'), ('schaltungstheorie', 'Bedeutung von $r_{11}$, $r_{22}$')],
     },
     't2': {
-        'zusammenfassung': '''- **Obere Schranke:** $s \\ge x$ für alle $x \\in M$
-- **Supremum** $\\sup M$: die kleinste obere Schranke. Jede nichtleere, nach oben beschränkte Menge in $\\mathbb R$ hat eines.
-- **Maximum:** $\\max M = \\sup M$, falls $\\sup M \\in M$
-- Infimum und Minimum entsprechend nach unten
+        'zusammenfassung': '''- **Reziprok** (Übertragungssymmetrie): $R = R^{\\mathrm T}$, $G = G^{\\mathrm T}$, bei $H$: $h_{12} = -h_{21}$, bei $A$: $\\det A = 1$
+- **Antireziprok:** $R = -R^{\\mathrm T}$ bis auf die Diagonale, $\\det A = -1$ (Gyrator, NIK)
+- **Verlustlos:** $p_1 + p_2 = \\boldsymbol u^{\\mathrm T}\\boldsymbol i = 0$ in jedem Betriebspunkt, streng linear $R = -R^{\\mathrm T}$
+- **Passiv:** $\\boldsymbol u^{\\mathrm T}\\boldsymbol i \\ge 0$. Nur die Summe zählt, ein einzelnes Tor darf Leistung abgeben.
+- **Umkehrbar (symmetrisch):** Tortausch ändert nichts, also $g_{11} = g_{22}$ und $g_{12} = g_{21}$
 
-**Vorgehen:**
-1. Kandidaten raten (Intervallgrenzen, Grenzwerte, erste Glieder)
-2. zeigen, dass er eine Schranke ist
-3. zeigen, dass es keine bessere gibt, oft per Widerspruch
-4. prüfen, ob er in $M$ liegt
-
-Beispiel: $M = (0, 1]$ hat $\\max M = 1$ und $\\inf M = 0$, aber kein Minimum.''',
-        'karten': [('analysis-1', 'Supremum und Maximum'), ('analysis-1', 'Infimum und Minimum'), ('analysis-1', 'Beschränkte Menge')],
+Beispiel: $A = \\begin{bmatrix}2 & 3\\,\\Omega\\\\ 1\\,\\text{S} & 2\\end{bmatrix}$ hat $\\det A = 4 - 3 = 1$, ist also reziprok.''',
+        'karten': [('schaltungstheorie', 'Reziprozität (Übertragungssymmetrie)'), ('schaltungstheorie', 'Antireziprok'), ('schaltungstheorie', 'Verlustloses Zweitor'), ('schaltungstheorie', 'Passives Zweitor'), ('schaltungstheorie', 'Umkehrbares (symmetrisches) Zweitor')],
     },
     't3': {
-        'zusammenfassung': '''Für $z = a + bi$:
+        'zusammenfassung': '''Einordnung über die Kettenmatrix $A$: alle vier Elemente null → Nullor, drei null → gesteuerte Quelle, Hauptdiagonale null → Inverter (Gyrator), Nebendiagonale null → Konverter (Übertrager, NIK).
 
-- $\\operatorname{Re} z = a$, $\\operatorname{Im} z = b$ (ohne $i$), $\\bar z = a - bi$
-- $|z| = \\sqrt{a^2 + b^2}$, $z\\bar z = |z|^2$
-- Teilen: $\\frac{z}{w} = \\frac{z\\bar w}{|w|^2}$
-- Beträge: $|zw| = |z|\\,|w|$, $\\left|\\frac zw\\right| = \\frac{|z|}{|w|}$
-
-**Polar:** $z = r e^{i\\varphi}$ mit $r = |z|$ und $\\varphi \\in (-\\pi, \\pi]$:
-
-$$\\varphi = \\arccos\\frac{a}{r} \\text{ für } b \\ge 0, \\qquad \\varphi = -\\arccos\\frac{a}{r} \\text{ für } b < 0$$
-
-Zurück: $a = r\\cos\\varphi$, $b = r\\sin\\varphi$. Beispiel: $2e^{i\\pi/3} = 1 + \\sqrt3\\, i$.''',
-        'bilder': ['schaltbilder/an-polardarstellung.svg'],
-        'karten': [('analysis-1', 'Realteil, Imaginärteil, Konjugation, Betrag'), ('analysis-1', 'Division komplexer Zahlen'), ('analysis-1', 'Polardarstellung'), ('analysis-1', 'Betrag eines Quotienten')],
+- **Gesteuerte Quellen:** VCVS $u_2 = \\mu u_1$, VCCS $i_2 = g u_1$ (Eingang Leerlauf), CCVS $u_2 = r i_1$, CCCS $i_2 = \\beta i_1$ (Eingang Kurzschluss)
+- **Nullor:** Nullator am Eingang ($u_1 = i_1 = 0$), Norator am Ausgang
+- **Idealer Übertrager:** $u_1 = ü\\,u_2$, $i_2 = -ü\\,i_1$. Abschluss $R$ wirkt am Eingang als $ü^2 R$.
+- **Gyrator:** $R = \\begin{bmatrix}0 & -R_d\\\\ R_d & 0\\end{bmatrix}$. Abschluss $R$ wirkt als $R_d^2 / R$.
+- **NIK:** Abschluss $R$ wirkt als $-k^2 R$''',
+        'bilder': ['schaltbilder/gesteuerte-quellen.svg', 'schaltbilder/gyrator.svg'],
+        'karten': [('schaltungstheorie', 'Klassifikation spezieller Zweitore'), ('schaltungstheorie', 'Idealer Übertrager'), ('schaltungstheorie', 'Gyrator'), ('schaltungstheorie', 'Negativ-Immittanz-Konverter (NIK)'), ('schaltungstheorie', 'CCVS')],
     },
     't4': {
-        'zusammenfassung': '''**Multiplizieren:** Beträge multiplizieren, Winkel addieren.
+        'zusammenfassung': '''- **Parallel–parallel:** Spannungen gleich, Ströme addieren sich → $G = G_1 + G_2$
+- **Serie–Serie:** Ströme gleich, Spannungen addieren sich → $R = R_1 + R_2$
+- **Serie–parallel** (Eingänge Serie, Ausgänge parallel) → $H = H_1 + H_2$
+- **Parallel–Serie** → $H' = H'_1 + H'_2$
+- **Kette:** Ausgang von 1 an Eingang von 2 → $A = A_1 A_2$, Reihenfolge zählt
 
-**Potenz (Moivre):**
-$$\\big(r e^{i\\varphi}\\big)^n = r^n e^{in\\varphi}$$
-Beispiel: $(1-i)^6 = (\\sqrt2)^6 e^{-i\\,6\\pi/4} = 8\\,e^{-i\\,3\\pi/2} = 8i$.
+Die Additionsregeln gelten nur, wenn die Torbedingungen an allen Teilzweitoren erfüllt sind. Ein idealer 1:1-Übertrager erzwingt sie. In der Kette sind sie automatisch erfüllt.''',
+        'bilder': ['schaltbilder/kettenschaltung.svg'],
+        'karten': [('schaltungstheorie', 'Parallelschaltung von Zweitoren'), ('schaltungstheorie', 'Serienschaltung von Zweitoren'), ('schaltungstheorie', 'Hybride Zweitorschaltungen'), ('schaltungstheorie', 'Kettenschaltung'), ('schaltungstheorie', 'Torbedingung bei Zweitorschaltungen')],
+    },
+    't5': {
+        'zusammenfassung': '''Ein $p$-Tor hat den Torspannungsvektor $\\boldsymbol u$ und den Torstromvektor $\\boldsymbol i$, beide in $\\mathbb R^p$. Der Betriebsraum hat die Dimension $p$.
 
-**Wurzeln:** $z^n = w = |w|\\,e^{i\\varphi}$ hat die $n$ Lösungen
-$$z_k = \\sqrt[n]{|w|}\\; e^{\\,i\\frac{\\varphi + 2\\pi k}{n}}, \\quad k = 0, \\ldots, n-1$$
-Sie bilden ein regelmäßiges $n$-Eck. Für $n \\ge 2$ ist ihre Summe 0.
-
-Einheitswurzeln für $n = 4$: $1, i, -1, -i$.''',
-        'karten': [('analysis-1', 'Multiplikation in Polardarstellung'), ('analysis-1', 'Potenz einer komplexen Zahl'), ('analysis-1', 'Einheitswurzeln'), ('analysis-1', 'Quadratische Gleichung')],
+- höchstens $\\binom{2p}{p}$ explizite Formen, beim Dreitor also 20
+- $\\boldsymbol i = G\\boldsymbol u$, $\\boldsymbol u = R\\boldsymbol i$, Hybridform mit Torgruppen $a$ und $b$
+- Kettenform nur bei gerader Torzahl $2m$, Kette wieder $A = A_1 A_2$
+- reziprok: $R = R^{\\mathrm T}$; verlustlos: $R = -R^{\\mathrm T}$; passiv: $R + R^{\\mathrm T}$ positiv semidefinit
+- Beispiele: Mehrwicklungsübertrager, Zirkulator (verlustlos, nicht reziprok), Multiplizierer und Dividierer (nichtlinear)''',
+        'bilder': ['schaltbilder/zirkulator.svg'],
+        'karten': [('schaltungstheorie', 'Anzahl expliziter Beschreibungsformen eines p-Tors'), ('schaltungstheorie', 'Reziprokes p-Tor'), ('schaltungstheorie', 'Verlustloses p-Tor'), ('schaltungstheorie', 'Zirkulator')],
     },
 }
 
 FRAGEN = [
-    {'id': 'f1', 'thema': 't1', 'typ': 'reihenfolge', 'frage': 'Bring die Teile eines Induktionsbeweises in die richtige Reihenfolge.',
-     'schritte': ['Aussage für $n = 1$ nachrechnen', 'Annehmen, dass die Aussage für ein festes $n$ gilt', 'Linke Seite für $n + 1$ hinschreiben und auf den Fall $n$ zurückführen', 'Annahme einsetzen und zur rechten Seite für $n + 1$ umformen'],
-     'erklaerung': 'Anfang, Annahme, Schritt. Im Schritt wird die Annahme benutzt, sonst ist es kein Induktionsbeweis.'},
-    {'id': 'f2', 'thema': 't1', 'typ': 'auswahl', 'frage': 'Du zeigst $\\sum_{k=1}^{n}(2k-1) = n^2$. Was kommt im Schritt $n \\to n+1$ zur Summe dazu?',
-     'optionen': ['$2n + 1$', '$2n - 1$', '$2n + 3$', '$n + 1$'], 'richtig': 0,
-     'erklaerung': 'Das neue Glied ist $2(n+1) - 1 = 2n + 1$. Mit der Annahme: $n^2 + 2n + 1 = (n+1)^2$.'},
-    {'id': 'f3', 'thema': 't1', 'typ': 'zahl', 'frage': 'Wie groß ist $\\sum_{k=1}^{7}(2k-1)$?', 'richtig': 49, 'toleranz': 0,
-     'erklaerung': '$1 + 3 + 5 + 7 + 9 + 11 + 13 = 49 = 7^2$.'},
-    {'id': 'f4', 'thema': 't1', 'typ': 'wahrfalsch', 'frage': 'Beim „Alle Tiere sind Elefanten“-Beweis versagt der Induktionsschritt von $n = 1$ auf $n = 2$.', 'richtig': True,
-     'erklaerung': 'Bei zwei Tieren überlappen „die ersten $n$“ und „die letzten $n$“ nicht. Der Schritt muss auch für das kleinste $n$ funktionieren.'},
-    {'id': 'f5', 'thema': 't2', 'typ': 'auswahl', 'frage': 'Was gilt für $M = \\{1 - \\frac1n : n \\in \\mathbb N\\}$?',
-     'optionen': ['$\\sup M = 1$, kein Maximum', '$\\max M = 1$', '$\\sup M = 1$ und $\\inf M$ existiert nicht', '$M$ ist nach oben unbeschränkt'], 'richtig': 0,
-     'erklaerung': 'Alle Glieder sind kleiner als 1 und kommen 1 beliebig nahe. Also $\\sup M = 1 \\notin M$. Das Infimum ist $0 = \\min M$ (bei $n = 1$).'},
-    {'id': 'f6', 'thema': 't2', 'typ': 'auswahl', 'frage': 'Welche Aussage stimmt für $M = (0, 1]$?',
-     'optionen': ['$\\max M = 1$, $\\inf M = 0$, kein Minimum', '$\\max M = 1$, $\\min M = 0$', 'kein Maximum, $\\inf M = 0$', '$\\sup M = 1$, kein Maximum'], 'richtig': 0,
-     'erklaerung': '$1$ gehört zu $M$, ist also Maximum. $0$ ist die größte untere Schranke, gehört aber nicht dazu.'},
-    {'id': 'f7', 'thema': 't2', 'typ': 'wahrfalsch', 'frage': 'Jede nichtleere, nach oben beschränkte Teilmenge von $\\mathbb R$ hat ein Supremum in $\\mathbb R$.', 'richtig': True,
-     'erklaerung': 'Das ist die Vollständigkeit von $\\mathbb R$. In $\\mathbb Q$ gilt das nicht: $\\{x \\in \\mathbb Q : x^2 < 2\\}$ hat dort kein Supremum.'},
-    {'id': 'f8', 'thema': 't2', 'typ': 'wahrfalsch', 'frage': 'Jede nach oben beschränkte Menge hat ein Maximum.', 'richtig': False,
-     'erklaerung': 'Nur das Supremum existiert immer. Ein Maximum gibt es nur, wenn es in der Menge liegt, siehe $(0, 1)$.'},
-    {'id': 'f9', 'thema': 't3', 'typ': 'auswahl', 'frage': 'Wie viel ist $(2+i)(1-3i)$?',
-     'optionen': ['$5 - 5i$', '$-1 - 5i$', '$2 - 3i$', '$5 + 5i$'], 'richtig': 0,
-     'erklaerung': '$2 - 6i + i - 3i^2 = 2 - 5i + 3 = 5 - 5i$, denn $i^2 = -1$.'},
-    {'id': 'f10', 'thema': 't3', 'typ': 'zahl', 'frage': 'Wie groß ist $|-5 + 12i|$?', 'richtig': 13, 'toleranz': 0,
-     'erklaerung': '$\\sqrt{25 + 144} = \\sqrt{169} = 13$.'},
-    {'id': 'f11', 'thema': 't3', 'typ': 'zahl', 'frage': 'Wie groß ist $\\operatorname{Im}\\dfrac{2+3i}{1-i}$?', 'richtig': 2.5, 'toleranz': 0.001,
-     'erklaerung': 'Mit $1 + i$ erweitern: $\\frac{(2+3i)(1+i)}{2} = \\frac{2 + 2i + 3i - 3}{2} = \\frac{-1 + 5i}{2}$. Imaginärteil $2{,}5$, ohne $i$.'},
-    {'id': 'f12', 'thema': 't3', 'typ': 'auswahl', 'frage': 'Welches Argument in $(-\\pi, \\pi]$ hat $z = -1 + i$?',
-     'optionen': ['$\\frac{3\\pi}{4}$', '$-\\frac{\\pi}{4}$', '$\\frac{\\pi}{4}$', '$-\\frac{3\\pi}{4}$'], 'richtig': 0,
-     'erklaerung': '$z$ liegt im zweiten Quadranten. $\\arctan(-1) = -\\frac\\pi4$ wäre der falsche Quadrant. Mit $\\arccos\\frac{-1}{\\sqrt2} = \\frac{3\\pi}{4}$ und $b > 0$ passt es.'},
-    {'id': 'f13', 'thema': 't3', 'typ': 'zahl', 'frage': 'Schreib $2e^{i\\pi/3}$ kartesisch. Wie groß ist der Imaginärteil? (auf 2 Nachkommastellen)', 'richtig': 1.732, 'toleranz': 0.01,
-     'erklaerung': '$2\\cos\\frac\\pi3 + 2i\\sin\\frac\\pi3 = 1 + \\sqrt3\\, i$. $\\sqrt3 \\approx 1{,}73$.'},
-    {'id': 'f14', 'thema': 't4', 'typ': 'zahl', 'frage': 'Wie viel ist $(1+i)^8$?', 'richtig': 16, 'toleranz': 0,
-     'erklaerung': '$1 + i = \\sqrt2\\, e^{i\\pi/4}$. Also $(\\sqrt2)^8 e^{i\\,2\\pi} = 16 \\cdot 1 = 16$.'},
-    {'id': 'f15', 'thema': 't4', 'typ': 'zahl', 'frage': 'Wie groß ist $\\operatorname{Im}\\big((1-i)^6\\big)$?', 'richtig': 8, 'toleranz': 0,
-     'erklaerung': '$1 - i = \\sqrt2\\, e^{-i\\pi/4}$. $(\\sqrt2)^6 = 8$, Winkel $-\\frac{6\\pi}{4} = -\\frac{3\\pi}{2}$, das entspricht $\\frac\\pi2$. Ergebnis $8i$.'},
-    {'id': 'f16', 'thema': 't4', 'typ': 'zahl', 'frage': 'Wie viele verschiedene Lösungen hat $z^5 = 1 + i$ in $\\mathbb C$?', 'richtig': 5, 'toleranz': 0,
-     'erklaerung': '$z^n = w$ mit $w \\ne 0$ hat genau $n$ Lösungen. Sie liegen als regelmäßiges Fünfeck auf dem Kreis mit Radius $\\sqrt[10]{2}$.'},
-    {'id': 'f17', 'thema': 't4', 'typ': 'auswahl', 'frage': 'Was ist die Summe aller Lösungen von $z^3 = 8$?',
-     'optionen': ['$0$', '$2$', '$6$', '$8$'], 'richtig': 0,
-     'erklaerung': 'Die Lösungen $2,\\; 2e^{2\\pi i/3},\\; 2e^{4\\pi i/3}$ bilden ein gleichseitiges Dreieck um den Ursprung. Ihre Summe ist 0.'},
-    {'id': 'f18', 'thema': 't4', 'typ': 'auswahl', 'frage': 'Was passiert beim Multiplizieren zweier komplexer Zahlen in Polardarstellung?',
-     'optionen': ['Beträge multiplizieren, Winkel addieren', 'Beträge addieren, Winkel multiplizieren', 'Beträge und Winkel multiplizieren', 'Beträge multiplizieren, Winkel bleiben gleich'], 'richtig': 0,
-     'erklaerung': '$r e^{i\\varphi} \\cdot s e^{i\\psi} = rs\\, e^{i(\\varphi + \\psi)}$. Deshalb sind Potenzen polar so einfach.'},
+    {'id': 'f1', 'thema': 't2', 'typ': 'auswahl', 'frage': 'Ein Zweitor hat $A = \\begin{bmatrix}2 & 3\\,\\Omega\\\\ 1\\,\\text{S} & 2\\end{bmatrix}$. Ist es reziprok?',
+     'optionen': ['Ja, denn $\\det A = 1$', 'Nein, denn $a_{12} \\ne a_{21}$', 'Nein, denn $\\det A = 4$', 'Ja, denn $A$ ist symmetrisch'], 'richtig': 0,
+     'erklaerung': '$\\det A = 2 \\cdot 2 - 3\\,\\Omega \\cdot 1\\,\\text{S} = 1$. Bei der Kettenmatrix heißt reziprok $\\det A = 1$, nicht $A = A^{\\mathrm T}$.'},
+    {'id': 'f2', 'thema': 't4', 'typ': 'auswahl', 'frage': 'Zwei Zweitore in Kette, erst $A_1$, dann $A_2$. Wie lautet die Gesamt-Kettenmatrix?',
+     'optionen': ['$A_1 A_2$', '$A_2 A_1$', '$A_1 + A_2$', '$(A_1^{-1} + A_2^{-1})^{-1}$'], 'richtig': 0,
+     'erklaerung': 'Die Reihenfolge zählt: Matrizen vertauschen im Allgemeinen nicht. Das erste Zweitor steht links.'},
+    {'id': 'f3', 'thema': 't1', 'typ': 'zahl', 'frage': '$G = \\begin{bmatrix}2 & 1\\\\ 1 & 1\\end{bmatrix}\\text{S}$. Wie groß ist $r_{22}$?', 'richtig': 2, 'toleranz': 0.01, 'einheit': '$\\Omega$',
+     'erklaerung': '$R = G^{-1}$. Mit $\\det G = 2 - 1 = 1\\,\\text{S}^2$ ist $R = \\begin{bmatrix}1 & -1\\\\ -1 & 2\\end{bmatrix}\\Omega$, also $r_{22} = 2\\,\\Omega$.'},
+    {'id': 'f4', 'thema': 't3', 'typ': 'zahl', 'frage': 'Idealer Übertrager mit $ü = 2$, am Ausgang $3\\,\\Omega$. Wie groß ist der Eingangswiderstand?', 'richtig': 12, 'toleranz': 0.01, 'einheit': '$\\Omega$',
+     'erklaerung': '$R_{\\text{ein}} = ü^2 R = 4 \\cdot 3\\,\\Omega = 12\\,\\Omega$.'},
+    {'id': 'f5', 'thema': 't3', 'typ': 'zahl', 'frage': 'Gyrator mit $R_d = 2\\,\\Omega$, am Ausgang $4\\,\\Omega$. Wie groß ist der Eingangswiderstand?', 'richtig': 1, 'toleranz': 0.01, 'einheit': '$\\Omega$',
+     'erklaerung': '$R_{\\text{ein}} = R_d^2 / R = 4\\,\\Omega^2 / 4\\,\\Omega = 1\\,\\Omega$. Der Gyrator wandelt in den dualen Widerstand.'},
+    {'id': 'f6', 'thema': 't1', 'typ': 'auswahl', 'frage': 'Unter welcher Bedingung misst man $g_{21}$?',
+     'optionen': ['$u_2 = 0$, Tor 2 kurzgeschlossen', '$i_2 = 0$, Tor 2 im Leerlauf', '$u_1 = 0$, Tor 1 kurzgeschlossen', '$i_1 = 0$, Tor 1 im Leerlauf'], 'richtig': 0,
+     'erklaerung': '$G$ ist spannungsgesteuert: $g_{21} = i_2 / u_1$, und die zweite steuernde Größe $u_2$ muss null sein.'},
+    {'id': 'f7', 'thema': 't1', 'typ': 'auswahl', 'frage': 'Welche Beschreibung hat $i_1$ und $u_2$ als unabhängige Größen?',
+     'optionen': ['Hybridmatrix $H$', 'Inverse Hybridmatrix $H\'$', 'Kettenmatrix $A$', 'Widerstandsmatrix $R$'], 'richtig': 0,
+     'erklaerung': '$[u_1, i_2]^{\\mathrm T} = H\\,[i_1, u_2]^{\\mathrm T}$: Strom an Tor 1 und Spannung an Tor 2 steuern. $H\'$ ist genau umgekehrt.'},
+    {'id': 'f8', 'thema': 't2', 'typ': 'wahrfalsch', 'frage': 'Ein Zweitor mit $R = \\begin{bmatrix}0 & -5\\\\ 5 & 0\\end{bmatrix}\\Omega$ ist verlustlos.', 'richtig': True,
+     'erklaerung': 'Es gilt $R = -R^{\\mathrm T}$, also $\\boldsymbol u^{\\mathrm T}\\boldsymbol i = \\boldsymbol i^{\\mathrm T} R\\,\\boldsymbol i = 0$. Das ist ein Gyrator mit $R_d = 5\\,\\Omega$.'},
+    {'id': 'f9', 'thema': 't2', 'typ': 'wahrfalsch', 'frage': 'Ein passives Zweitor nimmt an jedem Tor einzeln Leistung auf.', 'richtig': False,
+     'erklaerung': 'Passiv heißt nur $u_1 i_1 + u_2 i_2 \\ge 0$. Ein Tor darf Leistung abgeben, etwa beim Spannungsteiler, solange die Summe nicht negativ wird.'},
+    {'id': 'f10', 'thema': 't2', 'typ': 'auswahl', 'frage': '$R = \\begin{bmatrix}4 & 1\\\\ 1 & 4\\end{bmatrix}\\Omega$. Welche Eigenschaften hat das Zweitor?',
+     'optionen': ['reziprok und umkehrbar', 'reziprok, aber nicht umkehrbar', 'verlustlos', 'antireziprok'], 'richtig': 0,
+     'erklaerung': '$R = R^{\\mathrm T}$ heißt reziprok. Mit $r_{11} = r_{22}$ ändert auch ein Tortausch nichts, also umkehrbar. Verlustlos wäre $R = -R^{\\mathrm T}$.'},
+    {'id': 'f11', 'thema': 't3', 'typ': 'auswahl', 'frage': 'Welche Kettenmatrix hat der Nullor?',
+     'optionen': ['$A = \\boldsymbol 0$', 'Hauptdiagonale null', 'Nebendiagonale null', 'genau drei Elemente null'], 'richtig': 0,
+     'erklaerung': 'Alle vier Elemente null ergibt den Nullor. Drei Nullen: gesteuerte Quelle. Hauptdiagonale null: Gyrator. Nebendiagonale null: Übertrager oder NIK.'},
+    {'id': 'f12', 'thema': 't3', 'typ': 'auswahl', 'frage': 'Eingang kurzgeschlossen, Ausgangsspannung proportional zum Eingangsstrom. Welche Quelle ist das?',
+     'optionen': ['CCVS', 'VCVS', 'CCCS', 'VCCS'], 'richtig': 0,
+     'erklaerung': 'Stromgesteuert (Eingang Kurzschluss, $u_1 = 0$) und Spannung am Ausgang: $u_2 = r\\,i_1$, die Current Controlled Voltage Source.'},
+    {'id': 'f13', 'thema': 't4', 'typ': 'auswahl', 'frage': 'Eingänge in Serie, Ausgänge parallel. Welche Matrizen addierst du?',
+     'optionen': ['$H$', '$H\'$', '$R$', '$G$'], 'richtig': 0,
+     'erklaerung': 'In Serie addieren sich die Spannungen bei gleichem Strom ($u_1$ aus $i_1$), parallel die Ströme bei gleicher Spannung ($i_2$ aus $u_2$). Das ist genau die Hybridform $H$.'},
+    {'id': 'f14', 'thema': 't4', 'typ': 'zahl', 'frage': 'Parallelschaltung von $G_1 = \\begin{bmatrix}1 & -1\\\\ -1 & 2\\end{bmatrix}\\text{S}$ und $G_2 = \\begin{bmatrix}2 & 1\\\\ 1 & 1\\end{bmatrix}\\text{S}$, Torbedingungen erfüllt. Wie groß ist $r_{11}$ der Gesamtschaltung?', 'richtig': 1 / 3, 'toleranz': 0.005, 'einheit': '$\\Omega$',
+     'erklaerung': '$G = G_1 + G_2 = \\begin{bmatrix}3 & 0\\\\ 0 & 3\\end{bmatrix}\\text{S}$, also $R = G^{-1} = \\begin{bmatrix}1/3 & 0\\\\ 0 & 1/3\\end{bmatrix}\\Omega$ und $r_{11} = 1/3\\,\\Omega \\approx 0{,}333\\,\\Omega$.'},
+    {'id': 'f15', 'thema': 't5', 'typ': 'zahl', 'frage': 'Wie viele explizite Beschreibungsformen hat ein Dreitor höchstens?', 'richtig': 20, 'toleranz': 0,
+     'erklaerung': 'Man wählt $p = 3$ der $2p = 6$ Torgrößen als unabhängige: $\\binom{6}{3} = 20$. Nicht jede davon muss existieren.'},
+    {'id': 'f16', 'thema': 't5', 'typ': 'auswahl', 'frage': 'Ein streng lineares Dreitor hat eine Widerstandsmatrix mit $R = R^{\\mathrm T}$. Was folgt daraus?',
+     'optionen': ['Es ist reziprok', 'Es ist verlustlos', 'Es ist ein Zirkulator', 'Es ist antireziprok'], 'richtig': 0,
+     'erklaerung': 'Symmetrisches $R$ heißt reziprok, wie beim Zweitor. Verlustlos wäre $R = -R^{\\mathrm T}$, und der Zirkulator ist gerade nicht reziprok.'},
+    {'id': 'f17', 'thema': 't3', 'typ': 'reihenfolge', 'frage': 'Bring die Schritte in die richtige Reihenfolge: Eingangswiderstand eines Gyrators, der mit $R$ abgeschlossen ist.',
+     'schritte': ['Gyratorgleichungen aufschreiben: $u_1 = -R_d i_2$, $u_2 = R_d i_1$', 'Abschluss einsetzen: $u_2 = -R\\,i_2$', '$i_2$ durch $i_1$ ausdrücken: $i_2 = -\\frac{R_d}{R} i_1$', 'In $u_1$ einsetzen: $u_1 = \\frac{R_d^2}{R} i_1$'],
+     'erklaerung': 'Erst die Zweitorgleichungen, dann die Beschaltung, dann die Unbekannte eliminieren. So kommt $R_{\\text{ein}} = R_d^2/R$ heraus. Das Minus beim Abschluss kommt vom Zählpfeil: $i_2$ fließt ins Zweitor hinein.'},
+    {'id': 'f18', 'thema': 't2', 'typ': 'wahrfalsch', 'frage': '$\\det A = -1$ bedeutet, dass das Zweitor reziprok ist.', 'richtig': False,
+     'erklaerung': '$\\det A = -1$ heißt antireziprok, wie bei Gyrator und NIK. Reziprok ist $\\det A = +1$.'},
 ]

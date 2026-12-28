@@ -1,4 +1,4 @@
-# Programmieren: Typumwandlung, Zeiger, const, Kap. 5.7–5.9 (31.12., Block 2)
+# Programmieren: Typumwandlung, Zeiger, const, Kap. 5.7–5.9 (1.1., Block 2)
 # Zahlen mit gcc auf 64-Bit-Linux nachgerechnet. Andere Werte als in den Skript-Aufgaben 05.07–05.09.
 
 FOLIEN = [

@@ -99,7 +99,7 @@ block('2026-12-25', 1, 'schaltungstheorie', 'Altklausur Schaltungstheorie WS 19/
       ])
 
 # ---------------------------------------------------------------- Schaltungstheorie
-block('2026-12-27', 1, 'schaltungstheorie', 'Zweitore und Mehrtore',
+block('2026-12-28', 1, 'schaltungstheorie', 'Zweitore und Mehrtore',
       'Du beschreibst Schaltungen mit zwei oder mehr Toren durch Matrizen und liest daraus ihre Eigenschaften ab.', [
           th('t1', 'Beschreibungsformen und Messvorschrift', 'S. 53–64', 'Zu jeder Beschreibungsform sagen, welche Größen sie aus welchen berechnet, und ein Matrixelement per Messvorschrift bestimmen.'),
           th('t2', 'Eigenschaften: verlustlos, reziprok, umkehrbar', 'S. 69–77', 'Reziprozität, Symmetrie und Verlustlosigkeit an der Matrix ablesen.'),
@@ -113,7 +113,7 @@ block('2026-12-27', 1, 'schaltungstheorie', 'Zweitore und Mehrtore',
       ], zfLinks=[zl('st', 17, 'Lange Zusammenfassung S. 17–27'), zl('st', 34, 'Lange Zusammenfassung S. 34–37')],
       karten='Lernset Schaltungstheorie, Kapitel „4 Resistive Zweitore“ und „6 Resistive Mehrtore“', ablauf=ABLAUF)
 
-block('2026-12-28', 2, 'schaltungstheorie', 'Linearisierung und Kleinsignal',
+block('2026-12-29', 2, 'schaltungstheorie', 'Linearisierung und Kleinsignal',
       'Du findest den Arbeitspunkt einer nichtlinearen Schaltung und ersetzt sie dort durch eine lineare.', [
           th('t1', 'Arbeitspunkt', 'S. 41–43', 'Den Arbeitspunkt grafisch als Schnittpunkt zweier Kennlinien und rechnerisch bestimmen.'),
           th('t2', 'Großsignalanalyse', 'S. 43–46', 'Mit stückweise linearen Kennlinien Bereiche durchprobieren und den gültigen finden.'),
@@ -127,7 +127,7 @@ block('2026-12-28', 2, 'schaltungstheorie', 'Linearisierung und Kleinsignal',
       ], zfLinks=[zl('st', 14, 'Lange Zusammenfassung S. 14–16'), zl('st', 20, 'Lange Zusammenfassung S. 20'), zl('st', 57, 'Rezept S. 57')],
       karten='Lernset Schaltungstheorie, Kapitel „3 Resistive Eintore“ und „4 Resistive Zweitore“', ablauf=ABLAUF)
 
-block('2026-12-30', 1, 'schaltungstheorie', 'Operationsverstärker',
+block('2026-12-31', 1, 'schaltungstheorie', 'Operationsverstärker',
       'Du analysierst OpAmp-Schaltungen im linearen Bereich und in beiden Sättigungen.', [
           th('t1', 'Modell und drei Bereiche', 'S. 94–98'),
           th('t2', 'Nullormodell', 'S. 98–99'),
@@ -169,7 +169,7 @@ block('2027-01-04', 1, 'schaltungstheorie', 'Reduzierte Knotenspannungsanalyse',
 
 # ---------------------------------------------------------------- Computertechnik / Programmieren
 PK = 'Probeklausur'
-block('2026-12-27', 2, 'computertechnik', 'Zahlendarstellung und arithmetische Schaltungen',
+block('2026-12-28', 2, 'computertechnik', 'Zahlendarstellung und arithmetische Schaltungen',
       'Du rechnest sicher zwischen Zahlensystemen um und verstehst, wie Hardware addiert und multipliziert.', [
           th('t1', 'Zahlensysteme und Zeichen', 'Kap. 2.1–2.3, S. 16–25', 'Zwischen Binär, Hexadezimal, Oktal und Dezimal umrechnen, auch mit Nachkommastellen.'),
           th('t2', 'Zweierkomplement und Überlauf', 'Kap. 2.4, S. 26–46', 'Negative Zahlen im Zweierkomplement darstellen und Überlauf bei Addition erkennen.'),
@@ -189,7 +189,7 @@ block('2026-12-27', 2, 'computertechnik', 'Zahlendarstellung und arithmetische S
       karten='Lernset Computertechnik, Kapitel „2 Darstellung von Zahlen und Zeichen“ und „3 Arithmetische Schaltungen“',
       ablauf=ABLAUF + ' Probeklausur 5 bleibt für Februar als frische Generalprobe übrig.')
 
-block('2026-12-29', 1, 'programmieren', 'Funktionen und Programmaufbau',
+block('2026-12-30', 1, 'programmieren', 'Funktionen und Programmaufbau',
       'Du verstehst den Weg vom Quellcode zum laufenden Programm und schreibst eigene Funktionen in C.', [
           th('t1', 'Programmausführung und Speicher', 'Kap. 2.1–2.6, S. 20–34'),
           th('t2', 'Toolchain: Präprozessor, Compiler, Linker', 'Kap. 3.2, S. 51–68'),
@@ -271,7 +271,7 @@ block('2026-12-26', 2, 'computertechnik', 'Mikrocontroller: Ports, Interrupts, T
           au('a5', 'praktikum', 'Mikrocontroller-Aufgabe 11_drehgeber_servo: Servo mit PWM', 'bonus', quelle='Mikrocontroller S. 63–73', themen=['t6']),
       ], ablauf=ABLAUF + ' Laut Programmier-Skript (Kap. 1.5) wird Mikrocontroller im Teil Computertechnik geprüft und hat einen deutlich kleineren Anteil. Das LCD-Kapitel (Mikrocontroller Kap. 4) ist hier nicht eingeplant.')
 
-block('2026-12-31', 1, 'programmieren', 'Funktionen, call by reference und `scanf`',
+block('2027-01-01', 1, 'programmieren', 'Funktionen, call by reference und `scanf`',
       'Du schreibst Funktionen mit Parametern und Zeigern und liest Eingaben sicher mit `scanf` ein.', [
           th('t1', 'Parameter und Rückgabewert', 'Kap. 6.1, S. 185–186'),
           th('t2', 'Deklaration, Definition, Vorwärtsdeklaration', 'Kap. 6.2, S. 187–193'),
@@ -286,7 +286,7 @@ block('2026-12-31', 1, 'programmieren', 'Funktionen, call by reference und `scan
           au('a5', 'praktikum', 'Programmieraufgaben 06.05 k–m: mehrere Spezifizierer, Zuweisungsunterdrückung', quelle='Skript S. 210–212', themen=['t5']),
       ], karten='Lernset Programmierpraktikum, Kapitel „printf, scanf, Escapes“ und „Funktionen, Arrays, Zeiger, Strukturen“', ablauf=PRA)
 
-block('2026-12-31', 2, 'programmieren', 'Typumwandlung, Zeiger, `const`',
+block('2027-01-01', 2, 'programmieren', 'Typumwandlung, Zeiger, `const`',
       'Du sagst voraus, wann C still umwandelt, und rechnest sicher mit Adressen und Zeigern.', [
           th('t1', 'Implizite Typumwandlung', 'Kap. 5.7, S. 157–161', 'Integer Promotion und die übliche arithmetische Umwandlung in einem Ausdruck erkennen.'),
           th('t2', 'Explizite Typumwandlung (Cast)', 'Kap. 5.7, S. 162–163'),
@@ -344,7 +344,7 @@ block('2027-01-11', 1, 'programmieren', 'Zeichenketten und Strukturen',
 
 # ---------------------------------------------------------------- Analysis 1
 HEFT = 'Heft GOP 1'
-block('2026-12-28', 1, 'analysis', 'Induktion, Supremum, komplexe Zahlen',
+block('2026-12-29', 1, 'analysis', 'Induktion, Supremum, komplexe Zahlen',
       'Du führst Induktionsbeweise sauber in drei Schritten und rechnest sicher mit komplexen Zahlen.', [
           th('t1', 'Vollständige Induktion', None, 'Anfang, Annahme und Schritt sauber trennen und die Annahme im Schritt sichtbar benutzen.', [zl('anrez', 3, 'Rezepte 2.1–2.7 (S. 3–5)')]),
           th('t2', 'Supremum, Infimum, Maximum, Minimum', None, 'Schranken einer Menge bestimmen und begründen, ob sup und inf angenommen werden.', [zl('anrez', 10, 'Rezept 5.1 (S. 10)')]),
@@ -362,7 +362,7 @@ block('2026-12-28', 1, 'analysis', 'Induktion, Supremum, komplexe Zahlen',
           au('a9', 'tutor', 'Gruppenübung G 2.1, G 2.2, G 3.3, G 4.3 bis 4.6', 'bonus', quelle='Register im Rezeptbuch S. 24'),
       ], zfLinks=[zl('an12', 1, 'Zusammenfassung Kapitel 1–2, S. 1–12')], ablauf=ABLAUF)
 
-block('2026-12-30', 2, 'analysis', 'Folgen und Reihen',
+block('2026-12-31', 2, 'analysis', 'Folgen und Reihen',
       'Du berechnest Grenzwerte und entscheidest mit dem passenden Kriterium, ob eine Reihe konvergiert.', [
           th('t1', 'Grenzwertbegriff', None, None, [zl('anrez', 16, 'Rezept 9.1 (S. 16)')]),
           th('t2', 'Grenzwerte berechnen', None, None, [zl('anrez', 16, 'Rezepte 9.2–9.6 (S. 16–17)')]),
@@ -411,7 +411,7 @@ block('2027-01-05', 2, 'analysis', 'Differentialrechnung',
 
 # ---------------------------------------------------------------- Lineare Algebra
 LA_HINWEIS = 'Bei alten Klausuren gibt es keine offizielle Lösung. Laut Fachschaft sind die abgedruckten Prüfungen nur ein grober Anhaltspunkt, weil der Lehrstuhl gewechselt hat. Übungsblätter und Zentralübung zählen hier mehr.'
-block('2026-12-29', 2, 'linalg', 'Gauß, LGS, lineare Unabhängigkeit',
+block('2026-12-30', 2, 'linalg', 'Gauß, LGS, lineare Unabhängigkeit',
       'Du löst jedes lineare Gleichungssystem, auch mit Parameter, und prüfst Vektoren auf Unabhängigkeit.', [
           th('t1', 'Vektoren und Skalarprodukt', 'Kap. 2–8'),
           th('t2', 'Gauß-Elimination und Rang', 'Kap. 2–8'),
@@ -670,13 +670,13 @@ block('2027-01-20', 2, 'digitaltechnik', 'Zustandsautomaten und Speicher',
 
 # ---------------------------------------------------------------- Plan
 SAETZE = {
-    '2026-12-27': 'Zweitore und Zahlen.',
-    '2026-12-28': 'Ab heute beginnt jeder Block mit drei kurzen Fragen zum letzten Lerntag.',
-    '2026-12-29': 'Programmieren und Lineare Algebra.',
+    '2026-12-28': 'Gestern ist ausgefallen, der Plan ist um einen Tag geschoben: heute Zweitore und Zahlen.',
+    '2026-12-29': 'Induktion und Linearisierung.',
+    '2026-12-30': 'Programmieren und Lineare Algebra.',
     '2026-12-26': 'Der erste Lerntag: Operatoren (Kap. 7) und der Mikrocontroller. Zwei Blöcke, je zwei Stunden.',
-    '2026-12-30': 'Operationsverstärker und Folgen.',
-    '2026-12-31': 'Der letzte Lerntag des Jahres, zweimal Programmieren. Morgen ist frei.',
-    '2027-01-02': 'Zurück vom Ruhetag. Die Abfrage holt den 31.12. zurück.',
+    '2026-12-31': 'Der letzte Lerntag des Jahres: Operationsverstärker und Folgen.',
+    '2027-01-01': 'Neujahr, zweimal Programmieren. Der Ruhetag fällt aus, weil der 27.12. nachgeholt wurde.',
+    '2027-01-02': 'Die Abfrage holt den 1.1. zurück.',
     '2027-01-03': 'Analysis und Lineare Algebra.',
     '2027-01-04': 'Analyseverfahren und das erste Mal Digitaltechnik.',
     '2027-01-05': 'Datentypen und Differentialrechnung.',
@@ -689,7 +689,7 @@ SAETZE = {
     '2027-01-19': 'Wechselstromrechnung und Timing.',
     '2027-01-20': 'Nur ein Block: Zustandsautomaten. Bis zur Probeklausur am 31.1. gibt es danach keine festen Blöcke.',
 }
-FREI = ['2026-12-24', '2027-01-01', '2027-01-10', '2027-01-17', '2027-01-24', '2027-01-30', '2027-02-07', '2027-02-10', '2027-02-19']  # höchstens ein Ruhetag pro Woche
+FREI = ['2026-12-24', '2026-12-27', '2027-01-10', '2027-01-17', '2027-01-24', '2027-01-30', '2027-02-07', '2027-02-10', '2027-02-19']  # höchstens ein Ruhetag pro Woche
 KLAUSUREN = [
     ('2027-02-09', ['computertechnik', 'programmieren'], 'Klausur Computertechnik und Programmieren'),
     ('2027-02-15', ['analysis'], 'Klausur Analysis 1'),

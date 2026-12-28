@@ -16,7 +16,7 @@ CT = {
     'klausuren': ['PK 1', 'PK 2', 'PK 3', 'PK 4', 'PK 5'],
     'hinweis': 'Der Ordner heißt „ihre Klausur wird in Moodle sein“. Die echte Klausur läuft also in Moodle. Aufgaben, bei denen man in eine Abbildung zeichnet, könnten dort anders gestellt werden, etwa als Auswahl oder Eingabefeld. Was genau sich ändert, weiß ich nicht.',
     'aufgaben': [
-        {'titel': 'Arithmetische Schaltungen: Datenpfad und Steuerung', 'punkte': [29, 30, 32, 25, 25], 'block': '2026-12-27-2', 'typen': [
+        {'titel': 'Arithmetische Schaltungen: Datenpfad und Steuerung', 'punkte': [29, 30, 32, 25, 25], 'block': '2026-12-28-2', 'typen': [
             {'text': 'Moore-Automat erweitern, der einen gegebenen Datenpfad steuert', 'in': [1, 2, 3, 4, 5], 'pkt': '6–9'},
             {'text': 'ROM-Inhalte binär eintragen (Zustandskodierung 001, 010, …)', 'in': [1, 2, 3, 4, 5], 'pkt': '5'},
             {'text': 'Teilschaltungen A, B (C) des Datenpfads entwerfen', 'in': [1, 2, 3, 4, 5], 'pkt': '2–6 je Teil'},
@@ -49,7 +49,7 @@ CT = {
             {'text': 'Mittlere Zugriffszeit oder Hit-Rate berechnen', 'in': [2, 3, 5], 'pkt': '2'},
             {'text': 'Theorie: Zuordnung der Cache-Arten, Tag-Bits, set- gegen voll-assoziativ', 'in': [1, 2, 4], 'pkt': '2–3'},
         ]},
-        {'titel': 'Darstellung von Zahlen und Zeichen', 'punkte': [7, 6, 6, 5, 5], 'block': '2026-12-27-2', 'typen': [
+        {'titel': 'Darstellung von Zahlen und Zeichen', 'punkte': [7, 6, 6, 5, 5], 'block': '2026-12-28-2', 'typen': [
             {'text': 'IEEE 754 kodieren oder dekodieren (32 oder 64 Bit)', 'in': [1, 2, 3, 5], 'pkt': '3'},
             {'text': 'Zweierkomplement: Binärdarstellung eintragen oder Frage dazu (warum +1, Überlauf)', 'in': [1, 2, 4, 5], 'pkt': '2'},
             {'text': 'Darstellbare Festkommawerte für gegebene $b$, $r$, $n$ eintragen', 'in': [3, 4], 'pkt': '3'},
@@ -88,7 +88,7 @@ ST = {
             {'text': 'Superpositionsprinzip anwenden oder begründen', 'in': [1, 3, 5, 11]},
             {'text': 'Prüfen, ob ein Strom- oder Spannungsvektor ein Betriebspunkt ist', 'in': [8, 11]},
         ]},
-        {'titel': 'Zweitore und Mehrtore', 'punkte': [16, 18, 22, 21, 29, 42, 24, 19, 22, 14, 14, 11, 14, 12, 13, 11], 'block': '2026-12-27-1', 'typen': [
+        {'titel': 'Zweitore und Mehrtore', 'punkte': [16, 18, 22, 21, 29, 42, 24, 19, 22, 14, 14, 11, 14, 12, 13, 11], 'block': '2026-12-28-1', 'typen': [
             {'text': 'Zweitorbeschreibung aufstellen ($R$, $G$, $H$, $H\'$ oder $A$)', 'in': list(range(1, 17))},
             {'text': 'Eigenschaft begründen: verlustlos, quellenfrei, passiv oder aktiv', 'in': [1, 2, 3, 7, 9, 10, 11, 12, 13, 14, 15, 16]},
             {'text': 'Reziprozität prüfen oder Bedingung dafür angeben', 'in': [1, 5, 7, 8, 9, 11, 12, 14, 15, 16]},
@@ -109,7 +109,7 @@ ST = {
             {'text': 'Zeitverlauf von Ladung, Fluss, Strom oder Spannung bestimmen', 'in': [3, 6, 8, 9, 10, 11]},
             {'text': 'Reaktives Zweitor beschreiben (Fluss oder Ladung statt Strom und Spannung)', 'in': [14, 16]},
         ]},
-        {'titel': 'Arbeitspunkt, Linearisierung, Newton-Raphson', 'punkte': [26, 0, 0, 0, 0, 0, 0, 0, 0, 0, 16, 16, 0, 14, 15, 15], 'block': '2026-12-28-2', 'typen': [
+        {'titel': 'Arbeitspunkt, Linearisierung, Newton-Raphson', 'punkte': [26, 0, 0, 0, 0, 0, 0, 0, 0, 0, 16, 16, 0, 14, 15, 15], 'block': '2026-12-29-2', 'typen': [
             {'text': 'Nichtlineares Element im Arbeitspunkt linearisieren', 'in': list(range(1, 17))},
             {'text': 'Arbeitspunkt bestimmen, graphisch oder rechnerisch', 'in': [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15, 16]},
             {'text': 'Kleinsignal-Ersatzschaltbild zeichnen', 'in': [4, 7, 8, 9, 13, 14, 16]},
@@ -120,7 +120,7 @@ ST = {
             {'text': 'Zweipolersatzschaltung: Leerlaufspannung, Kurzschlussstrom, Innenwiderstand, Thévenin oder Norton', 'in': [1, 2, 3, 5, 7, 8, 9, 11, 12, 14, 16]},
             {'text': 'Kennlinie graphisch: Kennlinienaddition, Diodenkennlinie, Quellkennlinie eintragen', 'in': [1, 2, 3, 7, 8, 11, 13, 14, 15, 16]},
         ]},
-        {'titel': 'Operationsverstärker', 'punkte': [0, 0, 0, 27, 11, 0, 8, 12, 8, 13, 0, 11, 0, 0, 13, 0], 'block': '2026-12-30-1', 'typen': [
+        {'titel': 'Operationsverstärker', 'punkte': [0, 0, 0, 27, 11, 0, 8, 12, 8, 13, 0, 11, 0, 0, 13, 0], 'block': '2026-12-31-1', 'typen': [
             {'text': 'Operationsverstärker kommt vor (Hauptaufgabe oder Kurzfrage)', 'in': [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15]},
             {'text': 'Bereich bestimmen: linear, positive oder negative Sättigung, Geltungsbereich der Eingangsspannung', 'in': [4, 5, 7, 8, 10, 11, 12, 14, 15]},
             {'text': 'Ersatzschaltbild für die Sättigung oder Übertragungskennlinie zeichnen', 'in': [5, 7, 8, 12, 15]},

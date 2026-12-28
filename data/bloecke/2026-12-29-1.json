@@ -2,407 +2,533 @@
  "id": "2026-12-29-1",
  "datum": "2026-12-29",
  "block": 1,
- "fach": "programmieren",
- "titel": "Funktionen und Programmaufbau",
- "beschreibung": "Du verstehst den Weg vom Quellcode zum laufenden Programm und schreibst eigene Funktionen in C.",
+ "fach": "analysis",
+ "titel": "Induktion, Supremum, komplexe Zahlen",
+ "beschreibung": "Du führst Induktionsbeweise sauber in drei Schritten und rechnest sicher mit komplexen Zahlen.",
  "dauerMin": 120,
  "abfrageVon": "2026-12-28-1",
  "themen": [
   {
    "id": "t1",
-   "titel": "Programmausführung und Speicher",
-   "skript": "Kap. 2.1–2.6, S. 20–34",
-   "zusammenfassung": "- SSD: dauerhaft. DRAM: flüchtig, Kondensatoren, muss aufgefrischt werden\n- Jede adressierbare Einheit im DRAM ist 8 Bit groß, die Adressen beginnen bei 0\n- Register: wenige (z. B. 32), SRAM, viel schneller als DRAM\n- Betriebssystem: preemptives Multitasking, User Mode und Kernel Mode"
+   "titel": "Vollständige Induktion",
+   "lernziel": "Anfang, Annahme und Schritt sauber trennen und die Annahme im Schritt sichtbar benutzen.",
+   "zfLinks": [
+    {
+     "doc": "anrez",
+     "seite": 3,
+     "text": "Rezepte 2.1–2.7 (S. 3–5)"
+    }
+   ],
+   "zusammenfassung": "Drei Teile, sauber getrennt:\n\n- **Induktionsanfang:** Aussage für das kleinste $n$ nachrechnen\n- **Induktionsannahme:** Aussage gilt für ein festes $n$\n- **Induktionsschritt:** linke Seite für $n + 1$ hinschreiben, auf den Fall $n$ zurückführen, Annahme einsetzen, bis die rechte Seite für $n + 1$ dasteht\n\nBeispiel: $\\sum_{k=1}^{n}(2k-1) = n^2$. Schritt: $\\sum_{k=1}^{n+1}(2k-1) = n^2 + (2n+1) = (n+1)^2$.\n\n**Teilbarkeit:** $A(n+1) = c \\cdot A(n) + \\text{Rest}$, und der Rest ist durch $m$ teilbar.\n\n**Zweistufige Rekursion:** zwei Anfangswerte prüfen, Annahme für $n-1$ und $n$.\n\nDer Schritt muss für jedes $n$ ab dem Anfang funktionieren, auch für das kleinste.",
+   "karten": [
+    {
+     "term": "Vollständige Induktion",
+     "def": "Beweisverfahren für Aussagen über alle natürlichen Zahlen, beruht auf dem Induktionsaxiom."
+    },
+    {
+     "term": "Teilbarkeit per Induktion",
+     "def": "Beweis, dass ein Ausdruck $A(n)$ für alle $n$ durch $m$ teilbar ist, z. B. $4^{2n+1} + 3^{n+2}$ durch 13."
+    },
+    {
+     "term": "Induktion bei zweistufiger Rekursion",
+     "def": "Für Folgen wie $$x_n = -3x_{n-1} - 2x_{n-2}$$ hängt jedes Glied von **zwei** Vorgängern ab."
+    },
+    {
+     "term": "Typischer Induktionsfehler",
+     "def": "Der Induktionsschritt muss für **jedes** $n$ funktionieren – auch für den kleinsten.\n- Beispiel „alle Tiere sind Elefanten“: von $n = 1$ auf $n = 2$ überlappen „die ersten $n$“ und „die letzten $n$“ Tiere nicht\n- daher bricht die Kette schon bei $1 \\to 2$"
+    }
+   ]
   },
   {
    "id": "t2",
-   "titel": "Toolchain: Präprozessor, Compiler, Linker",
-   "skript": "Kap. 3.2, S. 51–68",
-   "zusammenfassung": "- Präprozessor: `#include`, `#define`, Kommentare entfernen, Zeilen spleißen\n- Compiler: lexikalische, syntaktische (Parser) und semantische Analyse, Codeerzeugung\n- Linker: Objektdateien und Bibliotheken zusammenfügen, Loader lädt beim Start\n- `clang -o p p.c` übersetzt, `./p` startet"
+   "titel": "Supremum, Infimum, Maximum, Minimum",
+   "lernziel": "Schranken einer Menge bestimmen und begründen, ob sup und inf angenommen werden.",
+   "zfLinks": [
+    {
+     "doc": "anrez",
+     "seite": 10,
+     "text": "Rezept 5.1 (S. 10)"
+    }
+   ],
+   "zusammenfassung": "- **Obere Schranke:** $s \\ge x$ für alle $x \\in M$\n- **Supremum** $\\sup M$: die kleinste obere Schranke. Jede nichtleere, nach oben beschränkte Menge in $\\mathbb R$ hat eines.\n- **Maximum:** $\\max M = \\sup M$, falls $\\sup M \\in M$\n- Infimum und Minimum entsprechend nach unten\n\n**Vorgehen:**\n1. Kandidaten raten (Intervallgrenzen, Grenzwerte, erste Glieder)\n2. zeigen, dass er eine Schranke ist\n3. zeigen, dass es keine bessere gibt, oft per Widerspruch\n4. prüfen, ob er in $M$ liegt\n\nBeispiel: $M = (0, 1]$ hat $\\max M = 1$ und $\\inf M = 0$, aber kein Minimum.",
+   "karten": [
+    {
+     "term": "Supremum und Maximum",
+     "def": "- **Supremum** $\\sup M$: kleinste obere Schranke (existiert für jede nach oben beschränkte Menge)\n- **Maximum:** $\\max M = \\sup M$, falls $\\sup M \\in M$"
+    },
+    {
+     "term": "Infimum und Minimum",
+     "def": "- **Infimum** $\\inf M$: größte untere Schranke\n- **Minimum:** $\\min M = \\inf M$, falls $\\inf M \\in M$"
+    },
+    {
+     "term": "Beschränkte Menge",
+     "def": "- **nach oben beschränkt:** es gibt $b$ mit $x \\le b$ für alle $x \\in M$ ($b$: obere Schranke)\n- **nach unten beschränkt:** es gibt $a$ mit $x \\ge a$ für alle $x \\in M$ ($a$: untere Schranke)\n- **beschränkt:** beides"
+    }
+   ]
   },
   {
    "id": "t3",
-   "titel": "Shell und git",
-   "skript": "Kap. 2.7 und 3.3, S. 34–50 und 69–72",
-   "zusammenfassung": "- Shell: `pwd`, `cd`, `ls`, `exit`; Built-ins laufen in der Shell selbst, externe Programme als eigener Prozess\n- git: `clone`, `add`, `commit -m`, `pull --rebase`"
+   "titel": "Komplexe Zahlen kartesisch und polar",
+   "lernziel": "Zwischen $a+bi$ und $r\\,e^{i\\varphi}$ umrechnen, dabei den Quadranten beachten.",
+   "zfLinks": [
+    {
+     "doc": "anrez",
+     "seite": 13,
+     "text": "Rezepte 8.1–8.6 (S. 13–14)"
+    }
+   ],
+   "zusammenfassung": "Für $z = a + bi$:\n\n- $\\operatorname{Re} z = a$, $\\operatorname{Im} z = b$ (ohne $i$), $\\bar z = a - bi$\n- $|z| = \\sqrt{a^2 + b^2}$, $z\\bar z = |z|^2$\n- Teilen: $\\frac{z}{w} = \\frac{z\\bar w}{|w|^2}$\n- Beträge: $|zw| = |z|\\,|w|$, $\\left|\\frac zw\\right| = \\frac{|z|}{|w|}$\n\n**Polar:** $z = r e^{i\\varphi}$ mit $r = |z|$ und $\\varphi \\in (-\\pi, \\pi]$:\n\n$$\\varphi = \\arccos\\frac{a}{r} \\text{ für } b \\ge 0, \\qquad \\varphi = -\\arccos\\frac{a}{r} \\text{ für } b < 0$$\n\nZurück: $a = r\\cos\\varphi$, $b = r\\sin\\varphi$. Beispiel: $2e^{i\\pi/3} = 1 + \\sqrt3\\, i$.",
+   "bilder": [
+    "schaltbilder/an-polardarstellung.svg"
+   ],
+   "karten": [
+    {
+     "term": "Realteil, Imaginärteil, Konjugation, Betrag",
+     "def": "Für $z = a + bi$:\n- $\\text{Re}(z) = a$\n- $\\text{Im}(z) = b$\n- $\\bar z = a - bi$\n- $|z| = \\sqrt{a^2 + b^2}$, $\\;z \\bar z = |z|^2$"
+    },
+    {
+     "term": "Division komplexer Zahlen",
+     "def": "$$\\frac{z}{w} = \\frac{z \\bar w}{|w|^2} = \\frac{ac + bd}{c^2 + d^2} + \\frac{bc - ad}{c^2 + d^2}\\,i$$"
+    },
+    {
+     "term": "Polardarstellung",
+     "def": "$z = r(\\cos\\varphi + i\\sin\\varphi) = r e^{i\\varphi}$\n- $r = |z|$: Betrag\n- $\\varphi = \\arg z \\in (-\\pi, \\pi]$: Argument (Winkel zur positiven reellen Achse)"
+    },
+    {
+     "term": "Betrag eines Quotienten",
+     "def": "$$\\left|\\frac{z}{w}\\right| = \\frac{|z|}{|w|}, \\qquad |z w| = |z|\\,|w|$$ Spart bei Ungleichungen wie $\\left|\\frac{a + 3i}{i - 1}\\right| > 1$ das Ausrechnen des Bruchs."
+    }
+   ]
   },
   {
    "id": "t4",
-   "titel": "Funktionen, Parameter, Rückgabewert",
-   "skript": "Kap. 4.1–4.5, S. 73–87",
-   "zusammenfassung": "- Kopf: Rückgabetyp, Name, Parameterliste. Rumpf in geschweiften Klammern\n- `return` beendet die Funktion und liefert den Wert\n- `main` liefert einen `int` an die Shell, 0 bedeutet Erfolg"
-  },
-  {
-   "id": "t5",
-   "titel": "`printf`, Escaping, Kommentare",
-   "skript": "Kap. 4.6–4.8, S. 88–111",
-   "zusammenfassung": "- Platzhalter: `%[Flags][Breite][.Genauigkeit][Länge]Umwandlung`\n- `%5d` mindestens 5 Zeichen breit, `%-5d` linksbündig, `%05d` mit Nullen\n- `%.3f` drei Nachkommastellen, `%.2s` höchstens 2 Zeichen\n- Escapes: `\\n`, `\\t`, `\\\\`, `\\\"`, `%%`\n- Kommentare: `/* … */` und `// …`"
+   "titel": "Potenzen und Wurzeln in ℂ",
+   "lernziel": "Hohe Potenzen mit Moivre berechnen und alle $n$ Lösungen von $z^n=w$ angeben.",
+   "zfLinks": [
+    {
+     "doc": "anrez",
+     "seite": 15,
+     "text": "Rezepte 8.7–8.9 (S. 15)"
+    }
+   ],
+   "zusammenfassung": "**Multiplizieren:** Beträge multiplizieren, Winkel addieren.\n\n**Potenz (Moivre):**\n$$\\big(r e^{i\\varphi}\\big)^n = r^n e^{in\\varphi}$$\nBeispiel: $(1-i)^6 = (\\sqrt2)^6 e^{-i\\,6\\pi/4} = 8\\,e^{-i\\,3\\pi/2} = 8i$.\n\n**Wurzeln:** $z^n = w = |w|\\,e^{i\\varphi}$ hat die $n$ Lösungen\n$$z_k = \\sqrt[n]{|w|}\\; e^{\\,i\\frac{\\varphi + 2\\pi k}{n}}, \\quad k = 0, \\ldots, n-1$$\nSie bilden ein regelmäßiges $n$-Eck. Für $n \\ge 2$ ist ihre Summe 0.\n\nEinheitswurzeln für $n = 4$: $1, i, -1, -i$.",
+   "karten": [
+    {
+     "term": "Multiplikation in Polardarstellung",
+     "def": "- Beträge multiplizieren\n- Argumente addieren\n\n$z w = |z||w|\\,e^{i(\\varphi + \\psi)}$; $\\;\\frac{1}{z} = \\frac{1}{r} e^{-i\\varphi}$"
+    },
+    {
+     "term": "Potenz einer komplexen Zahl",
+     "def": "**In Worten:** Eine komplexe Zahl in Polardarstellung potenziert man, indem man den Betrag potenziert und das Argument mit $n$ multipliziert (Formel von de Moivre).\n\n**Formal:** $$\\begin{aligned} &\\big(r(\\cos\\varphi + i\\sin\\varphi)\\big)^n \\\\ &= r^n\\big(\\cos(n\\varphi) + i\\sin(n\\varphi)\\big) \\end{aligned}$$ für alle $n \\in \\mathbb{N}$"
+    },
+    {
+     "term": "Einheitswurzeln",
+     "def": "Die Lösungen von $z^n = 1$ in $\\mathbb{C}$: $$z_k = e^{2\\pi i k/n}, \\quad k = 0, 1, \\ldots, n - 1$$\n- liegen als regelmäßiges $n$-Eck auf dem Einheitskreis\n- ihre Summe ist 0 (für $n \\ge 2$), z. B. Drehstrom: $1 + e^{2\\pi i/3} + e^{4\\pi i/3} = 0$"
+    },
+    {
+     "term": "Quadratische Gleichung",
+     "def": "$ax^2 + bx + c = 0$ hat in $\\mathbb{C}$ immer zwei (evtl. gleiche) Lösungen; Diskriminante $D = b^2 - 4ac$."
+    }
+   ]
   }
  ],
  "aufgaben": [
   {
    "id": "a1",
-   "art": "praktikum",
+   "art": "altklausur",
    "stufe": "kern",
-   "text": "Programmieraufgaben 04.05 a–d: `main`, `return`, Rückgabewert und Befehlsverkettung in der Shell",
-   "quelle": "Skript S. 83–87",
-   "details": "Code im Repo-Ordner mit `clang -o p p.c` übersetzen. Die erwartete Ausgabe steht im Skript direkt unter der Aufgabe, eine Musterlösung nicht."
+   "text": "WS 22/23 W, Aufgabe 8",
+   "pdfSeite": 8,
+   "loesung": true,
+   "themen": [
+    "t1"
+   ],
+   "quelle": "Heft GOP 1"
   },
   {
    "id": "a2",
-   "art": "praktikum",
+   "art": "altklausur",
    "stufe": "kern",
-   "text": "Programmieraufgaben 04.06 a–l: `printf`, Umwandlungsspezifizierer, Integer Promotion, Längenangabe `hh`",
-   "quelle": "Skript S. 88–97"
-  },
-  {
-   "id": "a4",
-   "art": "praktikum",
-   "stufe": "kern",
-   "text": "Programmieraufgaben 04.06 m–w: Längenangaben, Breite, Genauigkeit, Flags, `%n`",
-   "quelle": "Skript S. 98–105"
+   "text": "WS 23/24, Aufgabe 9",
+   "pdfSeite": 12,
+   "loesung": true,
+   "quelle": "Heft GOP 1"
   },
   {
    "id": "a3",
-   "art": "praktikum",
+   "art": "altklausur",
+   "stufe": "kern",
+   "text": "WS 22/23, Aufgaben 2.1 und 2.2",
+   "pdfSeite": 4,
+   "loesung": true,
+   "quelle": "Heft GOP 1"
+  },
+  {
+   "id": "a4",
+   "art": "altklausur",
+   "stufe": "kern",
+   "text": "WS 22/23 W, Aufgabe 2.1",
+   "pdfSeite": 8,
+   "loesung": true,
+   "quelle": "Heft GOP 1"
+  },
+  {
+   "id": "a5",
+   "art": "altklausur",
+   "stufe": "kern",
+   "text": "WS 25/26 W, Aufgaben 7.1 und 7.2",
+   "pdfSeite": 32,
+   "loesung": true,
+   "quelle": "Heft GOP 1"
+  },
+  {
+   "id": "a6",
+   "art": "altklausur",
    "stufe": "bonus",
-   "text": "Programmieraufgaben 04.07 a–c Escaping und 04.08 a Kommentare",
-   "quelle": "Skript S. 106–111"
+   "text": "WS 23/24 W, Aufgabe 7",
+   "pdfSeite": 16,
+   "loesung": true,
+   "quelle": "Heft GOP 1"
+  },
+  {
+   "id": "a7",
+   "art": "altklausur",
+   "stufe": "bonus",
+   "text": "WS 24/25, Aufgaben 2.1 und 2.2",
+   "pdfSeite": 20,
+   "loesung": true,
+   "quelle": "Heft GOP 1"
+  },
+  {
+   "id": "a8",
+   "art": "zentraluebung",
+   "stufe": "bonus",
+   "text": "Z 2.1, Z 2.2, Z 3.2, Z 4.3 bis 4.6",
+   "quelle": "Register im Rezeptbuch S. 24"
+  },
+  {
+   "id": "a9",
+   "art": "tutor",
+   "stufe": "bonus",
+   "text": "Gruppenübung G 2.1, G 2.2, G 3.3, G 4.3 bis 4.6",
+   "quelle": "Register im Rezeptbuch S. 24"
   }
  ],
  "zfLinks": [
   {
-   "doc": "pr24",
+   "doc": "an12",
    "seite": 1,
-   "text": "Zusammenfassung Kapitel 2–4"
-  },
-  {
-   "doc": "praufg",
-   "seite": 3,
-   "text": "Programmieraufgaben 04: was zu tun ist (S. 3–11)"
-  },
-  {
-   "doc": "prsyn",
-   "seite": 6,
-   "text": "C-Syntax: printf (S. 6)"
+   "text": "Zusammenfassung Kapitel 1–2, S. 1–12"
   }
  ],
- "karten": "Lernset Programmierpraktikum, Kapitel 2 bis 4, dazu „Funktionen, Arrays, Zeiger, Strukturen“",
- "ablauf": "5 min Abfrage, 10 min Slideshow, 90 min Themen und Aufgaben, 15 min Abschlussabfrage. Skriptseiten sind die gedruckten im Skript „Programmieren in C“, die PDF-Seite ist jeweils 12 kleiner.",
+ "ablauf": "5 min Abfrage, 10 min Slideshow, 90 min Themen und Aufgaben, 15 min Abschlussabfrage.",
  "folien": [
   {
-   "titel": "Vom Speicher in die CPU",
+   "titel": "Induktion ist eine Dominokette",
    "teile": [
     {
      "liste": [
-      "**SSD:** behält Programme und Daten ohne Strom",
-      "**DRAM:** Arbeitsspeicher, flüchtig; je 8 Bit haben eine Adresse",
-      "**Register:** wenige, schnelle SRAM-Speicher direkt in der CPU"
+      "**Anfang:** Die Aussage stimmt für $n = 1$.",
+      "**Annahme:** Sie stimmt für ein festes $n$.",
+      "**Schritt:** Daraus folgt sie für $n + 1$."
      ]
     },
     {
-     "text": "Ein Programm wird erst in den Arbeitsspeicher geladen, dann Befehl für Befehl ausgeführt."
+     "big": "Im Schritt muss die Annahme sichtbar vorkommen."
     }
    ]
   },
   {
-   "titel": "Betriebssystem und Shell",
+   "titel": "Ein Schritt zum Mitlesen",
    "teile": [
     {
-     "text": "Preemptives Multitasking: Das Betriebssystem unterbricht Prozesse und wechselt zwischen ihnen."
+     "formel": "\\sum_{k=1}^{n} (2k-1) = n^2"
     },
     {
-     "text": "Programme laufen im **User Mode**. Nur der Kernel darf im **Kernel Mode** direkt auf die Hardware zugreifen."
+     "formel": "\\sum_{k=1}^{n+1} (2k-1) = \\underbrace{n^2}_{\\text{Annahme}} + (2n+1) = (n+1)^2"
     },
     {
-     "liste": [
-      "`pwd` aktuelles Verzeichnis",
-      "`cd` Verzeichnis wechseln",
-      "`ls` Inhalt anzeigen",
-      "`exit` Shell beenden"
-     ]
+     "text": "Summe für $n+1$ aufspalten: die ersten $n$ Glieder plus das neue. Dann die Annahme einsetzen."
     }
    ]
   },
   {
-   "titel": "Vom Quelltext zum Programm",
+   "titel": "Supremum: die kleinste obere Schranke",
    "teile": [
     {
-     "liste": [
-      "**Präprozessor:** `#include`, `#define`, Kommentare raus",
-      "**Compiler:** Syntax und Semantik prüfen, Maschinencode erzeugen",
-      "**Linker:** Objektdateien und Bibliotheken zu einer ausführbaren Datei",
-      "**Loader:** lädt das Programm zum Start in den Speicher"
-     ]
+     "formel": "M = \\Big\\{1 - \\tfrac1n : n \\in \\mathbb N\\Big\\}"
     },
     {
-     "text": "Übersetzen und starten: `clang -o p p.c`, dann `./p`."
+     "text": "$\\sup M = 1$, aber $1 \\notin M$. Also gibt es kein Maximum."
+    },
+    {
+     "text": "$\\inf M = 0 = \\min M$, denn $n = 1$ liefert die $0$."
+    },
+    {
+     "big": "Liegt das Supremum in der Menge, ist es das Maximum."
     }
    ]
   },
   {
-   "titel": "git im Praktikum",
+   "titel": "Komplexe Zahlen zwei Mal",
    "teile": [
     {
-     "liste": [
-      "`git clone …` einmal herunterladen",
-      "`git add .` Änderungen vormerken",
-      "`git commit -m \"…\"` Stand festhalten",
-      "`git pull --rebase` Neues vom Server holen"
-     ]
+     "bild": "schaltbilder/an-polardarstellung.svg",
+     "alt": "Polardarstellung"
+    },
+    {
+     "formel": "z = a + bi = r\\,e^{i\\varphi}, \\quad r = \\sqrt{a^2+b^2}"
+    },
+    {
+     "text": "Addieren geht kartesisch, Multiplizieren und Potenzieren polar."
     }
    ]
   },
   {
-   "titel": "Eine Funktion",
+   "titel": "Rechnen",
    "teile": [
     {
-     "formel": "\\texttt{Rückgabetyp Name(Parameterliste) \\{ Rumpf \\}}"
+     "formel": "(2+i)(1-3i) = 2 - 6i + i - 3i^2 = 5 - 5i"
     },
     {
-     "text": "Die Funktion ist eine Black Box: Parameter rein, Rückgabewert raus. `main` ist der Einstieg, ihr Rückgabewert geht an die Shell; 0 heißt Erfolg."
+     "formel": "\\frac{z}{w} = \\frac{z\\,\\bar w}{|w|^2}"
+    },
+    {
+     "text": "Beim Teilen mit dem konjugierten Nenner erweitern. Dann ist der Nenner reell."
     }
    ]
   },
   {
-   "titel": "`printf` lesen",
+   "titel": "Potenzen und Wurzeln",
    "teile": [
     {
-     "formel": "\\texttt{\\%[Flags][Breite][.Genauigkeit][Länge]Umwandlung}"
+     "formel": "\\big(r e^{i\\varphi}\\big)^n = r^n e^{in\\varphi}"
     },
     {
-     "liste": [
-      "`%d` `%u` `%x` `%o` `%c` `%s` `%f` `%e` `%p` `%zu`",
-      "Länge: `hh` `h` `l` `ll`",
-      "Flags: `-` linksbündig, `0` mit Nullen, `+` Vorzeichen, `#` Präfix"
-     ]
+     "formel": "(1+i)^8 = (\\sqrt2)^8\\, e^{i\\,2\\pi} = 16"
+    },
+    {
+     "text": "$z^n = w$ hat für $w \\ne 0$ genau $n$ Lösungen. Sie liegen als regelmäßiges $n$-Eck auf einem Kreis."
+    },
+    {
+     "formel": "z_k = \\sqrt[n]{|w|}\\; e^{\\,i\\frac{\\varphi + 2\\pi k}{n}}, \\quad k = 0, \\ldots, n-1"
     }
    ]
   },
   {
    "typ": "falle",
-   "titel": "Platzhalter und Typ müssen passen",
+   "titel": "arctan kennt den Quadranten nicht",
    "teile": [
     {
-     "big": "`%d` für einen `double` gibt Unsinn aus, keinen Fehler."
+     "formel": "\\arg(-1+i) = \\tfrac{3\\pi}{4}, \\;\\text{nicht}\\; \\arctan(-1) = -\\tfrac{\\pi}{4}"
     },
     {
-     "text": "Und ein `%` in der Ausgabe schreibt man `%%`, einen Backslash `\\\\`, ein Anführungszeichen `\\\"`."
+     "big": "Erst die Zahl skizzieren, dann den Winkel ablesen."
+    },
+    {
+     "text": "Mit $\\varphi = \\pm\\arccos\\frac{a}{r}$ (Vorzeichen von $b$) bist du auf der sicheren Seite."
     }
    ]
   }
  ],
  "fragen": [
   {
-   "id": "p1",
+   "id": "f1",
    "thema": "t1",
-   "typ": "auswahl",
-   "frage": "Welcher Speicher verliert seinen Inhalt ohne Versorgungsspannung?",
-   "optionen": [
-    "DRAM (Arbeitsspeicher)",
-    "SSD",
-    "beide nicht",
-    "nur die Register nicht"
+   "typ": "reihenfolge",
+   "frage": "Bring die Teile eines Induktionsbeweises in die richtige Reihenfolge.",
+   "schritte": [
+    "Aussage für $n = 1$ nachrechnen",
+    "Annehmen, dass die Aussage für ein festes $n$ gilt",
+    "Linke Seite für $n + 1$ hinschreiben und auf den Fall $n$ zurückführen",
+    "Annahme einsetzen und zur rechten Seite für $n + 1$ umformen"
    ],
-   "richtig": 0,
-   "erklaerung": "DRAM speichert Ladung in Kondensatoren und ist flüchtig. Die SSD behält Programme und Daten dauerhaft."
+   "erklaerung": "Anfang, Annahme, Schritt. Im Schritt wird die Annahme benutzt, sonst ist es kein Induktionsbeweis."
   },
   {
-   "id": "p2",
+   "id": "f2",
+   "thema": "t1",
+   "typ": "auswahl",
+   "frage": "Du zeigst $\\sum_{k=1}^{n}(2k-1) = n^2$. Was kommt im Schritt $n \\to n+1$ zur Summe dazu?",
+   "optionen": [
+    "$2n + 1$",
+    "$2n - 1$",
+    "$2n + 3$",
+    "$n + 1$"
+   ],
+   "richtig": 0,
+   "erklaerung": "Das neue Glied ist $2(n+1) - 1 = 2n + 1$. Mit der Annahme: $n^2 + 2n + 1 = (n+1)^2$."
+  },
+  {
+   "id": "f3",
    "thema": "t1",
    "typ": "zahl",
-   "frage": "Wie viele Bit hat eine adressierbare Einheit im Arbeitsspeicher?",
-   "richtig": 8,
+   "frage": "Wie groß ist $\\sum_{k=1}^{7}(2k-1)$?",
+   "richtig": 49,
    "toleranz": 0,
-   "erklaerung": "Je 8 Bit (ein Byte) bekommen eine eigene Adresse, beginnend bei 0."
+   "erklaerung": "$1 + 3 + 5 + 7 + 9 + 11 + 13 = 49 = 7^2$."
   },
   {
-   "id": "p3",
+   "id": "f4",
    "thema": "t1",
    "typ": "wahrfalsch",
-   "frage": "Ein Zugriff auf ein Register ist schneller als ein Zugriff auf den DRAM.",
+   "frage": "Beim „Alle Tiere sind Elefanten“-Beweis versagt der Induktionsschritt von $n = 1$ auf $n = 2$.",
    "richtig": true,
-   "erklaerung": "Register sind wenige, in schneller SRAM-Technik und direkt neben den Recheneinheiten."
+   "erklaerung": "Bei zwei Tieren überlappen „die ersten $n$“ und „die letzten $n$“ nicht. Der Schritt muss auch für das kleinste $n$ funktionieren."
   },
   {
-   "id": "p4",
-   "thema": "t1",
-   "typ": "auswahl",
-   "frage": "In welchem Modus läuft ein normales Anwenderprogramm?",
-   "optionen": [
-    "User Mode",
-    "Kernel Mode",
-    "Bare Metal",
-    "Real Mode"
-   ],
-   "richtig": 0,
-   "erklaerung": "Anwenderprogramme laufen mit eingeschränkten Rechten im User Mode. Für Hardwarezugriffe wechselt das Betriebssystem in den Kernel Mode."
-  },
-  {
-   "id": "p5",
-   "thema": "t2",
-   "typ": "reihenfolge",
-   "frage": "Bring die Stationen vom Quelltext zum laufenden Programm in die richtige Reihenfolge.",
-   "schritte": [
-    "Präprozessor",
-    "Compiler",
-    "Linker",
-    "Loader"
-   ],
-   "erklaerung": "Erst wird der Text vorverarbeitet, dann übersetzt, dann zu einer ausführbaren Datei gebunden. Der Loader lädt sie beim Start."
-  },
-  {
-   "id": "p6",
+   "id": "f5",
    "thema": "t2",
    "typ": "auswahl",
-   "frage": "Wer verarbeitet `#include <stdio.h>`?",
+   "frage": "Was gilt für $M = \\{1 - \\frac1n : n \\in \\mathbb N\\}$?",
    "optionen": [
-    "der Präprozessor",
-    "der Linker",
-    "der Loader",
-    "die Shell"
+    "$\\sup M = 1$, kein Maximum",
+    "$\\max M = 1$",
+    "$\\sup M = 1$ und $\\inf M$ existiert nicht",
+    "$M$ ist nach oben unbeschränkt"
    ],
    "richtig": 0,
-   "erklaerung": "Zeilen mit `#` sind Präprozessor-Anweisungen. `#include` fügt den Inhalt der Header-Datei ein."
+   "erklaerung": "Alle Glieder sind kleiner als 1 und kommen 1 beliebig nahe. Also $\\sup M = 1 \\notin M$. Das Infimum ist $0 = \\min M$ (bei $n = 1$)."
   },
   {
-   "id": "p7",
+   "id": "f6",
    "thema": "t2",
    "typ": "auswahl",
-   "frage": "Der Compiler meldet keinen Fehler, aber es kommt „undefined reference to …“. Wer meldet das?",
+   "frage": "Welche Aussage stimmt für $M = (0, 1]$?",
    "optionen": [
-    "der Linker",
-    "der Präprozessor",
-    "der Parser",
-    "der Loader"
+    "$\\max M = 1$, $\\inf M = 0$, kein Minimum",
+    "$\\max M = 1$, $\\min M = 0$",
+    "kein Maximum, $\\inf M = 0$",
+    "$\\sup M = 1$, kein Maximum"
    ],
    "richtig": 0,
-   "erklaerung": "Der Linker sucht die Definitionen aller verwendeten Funktionen. Fehlt eine, bricht er mit „undefined reference“ ab."
+   "erklaerung": "$1$ gehört zu $M$, ist also Maximum. $0$ ist die größte untere Schranke, gehört aber nicht dazu."
   },
   {
-   "id": "p8",
+   "id": "f7",
+   "thema": "t2",
+   "typ": "wahrfalsch",
+   "frage": "Jede nichtleere, nach oben beschränkte Teilmenge von $\\mathbb R$ hat ein Supremum in $\\mathbb R$.",
+   "richtig": true,
+   "erklaerung": "Das ist die Vollständigkeit von $\\mathbb R$. In $\\mathbb Q$ gilt das nicht: $\\{x \\in \\mathbb Q : x^2 < 2\\}$ hat dort kein Supremum."
+  },
+  {
+   "id": "f8",
+   "thema": "t2",
+   "typ": "wahrfalsch",
+   "frage": "Jede nach oben beschränkte Menge hat ein Maximum.",
+   "richtig": false,
+   "erklaerung": "Nur das Supremum existiert immer. Ein Maximum gibt es nur, wenn es in der Menge liegt, siehe $(0, 1)$."
+  },
+  {
+   "id": "f9",
    "thema": "t3",
    "typ": "auswahl",
-   "frage": "Mit welchem Befehl gibst du das aktuelle Verzeichnis aus?",
+   "frage": "Wie viel ist $(2+i)(1-3i)$?",
    "optionen": [
-    "`pwd`",
-    "`cd`",
-    "`ls`",
-    "`exit`"
+    "$5 - 5i$",
+    "$-1 - 5i$",
+    "$2 - 3i$",
+    "$5 + 5i$"
    ],
    "richtig": 0,
-   "erklaerung": "`pwd` = print working directory. `ls` zeigt den Inhalt, `cd` wechselt das Verzeichnis."
+   "erklaerung": "$2 - 6i + i - 3i^2 = 2 - 5i + 3 = 5 - 5i$, denn $i^2 = -1$."
   },
   {
-   "id": "p9",
+   "id": "f10",
    "thema": "t3",
-   "typ": "reihenfolge",
-   "frage": "Bring die git-Schritte in die richtige Reihenfolge, um eine bearbeitete Aufgabe festzuhalten.",
-   "schritte": [
-    "`git pull --rebase`",
-    "Datei bearbeiten",
-    "`git add .`",
-    "`git commit -m \"…\"`"
-   ],
-   "erklaerung": "Erst den neuesten Stand holen, dann ändern, die Änderungen vormerken und mit einer Nachricht festhalten."
+   "typ": "zahl",
+   "frage": "Wie groß ist $|-5 + 12i|$?",
+   "richtig": 13,
+   "toleranz": 0,
+   "erklaerung": "$\\sqrt{25 + 144} = \\sqrt{169} = 13$."
   },
   {
-   "id": "p10",
+   "id": "f11",
+   "thema": "t3",
+   "typ": "zahl",
+   "frage": "Wie groß ist $\\operatorname{Im}\\dfrac{2+3i}{1-i}$?",
+   "richtig": 2.5,
+   "toleranz": 0.001,
+   "erklaerung": "Mit $1 + i$ erweitern: $\\frac{(2+3i)(1+i)}{2} = \\frac{2 + 2i + 3i - 3}{2} = \\frac{-1 + 5i}{2}$. Imaginärteil $2{,}5$, ohne $i$."
+  },
+  {
+   "id": "f12",
+   "thema": "t3",
+   "typ": "auswahl",
+   "frage": "Welches Argument in $(-\\pi, \\pi]$ hat $z = -1 + i$?",
+   "optionen": [
+    "$\\frac{3\\pi}{4}$",
+    "$-\\frac{\\pi}{4}$",
+    "$\\frac{\\pi}{4}$",
+    "$-\\frac{3\\pi}{4}$"
+   ],
+   "richtig": 0,
+   "erklaerung": "$z$ liegt im zweiten Quadranten. $\\arctan(-1) = -\\frac\\pi4$ wäre der falsche Quadrant. Mit $\\arccos\\frac{-1}{\\sqrt2} = \\frac{3\\pi}{4}$ und $b > 0$ passt es."
+  },
+  {
+   "id": "f13",
+   "thema": "t3",
+   "typ": "zahl",
+   "frage": "Schreib $2e^{i\\pi/3}$ kartesisch. Wie groß ist der Imaginärteil? (auf 2 Nachkommastellen)",
+   "richtig": 1.732,
+   "toleranz": 0.01,
+   "erklaerung": "$2\\cos\\frac\\pi3 + 2i\\sin\\frac\\pi3 = 1 + \\sqrt3\\, i$. $\\sqrt3 \\approx 1{,}73$."
+  },
+  {
+   "id": "f14",
+   "thema": "t4",
+   "typ": "zahl",
+   "frage": "Wie viel ist $(1+i)^8$?",
+   "richtig": 16,
+   "toleranz": 0,
+   "erklaerung": "$1 + i = \\sqrt2\\, e^{i\\pi/4}$. Also $(\\sqrt2)^8 e^{i\\,2\\pi} = 16 \\cdot 1 = 16$."
+  },
+  {
+   "id": "f15",
+   "thema": "t4",
+   "typ": "zahl",
+   "frage": "Wie groß ist $\\operatorname{Im}\\big((1-i)^6\\big)$?",
+   "richtig": 8,
+   "toleranz": 0,
+   "erklaerung": "$1 - i = \\sqrt2\\, e^{-i\\pi/4}$. $(\\sqrt2)^6 = 8$, Winkel $-\\frac{6\\pi}{4} = -\\frac{3\\pi}{2}$, das entspricht $\\frac\\pi2$. Ergebnis $8i$."
+  },
+  {
+   "id": "f16",
+   "thema": "t4",
+   "typ": "zahl",
+   "frage": "Wie viele verschiedene Lösungen hat $z^5 = 1 + i$ in $\\mathbb C$?",
+   "richtig": 5,
+   "toleranz": 0,
+   "erklaerung": "$z^n = w$ mit $w \\ne 0$ hat genau $n$ Lösungen. Sie liegen als regelmäßiges Fünfeck auf dem Kreis mit Radius $\\sqrt[10]{2}$."
+  },
+  {
+   "id": "f17",
    "thema": "t4",
    "typ": "auswahl",
-   "frage": "Was bedeutet der Rückgabewert 0 von `main`?",
+   "frage": "Was ist die Summe aller Lösungen von $z^3 = 8$?",
    "optionen": [
-    "Das Programm ist erfolgreich beendet",
-    "Ein Fehler ist aufgetreten",
-    "Das Programm läuft weiter",
-    "Nichts, er wird ignoriert"
+    "$0$",
+    "$2$",
+    "$6$",
+    "$8$"
    ],
    "richtig": 0,
-   "erklaerung": "Der Wert geht an die Shell. 0 steht für Erfolg, jeder andere Wert für einen Fehler."
+   "erklaerung": "Die Lösungen $2,\\; 2e^{2\\pi i/3},\\; 2e^{4\\pi i/3}$ bilden ein gleichseitiges Dreieck um den Ursprung. Ihre Summe ist 0."
   },
   {
-   "id": "p11",
+   "id": "f18",
    "thema": "t4",
    "typ": "auswahl",
-   "frage": "Welcher Funktionskopf passt zu „nimmt zwei ganze Zahlen und liefert eine Kommazahl“?",
+   "frage": "Was passiert beim Multiplizieren zweier komplexer Zahlen in Polardarstellung?",
    "optionen": [
-    "`double f(int a, int b)`",
-    "`int f(double a, double b)`",
-    "`void f(int a, int b)`",
-    "`double f(int a, b)`"
+    "Beträge multiplizieren, Winkel addieren",
+    "Beträge addieren, Winkel multiplizieren",
+    "Beträge und Winkel multiplizieren",
+    "Beträge multiplizieren, Winkel bleiben gleich"
    ],
    "richtig": 0,
-   "erklaerung": "Der Rückgabetyp steht vorne, jeder Parameter braucht seinen eigenen Typ."
-  },
-  {
-   "id": "p12",
-   "thema": "t5",
-   "typ": "auswahl",
-   "frage": "Was gibt `printf(\"[%5d]\", 42);` aus?",
-   "optionen": [
-    "`[   42]`",
-    "`[42   ]`",
-    "`[00042]`",
-    "`[42]`"
-   ],
-   "richtig": 0,
-   "erklaerung": "Breite 5, rechtsbündig mit Leerzeichen aufgefüllt. `%-5d` wäre linksbündig, `%05d` mit Nullen."
-  },
-  {
-   "id": "p13",
-   "thema": "t5",
-   "typ": "auswahl",
-   "frage": "Was gibt `printf(\"[%.3f]\", 2.5);` aus?",
-   "optionen": [
-    "`[2.500]`",
-    "`[2.5]`",
-    "`[  2.5]`",
-    "`[2.50]`"
-   ],
-   "richtig": 0,
-   "erklaerung": "Die Genauigkeit `.3` legt bei Gleitkommazahlen die Zahl der Nachkommastellen fest."
-  },
-  {
-   "id": "p14",
-   "thema": "t5",
-   "typ": "auswahl",
-   "frage": "Was gibt `printf(\"%x\", 255);` aus?",
-   "optionen": [
-    "`ff`",
-    "`255`",
-    "`0xff`",
-    "`377`"
-   ],
-   "richtig": 0,
-   "erklaerung": "`%x` gibt hexadezimal ohne Präfix aus. Mit `%#x` käme `0xff`, mit `%o` käme `377`."
-  },
-  {
-   "id": "p15",
-   "thema": "t5",
-   "typ": "auswahl",
-   "frage": "Wie gibst du ein Prozentzeichen mit `printf` aus?",
-   "optionen": [
-    "`%%`",
-    "`\\%`",
-    "`%`",
-    "`%p`"
-   ],
-   "richtig": 0,
-   "erklaerung": "Im Formatstring leitet `%` einen Platzhalter ein. Ein echtes Prozentzeichen schreibt man doppelt."
-  },
-  {
-   "id": "p16",
-   "thema": "t5",
-   "typ": "auswahl",
-   "frage": "Was gibt `printf(\"[%.2s]\", \"abc\");` aus?",
-   "optionen": [
-    "`[ab]`",
-    "`[abc]`",
-    "`[ abc]`",
-    "`[bc]`"
-   ],
-   "richtig": 0,
-   "erklaerung": "Bei Zeichenketten ist die Genauigkeit die höchste Zahl ausgegebener Zeichen."
+   "erklaerung": "$r e^{i\\varphi} \\cdot s e^{i\\psi} = rs\\, e^{i(\\varphi + \\psi)}$. Deshalb sind Potenzen polar so einfach."
   }
  ]
 }
