@@ -13,27 +13,31 @@
    "titel": "Ausdrücke, Auswertungsreihenfolge, Arithmetik",
    "skript": "Kap. 7.1–7.4, S. 213–225",
    "lernziel": "Ganzzahldivision, Modulo und Vorzeichen in Ausdrücken richtig auswerten.",
-   "zusammenfassung": "- Ganzzahldivision schneidet in Richtung 0 ab: $17/5 = 3$, $-17/5 = -3$\n- `%` ist der Rest, mit dem Vorzeichen des linken Operanden: $-17 \\,\\%\\, 5 = -2$\n- Ein `double`-Operand macht den ganzen Ausdruck zu Gleitkomma\n- Punkt vor Strich, Klammern im Zweifel immer"
+   "zusammenfassung": "- Ganzzahldivision schneidet in Richtung 0 ab: $17/5 = 3$, $-17/5 = -3$\n- `%` ist der Rest, mit dem Vorzeichen des linken Operanden: $-17 \\,\\%\\, 5 = -2$\n- Ein `double`-Operand macht den ganzen Ausdruck zu Gleitkomma\n- Punkt vor Strich, Klammern im Zweifel immer",
+   "pdf": "data/zf/2026-12-26-1/t1.pdf"
   },
   {
    "id": "t2",
    "titel": "Inkrement, Vergleich, logische Operatoren",
    "skript": "Kap. 7.4, S. 226–230",
    "lernziel": "Prä- und Postinkrement unterscheiden, Gleitkommazahlen nicht mit `==` vergleichen, Kurzschlussauswertung erklären.",
-   "zusammenfassung": "- `++a` erhöht zuerst, `a++` liefert zuerst den alten Wert\n- Vergleiche liefern 1 oder 0\n- Gleitkommazahlen nicht mit `==` vergleichen, sondern den Betrag der Differenz mit einer kleinen Schranke\n- `&&` und `||` brechen ab, sobald das Ergebnis feststeht (Kurzschlussauswertung)"
+   "zusammenfassung": "- `++a` erhöht zuerst, `a++` liefert zuerst den alten Wert\n- Vergleiche liefern 1 oder 0\n- Gleitkommazahlen nicht mit `==` vergleichen, sondern den Betrag der Differenz mit einer kleinen Schranke\n- `&&` und `||` brechen ab, sobald das Ergebnis feststeht (Kurzschlussauswertung)",
+   "pdf": "data/zf/2026-12-26-1/t2.pdf"
   },
   {
    "id": "t3",
    "titel": "Bitoperatoren",
    "skript": "Kap. 7.4, S. 230–233",
    "lernziel": "Einzelne Bits mit Masken setzen, löschen und umschalten, Bits verschieben.",
-   "zusammenfassung": "- `&` UND, `|` ODER, `^` XOR, `~` Komplement, `<<` und `>>` schieben\n- Bit $i$ setzen: `x |= (1 << i)`, löschen: `x &= ~(1 << i)`, umschalten: `x ^= (1 << i)`\n- Ein Halbbyte ausmaskieren: `x & 0x0F` (untere 4 Bit)"
+   "zusammenfassung": "- `&` UND, `|` ODER, `^` XOR, `~` Komplement, `<<` und `>>` schieben\n- Bit $i$ setzen: `x |= (1 << i)`, löschen: `x &= ~(1 << i)`, umschalten: `x ^= (1 << i)`\n- Ein Halbbyte ausmaskieren: `x & 0x0F` (untere 4 Bit)",
+   "pdf": "data/zf/2026-12-26-1/t3.pdf"
   },
   {
    "id": "t4",
    "titel": "Bedingungsoperator und `sizeof`",
    "skript": "Kap. 7.4, S. 234–235",
-   "zusammenfassung": "- `Bedingung ? A : B` wertet nur einen der beiden Ausdrücke aus\n- `sizeof` liefert die Größe in Byte als `size_t`, Ausgabe mit `%zu`; `sizeof(char)` ist immer 1"
+   "zusammenfassung": "- `Bedingung ? A : B` wertet nur einen der beiden Ausdrücke aus\n- `sizeof` liefert die Größe in Byte als `size_t`, Ausgabe mit `%zu`; `sizeof(char)` ist immer 1",
+   "pdf": "data/zf/2026-12-26-1/t4.pdf"
   }
  ],
  "aufgaben": [
