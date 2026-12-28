@@ -11,22 +11,26 @@
   {
    "id": "t1",
    "titel": "Netzwerkgraph",
-   "skript": "S. 128–129"
+   "skript": "S. 128–129",
+   "pdf": "data/zf/2027-01-02-2/t1.pdf"
   },
   {
    "id": "t2",
    "titel": "Baumkonzept",
-   "skript": "S. 129–130"
+   "skript": "S. 129–130",
+   "pdf": "data/zf/2027-01-02-2/t2.pdf"
   },
   {
    "id": "t3",
    "titel": "KCL und KVL zu einem Baum",
-   "skript": "S. 130–134"
+   "skript": "S. 130–134",
+   "pdf": "data/zf/2027-01-02-2/t3.pdf"
   },
   {
    "id": "t4",
    "titel": "Inzidenzmatrizen",
-   "skript": "S. 134–137"
+   "skript": "S. 134–137",
+   "pdf": "data/zf/2027-01-02-2/t4.pdf"
   }
  ],
  "aufgaben": [

@@ -11,32 +11,38 @@
   {
    "id": "t1",
    "titel": "Universalrechner und Befehlsablauf",
-   "skript": "Kap. 4, S. 119–142"
+   "skript": "Kap. 4, S. 119–142",
+   "pdf": "data/zf/2027-01-02-1/t1.pdf"
   },
   {
    "id": "t2",
    "titel": "Befehlssatz-Klassen: CISC, RISC, Adressmaschinen",
-   "skript": "Kap. 5, S. 143–145"
+   "skript": "Kap. 5, S. 143–145",
+   "pdf": "data/zf/2027-01-02-1/t2.pdf"
   },
   {
    "id": "t3",
    "titel": "MMIX-Register und Speicher",
-   "skript": "Kap. 6.1–6.3, S. 146–174"
+   "skript": "Kap. 6.1–6.3, S. 146–174",
+   "pdf": "data/zf/2027-01-02-1/t3.pdf"
   },
   {
    "id": "t4",
    "titel": "Lade-, Speicher- und Rechenbefehle",
-   "skript": "Kap. 6.5, S. 193–235"
+   "skript": "Kap. 6.5, S. 193–235",
+   "pdf": "data/zf/2027-01-02-1/t4.pdf"
   },
   {
    "id": "t5",
    "titel": "Verzweigungen",
-   "skript": "Kap. 6.5, S. 236–246"
+   "skript": "Kap. 6.5, S. 236–246",
+   "pdf": "data/zf/2027-01-02-1/t5.pdf"
   },
   {
    "id": "t6",
    "titel": "Funktionsaufruf und Stack",
-   "skript": "Kap. 6.5–6.6, S. 247–280"
+   "skript": "Kap. 6.5–6.6, S. 247–280",
+   "pdf": "data/zf/2027-01-02-1/t6.pdf"
   }
  ],
  "aufgaben": [
