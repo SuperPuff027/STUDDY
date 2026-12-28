@@ -38,7 +38,8 @@
      "term": "Bedeutung von $r_{11}$, $r_{22}$",
      "def": "- $r_{11} = \\left.\\frac{u_1}{i_1}\\right|_{i_2 = 0}$: Eingangswiderstand bei leerlaufendem Ausgang\n- $r_{22} = \\left.\\frac{u_2}{i_2}\\right|_{i_1 = 0}$: Ausgangswiderstand bei leerlaufendem Eingang"
     }
-   ]
+   ],
+   "pdf": "data/zf/2026-12-28-1/t1.pdf"
   },
   {
    "id": "t2",
@@ -67,7 +68,8 @@
      "term": "Umkehrbares (symmetrisches) Zweitor",
      "def": "Vertauschen der Tore ändert den Betriebsraum nicht. Mit $P = \\begin{bmatrix}0&1\\\\1&0\\end{bmatrix}$: $G = PGP$, $R = PRP$, also $g_{11} = g_{22}$, $g_{12} = g_{21}$."
     }
-   ]
+   ],
+   "pdf": "data/zf/2026-12-28-1/t2.pdf"
   },
   {
    "id": "t3",
@@ -100,7 +102,8 @@
      "term": "CCVS",
      "def": "Current Controlled Voltage Source (stromgesteuerte Spannungsquelle): $u_2 = r\\, i_1$, Eingang Kurzschluss ($u_1 = 0$). Transferwiderstand $r$."
     }
-   ]
+   ],
+   "pdf": "data/zf/2026-12-28-1/t3.pdf"
   },
   {
    "id": "t4",
@@ -132,7 +135,8 @@
      "term": "Torbedingung bei Zweitorschaltungen",
      "def": "Die Zusammenfassungsregeln (Matrizen addieren) gelten nur, wenn an allen Teilzweitoren die Torbedingungen erfüllt sind; erzwingbar mit idealem 1:1-Übertrager."
     }
-   ]
+   ],
+   "pdf": "data/zf/2026-12-28-1/t4.pdf"
   },
   {
    "id": "t5",
@@ -160,7 +164,8 @@
      "term": "Zirkulator",
      "def": "Verlustloses, nicht reziprokes Mehrtor (v. a. Mikrowellentechnik): Leistung von Tor 1 geht zu Tor 2, von Tor 2 zu Tor 3, usw."
     }
-   ]
+   ],
+   "pdf": "data/zf/2026-12-28-1/t5.pdf"
   }
  ],
  "aufgaben": [

@@ -781,6 +781,11 @@ def main():
             for k in ('zfLinks',):
                 if hasattr(m, k.upper()):
                     b[k] = getattr(m, k.upper())
+        # PDF-Zusammenfassung je Thema (tools/build_pdf.js -> data/zf/<block>/<thema>.pdf)
+        for t in b['themen']:
+            pf = os.path.join(OUT, 'zf', b['id'], t['id'] + '.pdf')
+            if os.path.exists(pf):
+                t['pdf'] = 'data/zf/%s/%s.pdf' % (b['id'], t['id'])
         # Karten-Verweise (deck, term) in {term, def} auflösen
         for t in b['themen']:
             if t.get('karten'):

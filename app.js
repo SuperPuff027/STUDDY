@@ -377,6 +377,7 @@
     if (hasFolien) steps.push(stepBtn('folien', s.seen ? 'done' : '', 'Slideshow', s.seen ? 'angesehen · nochmal ansehen' : 'Das kommt heute dran, etwa 10 min'));
     if (hasFragen) steps.push(stepBtn('quiz', s.quiz ? 'done' : '', 'Abschlussabfrage', s.quiz ? `${s.quiz.pct} % · ${STUFE[s.quiz.stufe].name} · nochmal` : '8 Fragen mit Auflösung, etwa 15 min'));
     const hasZf = (b.themen || []).some(t => t.zusammenfassung);
+    const hasPdf = (b.themen || []).some(t => t.pdf);
     app.innerHTML = topbar(backBtn('#'), shortDate(b.datum) + ' · Block ' + b.block, menuBtn) + `
       <div class="hero fade-in" style="${fc(b.fach)}"><div class="k">${sym(b.fach)}${esc(fach(b.fach).name)} · ${Math.round((b.dauerMin || 120) / 60)} h</div>
         <h1>${fmt(b.titel)}</h1><p>${fmt(b.beschreibung)}</p><div class="bar"><i style="width:${Math.round(p * 100)}%"></i></div></div>
@@ -386,7 +387,7 @@
       ${b.ablauf ? `<p class="note">${fmt(b.ablauf)}</p>` : ''}
       ${themenHtml(b)}
       ${aufgabenHtml(b)}
-      ${hasZf || (b.zfLinks || []).length ? `<div class="sec">Zusammenfassung</div><div class="list" style="padding:8px 16px">${hasZf ? `<a class="zflink" href="#kz/${esc(b.id)}">Kurz-Zusammenfassung in der App ${ICON.go}</a><br>` : ''}${(b.zfLinks || []).map(zfLink).join('<br>')}</div>` : ''}
+      ${hasZf || hasPdf || (b.zfLinks || []).length ? `<div class="sec">Zusammenfassung</div><div class="list" style="padding:8px 16px">${hasPdf ? `<div class="s" style="margin-bottom:4px">PDF zum Abschreiben, je Thema:</div>${b.themen.filter(t => t.pdf).map(t => `<a class="zflink" href="${esc(t.pdf)}" target="_blank" rel="noopener">${fmt(t.titel)} ${ICON.go}</a>`).join('<br>')}<br>` : ''}${hasZf ? `<a class="zflink" href="#kz/${esc(b.id)}">Kurz-Zusammenfassung in der App ${ICON.go}</a><br>` : ''}${(b.zfLinks || []).map(zfLink).join('<br>')}</div>` : ''}
       <div class="sec">Mitschrift und Notizen</div>
       <textarea class="notes" data-notes="${esc(b.id)}" placeholder="Hier kannst du später deine Zentralübungs-Mitschrift oder eigene Notizen zu diesem Block eintragen.">${esc(s.notiz || '')}</textarea>`;
   }
@@ -411,7 +412,7 @@
         <div class="detail">
           ${t.lernziel ? `<div class="k">Lernziel</div><p>${fmt(t.lernziel)}</p>` : ''}
           ${t.skript ? `<div class="k">Skript</div><p>${fmt(t.skript)}</p>` : ''}
-          ${t.zusammenfassung || (t.zfLinks || []).length ? `<div class="k">Zusammenfassung</div>${t.zusammenfassung ? `<a class="zflink" href="#kz/${esc(b.id)}/${esc(t.id)}">Kurz-Zusammenfassung ${ICON.go}</a><br>` : ''}${(t.zfLinks || []).map(zfLink).join('<br>')}` : ''}
+          ${t.pdf || t.zusammenfassung || (t.zfLinks || []).length ? `<div class="k">Zusammenfassung</div>${t.pdf ? `<a class="zflink" href="${esc(t.pdf)}" target="_blank" rel="noopener">Zusammenfassung als PDF ${ICON.go}</a><br>` : ''}${t.zusammenfassung ? `<a class="zflink" href="#kz/${esc(b.id)}/${esc(t.id)}">Kurz-Zusammenfassung ${ICON.go}</a><br>` : ''}${(t.zfLinks || []).map(zfLink).join('<br>')}` : ''}
           ${(t.karten || []).length ? `<div class="k">Karten zum Antippen</div><div class="cards">${t.karten.map(k => `<button class="kk" data-flip><div class="q">${fmt(k.term)}</div><div class="hint">Antippen zum Umdrehen</div><div class="a rich">${rich(k.def)}${k.img ? `<img src="${esc(k.img)}" alt="" style="display:block;max-width:100%;margin:6px auto 0;background:#fff;border-radius:8px">` : ''}</div></button>`).join('')}</div>` : ''}
           ${t.kartenSet ? `<div class="k">Lernset</div><p>${fmt(t.kartenSet)} in der <a href="https://superpuff027.github.io/karteikarten/" target="_blank" rel="noopener">Karteikarten-App</a></p>` : ''}
         </div>
@@ -852,8 +853,10 @@
     for (const f of order) {
       const short = Object.values(blocks).filter(b => b.fach === f && (b.themen || []).some(t => t.zusammenfassung)).sort((a, b) => a.datum < b.datum ? -1 : 1);
       const docs = plan.zusammenfassungen.filter(z => z.fach === f);
-      if (!short.length && !docs.length) continue;
+      const pdfs = Object.values(blocks).filter(b => b.fach === f && (b.themen || []).some(t => t.pdf)).sort((a, b) => a.datum < b.datum ? -1 : 1);
+      if (!short.length && !docs.length && !pdfs.length) continue;
       html += `<div class="sec">${esc(fach(f).name)}</div>`;
+      html += pdfs.map(b => `<div class="zfdoc" style="${fc(f)};display:block"><div style="display:flex;gap:12px;align-items:center"><span class="sym">${sym(f)}</span><span><div class="t">${fmt(b.titel)}</div><div class="s">PDF je Thema · ${esc(shortDate(b.datum))}</div></span></div><div style="padding:6px 0 0 48px">${b.themen.filter(t => t.pdf).map(t => `<a class="zflink" href="${esc(t.pdf)}" target="_blank" rel="noopener">${fmt(t.titel)} ${ICON.go}</a>`).join('<br>')}</div></div>`).join('');
       html += short.map(b => `<button class="zfdoc" data-go="#kz/${esc(b.id)}" style="${fc(f)}"><span class="sym">${sym(f)}</span><span><div class="t">${fmt(b.titel)}</div><div class="s">Kurz-Zusammenfassung · ${esc(shortDate(b.datum))}</div></span></button>`).join('');
       html += docs.map(z => `<button class="zfdoc" data-go="#zf/${esc(z.id)}/1" style="${fc(f)}"><span class="sym">${sym(f)}</span><span><div class="t">${esc(z.titel)}</div><div class="s">${z.seiten} Seiten</div></span></button>`).join('');
     }
