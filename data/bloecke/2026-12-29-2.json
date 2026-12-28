@@ -23,7 +23,8 @@
      "term": "Lastgerade (Lastlinie)",
      "def": "Externe Kennlinie der Quelle, gesehen von der Last aus: schränkt ein, welche Betriebspunkte die Last annehmen kann."
     }
-   ]
+   ],
+   "pdf": "data/zf/2026-12-29-2/t1.pdf"
   },
   {
    "id": "t2",
@@ -51,7 +52,8 @@
      "term": "Großsignal-Analyse",
      "def": "Analyse aller Ströme und Spannungen in ihrer Gesamtheit (z. B. $u(t)$) unter voller Berücksichtigung der Nichtlinearitäten."
     }
-   ]
+   ],
+   "pdf": "data/zf/2026-12-29-2/t2.pdf"
   },
   {
    "id": "t3",
@@ -72,7 +74,8 @@
      "term": "Kleinsignalleitwert einer Diode",
      "def": "$G_D = \\left.\\frac{\\mathrm{d}i}{\\mathrm{d}u}\\right|_U = \\frac{I_s}{U_T}\\, e^{U/U_T} \\approx \\frac{I}{U_T}$ (für $I \\gg I_s$)."
     }
-   ]
+   ],
+   "pdf": "data/zf/2026-12-29-2/t3.pdf"
   },
   {
    "id": "t4",
@@ -92,7 +95,8 @@
      "term": "Kleinsignal-Ersatzschaltbild",
      "def": "Ergibt eine rein lineare Schaltung:\n- nichtlineare Elemente → Kleinsignalwiderstände bzw. -leitwerte\n- Konstantspannungsquellen → Kurzschluss\n- Konstantstromquellen → Leerlauf"
     }
-   ]
+   ],
+   "pdf": "data/zf/2026-12-29-2/t4.pdf"
   },
   {
    "id": "t5",
@@ -109,7 +113,8 @@
      "term": "Jacobimatrix",
      "def": "Matrix der partiellen Ableitungen, z. B. $J = \\begin{bmatrix} \\frac{\\partial g_1}{\\partial u_1} & \\frac{\\partial g_1}{\\partial u_2} \\\\ \\frac{\\partial g_2}{\\partial u_1} & \\frac{\\partial g_2}{\\partial u_2} \\end{bmatrix}$ – bei Zweitoren die Kleinsignal-Leitwertsmatrix."
     }
-   ]
+   ],
+   "pdf": "data/zf/2026-12-29-2/t5.pdf"
   }
  ],
  "aufgaben": [

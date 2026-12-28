@@ -58,6 +58,7 @@ blockquote.rezept { border-color: #2b8a3e; background: #effaf1; }
 blockquote.beispiel { border-color: #868e96; background: #f6f7f9; }
 .katex-display { margin: 6px 0; overflow: visible; }
 svg { display: block; margin: 6px auto; max-width: 100%; break-inside: avoid; }
+.katex svg { display: block; margin: 0; max-width: none; }
 .fuss { margin-top: 18px; font-size: 8pt; color: #777; border-top: 1px solid #ddd; padding-top: 4px; }
 `;
 

@@ -37,7 +37,8 @@
      "term": "Typischer Induktionsfehler",
      "def": "Der Induktionsschritt muss für **jedes** $n$ funktionieren – auch für den kleinsten.\n- Beispiel „alle Tiere sind Elefanten“: von $n = 1$ auf $n = 2$ überlappen „die ersten $n$“ und „die letzten $n$“ Tiere nicht\n- daher bricht die Kette schon bei $1 \\to 2$"
     }
-   ]
+   ],
+   "pdf": "data/zf/2026-12-29-1/t1.pdf"
   },
   {
    "id": "t2",
@@ -64,7 +65,8 @@
      "term": "Beschränkte Menge",
      "def": "- **nach oben beschränkt:** es gibt $b$ mit $x \\le b$ für alle $x \\in M$ ($b$: obere Schranke)\n- **nach unten beschränkt:** es gibt $a$ mit $x \\ge a$ für alle $x \\in M$ ($a$: untere Schranke)\n- **beschränkt:** beides"
     }
-   ]
+   ],
+   "pdf": "data/zf/2026-12-29-1/t2.pdf"
   },
   {
    "id": "t3",
@@ -98,7 +100,8 @@
      "term": "Betrag eines Quotienten",
      "def": "$$\\left|\\frac{z}{w}\\right| = \\frac{|z|}{|w|}, \\qquad |z w| = |z|\\,|w|$$ Spart bei Ungleichungen wie $\\left|\\frac{a + 3i}{i - 1}\\right| > 1$ das Ausrechnen des Bruchs."
     }
-   ]
+   ],
+   "pdf": "data/zf/2026-12-29-1/t3.pdf"
   },
   {
    "id": "t4",
@@ -129,7 +132,8 @@
      "term": "Quadratische Gleichung",
      "def": "$ax^2 + bx + c = 0$ hat in $\\mathbb{C}$ immer zwei (evtl. gleiche) Lösungen; Diskriminante $D = b^2 - 4ac$."
     }
-   ]
+   ],
+   "pdf": "data/zf/2026-12-29-1/t4.pdf"
   }
  ],
  "aufgaben": [
