@@ -31,7 +31,8 @@
      "term": "UTF-8",
      "def": "Codierung von Unicode mit variabler Wortbreite (1–4 Byte): häufige Zeichen kurz, seltene lang. `0x00`–`0x7F` entspricht ASCII."
     }
-   ]
+   ],
+   "pdf": "data/zf/2026-12-28-2/t1.pdf"
   },
   {
    "id": "t2",
@@ -59,7 +60,8 @@
      "term": "Subtraktion im Zweier-Komplement",
      "def": "$x - y = x + (-y)$: den Subtrahenden ins Zweier-Komplement wandeln und addieren."
     }
-   ]
+   ],
+   "pdf": "data/zf/2026-12-28-2/t2.pdf"
   },
   {
    "id": "t3",
@@ -87,7 +89,8 @@
      "term": "NaN",
      "def": "Not a Number: Exponent alle Bits 1, $f > 0$. Entsteht z. B. bei der Wurzel einer negativen Zahl oder bei $0/0$."
     }
-   ]
+   ],
+   "pdf": "data/zf/2026-12-28-2/t3.pdf"
   },
   {
    "id": "t4",
@@ -120,7 +123,8 @@
      "term": "Fan-In / Fan-Out",
      "def": "- **Fan-In:** maximale Anzahl Eingänge eines Gatters\n- **Fan-Out:** maximale Anzahl Gattereingänge an einem Ausgang\n\nGrenzen werden durch Baumstrukturen umgangen (kostet Laufzeit)."
     }
-   ]
+   ],
+   "pdf": "data/zf/2026-12-28-2/t4.pdf"
   },
   {
    "id": "t5",
@@ -152,7 +156,8 @@
      "term": "Sequentieller Multiplizierer",
      "def": "Multipliziert in $n$ Runden mit einem Addierer: Multiplikand im Register MR, Multiplikator in den unteren Bits des Produktregisters PR. Wenig Hardware, dafür mehrere Takte."
     }
-   ]
+   ],
+   "pdf": "data/zf/2026-12-28-2/t5.pdf"
   }
  ],
  "aufgaben": [
