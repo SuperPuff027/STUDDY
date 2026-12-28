@@ -11,27 +11,32 @@
   {
    "id": "t1",
    "titel": "Gesetze der Booleschen Algebra",
-   "skript": "S. 13–15 (PDF S. 23–25)"
+   "skript": "S. 13–15 (PDF S. 23–25)",
+   "pdf": "data/zf/2027-01-04-2/t1.pdf"
   },
   {
    "id": "t2",
    "titel": "Kofaktoren und Shannon-Expansion",
-   "skript": "S. 16–17 (PDF S. 26–27)"
+   "skript": "S. 16–17 (PDF S. 26–27)",
+   "pdf": "data/zf/2027-01-04-2/t2.pdf"
   },
   {
    "id": "t3",
    "titel": "KDNF und KKNF",
-   "skript": "S. 17–19 (PDF S. 27–29)"
+   "skript": "S. 17–19 (PDF S. 27–29)",
+   "pdf": "data/zf/2027-01-04-2/t3.pdf"
   },
   {
    "id": "t4",
    "titel": "Karnaugh-Diagramm, DMF und KMF",
-   "skript": "S. 45–46 (PDF S. 55–56)"
+   "skript": "S. 45–46 (PDF S. 55–56)",
+   "pdf": "data/zf/2027-01-04-2/t4.pdf"
   },
   {
    "id": "t5",
    "titel": "Quine-McCluskey und Überdeckungstabelle",
-   "skript": "Vorlesung Logikoptimierung Teil 3 (9.11.)"
+   "skript": "Vorlesung Logikoptimierung Teil 3 (9.11.)",
+   "pdf": "data/zf/2027-01-04-2/t5.pdf"
   }
  ],
  "aufgaben": [

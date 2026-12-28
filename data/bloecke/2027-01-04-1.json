@@ -11,12 +11,14 @@
   {
    "id": "t1",
    "titel": "Reduzierte Knotenspannungsanalyse",
-   "skript": "S. 150–153"
+   "skript": "S. 150–153",
+   "pdf": "data/zf/2027-01-04-1/t1.pdf"
   },
   {
    "id": "t2",
    "titel": "Direktes Aufstellen der Knotenleitwertsmatrix",
-   "skript": "S. 153–155"
+   "skript": "S. 153–155",
+   "pdf": "data/zf/2027-01-04-1/t2.pdf"
   }
  ],
  "aufgaben": [
