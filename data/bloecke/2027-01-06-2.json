@@ -11,27 +11,32 @@
   {
    "id": "t1",
    "titel": "Aufbau und Arbeitsbereiche des MOSFET",
-   "skript": "S. 23–30 (PDF S. 33–40)"
+   "skript": "S. 23–30 (PDF S. 33–40)",
+   "pdf": "data/zf/2027-01-06-2/t1.pdf"
   },
   {
    "id": "t2",
    "titel": "CMOS-Inverter",
-   "skript": "S. 30–33 (PDF S. 40–43)"
+   "skript": "S. 30–33 (PDF S. 40–43)",
+   "pdf": "data/zf/2027-01-06-2/t2.pdf"
   },
   {
    "id": "t3",
    "titel": "Verlustleistung",
-   "skript": "S. 36–38 (PDF S. 46–48)"
+   "skript": "S. 36–38 (PDF S. 46–48)",
+   "pdf": "data/zf/2027-01-06-2/t3.pdf"
   },
   {
    "id": "t4",
    "titel": "Pull-Up- und Pull-Down-Netz entwerfen",
-   "skript": "S. 39 (PDF S. 49)"
+   "skript": "S. 39 (PDF S. 49)",
+   "pdf": "data/zf/2027-01-06-2/t4.pdf"
   },
   {
    "id": "t5",
    "titel": "Verzögerungszeiten",
-   "skript": "S. 33–35 und 39 (PDF S. 43–45 und 49)"
+   "skript": "S. 33–35 und 39 (PDF S. 43–45 und 49)",
+   "pdf": "data/zf/2027-01-06-2/t5.pdf"
   }
  ],
  "aufgaben": [

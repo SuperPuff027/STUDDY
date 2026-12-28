@@ -11,27 +11,32 @@
   {
    "id": "t1",
    "titel": "Lineare Abbildungen, Kern und Bild",
-   "skript": "Kap. 14–18"
+   "skript": "Kap. 14–18",
+   "pdf": "data/zf/2027-01-06-1/t1.pdf"
   },
   {
    "id": "t2",
    "titel": "Basiswechsel",
-   "skript": "Kap. 14–18"
+   "skript": "Kap. 14–18",
+   "pdf": "data/zf/2027-01-06-1/t2.pdf"
   },
   {
    "id": "t3",
    "titel": "Eigenwerte und Eigenvektoren",
-   "skript": "Kap. 14–18"
+   "skript": "Kap. 14–18",
+   "pdf": "data/zf/2027-01-06-1/t3.pdf"
   },
   {
    "id": "t4",
    "titel": "Diagonalisieren und Markov-Ketten",
-   "skript": "Kap. 14–18"
+   "skript": "Kap. 14–18",
+   "pdf": "data/zf/2027-01-06-1/t4.pdf"
   },
   {
    "id": "t5",
    "titel": "Determinanten",
-   "skript": "Kap. 14–18"
+   "skript": "Kap. 14–18",
+   "pdf": "data/zf/2027-01-06-1/t5.pdf"
   }
  ],
  "aufgaben": [
