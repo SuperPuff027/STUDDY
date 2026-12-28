@@ -12,31 +12,36 @@
    "id": "t1",
    "titel": "Objekt, Deklaration, Definition",
    "skript": "Kap. 5.1–5.3, S. 112–116",
-   "zusammenfassung": "- Deklaration: Name und Typ bekannt machen; Definition: Speicher anlegen\n- Initialisierung beim Anlegen; ohne sie ist eine lokale Variable unbestimmt\n- Eine Variable ist ein Objekt mit Namen, Typ, Adresse und Wert"
+   "zusammenfassung": "- Deklaration: Name und Typ bekannt machen; Definition: Speicher anlegen\n- Initialisierung beim Anlegen; ohne sie ist eine lokale Variable unbestimmt\n- Eine Variable ist ein Objekt mit Namen, Typ, Adresse und Wert",
+   "pdf": "data/zf/2027-01-05-1/t1.pdf"
   },
   {
    "id": "t2",
    "titel": "Ganzzahl- und Gleitkommatypen",
    "skript": "Kap. 5.4, S. 117–131",
-   "zusammenfassung": "- Eikon (64-Bit-Linux): `char` 1, `short` 2, `int` 4, `long` 8, `float` 4, `double` 8 Byte\n- `signed char`: $-128 \\ldots 127$, `unsigned char`: $0 \\ldots 255$\n- `unsigned` rechnet modulo $2^n$: Überlauf fängt wieder bei 0 an\n- `bool`, `_BitInt(N)`, `_Complex`, Dezimaltypen kennen"
+   "zusammenfassung": "- Eikon (64-Bit-Linux): `char` 1, `short` 2, `int` 4, `long` 8, `float` 4, `double` 8 Byte\n- `signed char`: $-128 \\ldots 127$, `unsigned char`: $0 \\ldots 255$\n- `unsigned` rechnet modulo $2^n$: Überlauf fängt wieder bei 0 an\n- `bool`, `_BitInt(N)`, `_Complex`, Dezimaltypen kennen",
+   "pdf": "data/zf/2027-01-05-1/t2.pdf"
   },
   {
    "id": "t3",
    "titel": "Literale, Präfixe, Suffixe",
    "skript": "Kap. 5.6, S. 136–147",
-   "zusammenfassung": "- Präfixe: `0x` hex, `0` oktal, `0b` binär\n- Suffixe: `u`, `l`, `ll` bei Ganzzahlen; `f` macht `float`, ohne Suffix ist `2.5` ein `double`\n- Zifferntrenner `'` nur zur Lesbarkeit"
+   "zusammenfassung": "- Präfixe: `0x` hex, `0` oktal, `0b` binär\n- Suffixe: `u`, `l`, `ll` bei Ganzzahlen; `f` macht `float`, ohne Suffix ist `2.5` ein `double`\n- Zifferntrenner `'` nur zur Lesbarkeit",
+   "pdf": "data/zf/2027-01-05-1/t3.pdf"
   },
   {
    "id": "t4",
    "titel": "Zeichenketten im Speicher",
    "skript": "Kap. 5.6, S. 152–156",
-   "zusammenfassung": "- Zeichenkette = `char`-Array mit `'\\0'` am Ende\n- `sizeof(\"Hallo\")` ist 6\n- Zeichenliteral `'A'` hat den Wert 65"
+   "zusammenfassung": "- Zeichenkette = `char`-Array mit `'\\0'` am Ende\n- `sizeof(\"Hallo\")` ist 6\n- Zeichenliteral `'A'` hat den Wert 65",
+   "pdf": "data/zf/2027-01-05-1/t4.pdf"
   },
   {
    "id": "t5",
    "titel": "Zeichenkodierung (UTF-8, UTF-16)",
    "skript": "Kap. 5.6, S. 148–151",
-   "zusammenfassung": "- Unicode ordnet jedem Zeichen einen Codepoint zu\n- UTF-8: 1 bis 4 Codeunits zu je 8 Bit, ASCII bleibt 1 Byte\n- UTF-16: Codeunits zu je 16 Bit"
+   "zusammenfassung": "- Unicode ordnet jedem Zeichen einen Codepoint zu\n- UTF-8: 1 bis 4 Codeunits zu je 8 Bit, ASCII bleibt 1 Byte\n- UTF-16: Codeunits zu je 16 Bit",
+   "pdf": "data/zf/2027-01-05-1/t5.pdf"
   }
  ],
  "aufgaben": [

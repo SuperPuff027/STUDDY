@@ -10,23 +10,28 @@
  "themen": [
   {
    "id": "t1",
-   "titel": "Ableitung und Rechenregeln"
+   "titel": "Ableitung und Rechenregeln",
+   "pdf": "data/zf/2027-01-05-2/t1.pdf"
   },
   {
    "id": "t2",
-   "titel": "Extremstellen"
+   "titel": "Extremstellen",
+   "pdf": "data/zf/2027-01-05-2/t2.pdf"
   },
   {
    "id": "t3",
-   "titel": "Mittelwertsatz und Monotonie"
+   "titel": "Mittelwertsatz und Monotonie",
+   "pdf": "data/zf/2027-01-05-2/t3.pdf"
   },
   {
    "id": "t4",
-   "titel": "Umkehrfunktion und Logarithmus"
+   "titel": "Umkehrfunktion und Logarithmus",
+   "pdf": "data/zf/2027-01-05-2/t4.pdf"
   },
   {
    "id": "t5",
-   "titel": "Regel von L’Hospital"
+   "titel": "Regel von L’Hospital",
+   "pdf": "data/zf/2027-01-05-2/t5.pdf"
   }
  ],
  "aufgaben": [
