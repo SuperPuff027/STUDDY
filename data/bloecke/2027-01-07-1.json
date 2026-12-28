@@ -11,27 +11,32 @@
   {
    "id": "t1",
    "titel": "Quellenumwandlung",
-   "skript": "Kap. 7.10.1, S. 156–157"
+   "skript": "Kap. 7.10.1, S. 156–157",
+   "pdf": "data/zf/2027-01-07-1/t1.pdf"
   },
   {
    "id": "t2",
    "titel": "Ohm’sches Gesetz: Widerstand als Leitwert",
-   "skript": "Kap. 7.10.2, S. 157–158"
+   "skript": "Kap. 7.10.2, S. 157–158",
+   "pdf": "data/zf/2027-01-07-1/t2.pdf"
   },
   {
    "id": "t3",
    "titel": "Dualwandlung mit Gyrator",
-   "skript": "Kap. 7.10.3, S. 158–161"
+   "skript": "Kap. 7.10.3, S. 158–161",
+   "pdf": "data/zf/2027-01-07-1/t3.pdf"
   },
   {
    "id": "t4",
    "titel": "Nulloreinbau",
-   "skript": "Kap. 7.10.4, S. 161–162"
+   "skript": "Kap. 7.10.4, S. 161–162",
+   "pdf": "data/zf/2027-01-07-1/t4.pdf"
   },
   {
    "id": "t5",
    "titel": "Beispielschaltung",
-   "skript": "Kap. 7.11, S. 162–164"
+   "skript": "Kap. 7.11, S. 162–164",
+   "pdf": "data/zf/2027-01-07-1/t5.pdf"
   }
  ],
  "aufgaben": [

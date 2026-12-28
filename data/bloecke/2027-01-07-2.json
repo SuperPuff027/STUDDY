@@ -11,22 +11,26 @@
   {
    "id": "t1",
    "titel": "Pipelining-Datenpfad",
-   "skript": "Kap. 7.1, S. 282–284"
+   "skript": "Kap. 7.1, S. 282–284",
+   "pdf": "data/zf/2027-01-07-2/t1.pdf"
   },
   {
    "id": "t2",
    "titel": "Datenkonflikte, Stall und Forwarding",
-   "skript": "Kap. 7.2, S. 285–293"
+   "skript": "Kap. 7.2, S. 285–293",
+   "pdf": "data/zf/2027-01-07-2/t2.pdf"
   },
   {
    "id": "t3",
    "titel": "Strukturkonflikte",
-   "skript": "Kap. 7.2, S. 294–295"
+   "skript": "Kap. 7.2, S. 294–295",
+   "pdf": "data/zf/2027-01-07-2/t3.pdf"
   },
   {
    "id": "t4",
    "titel": "Steuerungskonflikte",
-   "skript": "Kap. 7.2, S. 296–298"
+   "skript": "Kap. 7.2, S. 296–298",
+   "pdf": "data/zf/2027-01-07-2/t4.pdf"
   }
  ],
  "aufgaben": [
