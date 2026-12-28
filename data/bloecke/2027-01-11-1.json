@@ -12,28 +12,33 @@
    "id": "t1",
    "titel": "Zeichenketten mit eigenen Funktionen bearbeiten",
    "skript": "Kap. 9.7, S. 291–304",
-   "lernziel": "`strlen`, `strcpy`, `strcat`, `strcmp`, `strchr` und `strrchr` ohne Bibliothek schreiben."
+   "lernziel": "`strlen`, `strcpy`, `strcat`, `strcmp`, `strchr` und `strrchr` ohne Bibliothek schreiben.",
+   "pdf": "data/zf/2027-01-11-1/t1.pdf"
   },
   {
    "id": "t2",
    "titel": "`sscanf` und Dateien einlesen",
-   "skript": "Kap. 9.7, S. 305–307"
+   "skript": "Kap. 9.7, S. 305–307",
+   "pdf": "data/zf/2027-01-11-1/t2.pdf"
   },
   {
    "id": "t3",
    "titel": "Strukturen definieren und darauf zugreifen",
-   "skript": "Kap. 10.1–10.2, S. 308–312"
+   "skript": "Kap. 10.1–10.2, S. 308–312",
+   "pdf": "data/zf/2027-01-11-1/t3.pdf"
   },
   {
    "id": "t4",
    "titel": "Alignment und Padding",
    "skript": "Kap. 10.3, S. 313–317",
-   "lernziel": "Die Größe einer Struktur mit Füllbytes bestimmen."
+   "lernziel": "Die Größe einer Struktur mit Füllbytes bestimmen.",
+   "pdf": "data/zf/2027-01-11-1/t4.pdf"
   },
   {
    "id": "t5",
    "titel": "Array von Strukturen",
-   "skript": "Kap. 10.4, S. 318–319"
+   "skript": "Kap. 10.4, S. 318–319",
+   "pdf": "data/zf/2027-01-11-1/t5.pdf"
   }
  ],
  "aufgaben": [
