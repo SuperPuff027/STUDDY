@@ -12,39 +12,45 @@
    "id": "t1",
    "titel": "ATmega1284p, Breadboard und Toolchain",
    "skript": "Mikrocontroller Kap. 1, S. 5–19",
-   "zusammenfassung": "- ATmega1284p im 40-Pin-DIP-Gehäuse, 8 Bit, 20 MHz, Programmierung über JTAG\n- Ports A bis D mit je 8 Pins; viele Pins haben Zusatzfunktionen (INT0, ADC, PWM-Ausgänge)\n- Kein Betriebssystem: Speicherlayout und Interrupt-Vektoren kommen direkt aus dem Datenblatt"
+   "zusammenfassung": "- ATmega1284p im 40-Pin-DIP-Gehäuse, 8 Bit, 20 MHz, Programmierung über JTAG\n- Ports A bis D mit je 8 Pins; viele Pins haben Zusatzfunktionen (INT0, ADC, PWM-Ausgänge)\n- Kein Betriebssystem: Speicherlayout und Interrupt-Vektoren kommen direkt aus dem Datenblatt",
+   "pdf": "data/zf/2026-12-26-2/t1.pdf"
   },
   {
    "id": "t2",
    "titel": "Spezialregister DDRn, PORTn, PINn und bitweiser Zugriff",
    "skript": "Mikrocontroller Kap. 2.1–2.2, S. 20–22",
    "lernziel": "Für einen Pin sagen, welches Bit in welchem Register gesetzt werden muss.",
-   "zusammenfassung": "- DDRn Bit $i$ = 1: Pin $i$ ist Ausgang, = 0: Eingang\n- PORTn: bei Ausgang der Pegel (1 = High), bei Eingang der Pull-Up (1 = an)\n- PINn: aktuellen Pegel lesen\n- Einzelne Bits immer mit `|=`, `&= ~` und `&` ändern bzw. prüfen"
+   "zusammenfassung": "- DDRn Bit $i$ = 1: Pin $i$ ist Ausgang, = 0: Eingang\n- PORTn: bei Ausgang der Pegel (1 = High), bei Eingang der Pull-Up (1 = an)\n- PINn: aktuellen Pegel lesen\n- Einzelne Bits immer mit `|=`, `&= ~` und `&` ändern bzw. prüfen",
+   "pdf": "data/zf/2026-12-26-2/t2.pdf"
   },
   {
    "id": "t3",
    "titel": "Compilieren und Linken, Wortbreiten, `volatile`",
    "skript": "Mikrocontroller Kap. 2.3–2.5, S. 23–33",
-   "zusammenfassung": "- Compiler und Linker getrennt: erst Objektdateien, dann das ausführbare Programm\n- Wortbreiten auf dem 8-Bit-Prozessor sind kleiner als am PC; mit `sizeof` nachprüfen\n- `volatile` verbietet dem Compiler, Zugriffe wegzuoptimieren"
+   "zusammenfassung": "- Compiler und Linker getrennt: erst Objektdateien, dann das ausführbare Programm\n- Wortbreiten auf dem 8-Bit-Prozessor sind kleiner als am PC; mit `sizeof` nachprüfen\n- `volatile` verbietet dem Compiler, Zugriffe wegzuoptimieren",
+   "pdf": "data/zf/2026-12-26-2/t3.pdf"
   },
   {
    "id": "t4",
    "titel": "Blinken, Entprellen, Polling",
    "skript": "Mikrocontroller Kap. 2.6–2.8, S. 34–40",
-   "zusammenfassung": "- Taster prellen im Mikro- bis Millisekundenbereich\n- Entprellen in Hardware (RC-Glied) oder in Software\n- Polling: Hauptschleife liest das PIN-Register immer wieder"
+   "zusammenfassung": "- Taster prellen im Mikro- bis Millisekundenbereich\n- Entprellen in Hardware (RC-Glied) oder in Software\n- Polling: Hauptschleife liest das PIN-Register immer wieder",
+   "pdf": "data/zf/2026-12-26-2/t4.pdf"
   },
   {
    "id": "t5",
    "titel": "Interrupts: Vektoren, ISR, SREG, EIMSK, EICRA, EIFR",
    "skript": "Mikrocontroller Kap. 3.1–3.4, S. 41–49",
    "lernziel": "Polling und Interrupt vergleichen und einen externen Interrupt konfigurieren.",
-   "zusammenfassung": "- SREG Bit 7 (I): Interrupts global frei\n- EIMSK: INT0 bis INT2 einzeln freischalten\n- EICRA: je zwei Bits ISCn1, ISCn0: 00 Low, 01 Änderung, 10 fallend, 11 steigend\n- EIFR: Flags INTFn zeigen das Ereignis an\n- Die ISR wird mit `ISR(INTn_vect)` geschrieben"
+   "zusammenfassung": "- SREG Bit 7 (I): Interrupts global frei\n- EIMSK: INT0 bis INT2 einzeln freischalten\n- EICRA: je zwei Bits ISCn1, ISCn0: 00 Low, 01 Änderung, 10 fallend, 11 steigend\n- EIFR: Flags INTFn zeigen das Ereignis an\n- Die ISR wird mit `ISR(INTn_vect)` geschrieben",
+   "pdf": "data/zf/2026-12-26-2/t5.pdf"
   },
   {
    "id": "t6",
    "titel": "Drehgeber, Timer-Interrupts, PWM",
    "skript": "Mikrocontroller Kap. 3.5–3.8, S. 50–73",
-   "zusammenfassung": "- T0, T2: 8 Bit; T1, T3: 16 Bit\n- TCCRnB, Bits CSn2 bis CSn0: Taktquelle und Prescaler\n- TIMSKn, Bit TOIE: Überlauf-Interrupt frei\n- TCNTn: aktueller Zählwert, auch als Startwert\n- Überlaufzeit $T = 2^n N / f_\\text{clk}$"
+   "zusammenfassung": "- T0, T2: 8 Bit; T1, T3: 16 Bit\n- TCCRnB, Bits CSn2 bis CSn0: Taktquelle und Prescaler\n- TIMSKn, Bit TOIE: Überlauf-Interrupt frei\n- TCNTn: aktueller Zählwert, auch als Startwert\n- Überlaufzeit $T = 2^n N / f_\\text{clk}$",
+   "pdf": "data/zf/2026-12-26-2/t6.pdf"
   }
  ],
  "aufgaben": [
