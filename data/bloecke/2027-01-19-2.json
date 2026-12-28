@@ -11,27 +11,32 @@
   {
    "id": "t1",
    "titel": "Sequentielles Schaltwerk, Latch und Flip-Flop",
-   "skript": "S. 50–52 (PDF S. 60–62)"
+   "skript": "S. 50–52 (PDF S. 60–62)",
+   "pdf": "data/zf/2027-01-19-2/t1.pdf"
   },
   {
    "id": "t2",
    "titel": "Zeitbedingungen: Setup und Hold",
-   "skript": "S. 53 (PDF S. 63)"
+   "skript": "S. 53 (PDF S. 63)",
+   "pdf": "data/zf/2027-01-19-2/t2.pdf"
   },
   {
    "id": "t3",
    "titel": "Timing-Analyse: längster Pfad und maximale Taktfrequenz",
-   "skript": "S. 53–55 (PDF S. 63–65)"
+   "skript": "S. 53–55 (PDF S. 63–65)",
+   "pdf": "data/zf/2027-01-19-2/t3.pdf"
   },
   {
    "id": "t4",
    "titel": "Pipelining, Latenz und Durchsatz",
-   "skript": "S. 55–56 (PDF S. 65–66)"
+   "skript": "S. 55–56 (PDF S. 65–66)",
+   "pdf": "data/zf/2027-01-19-2/t4.pdf"
   },
   {
    "id": "t5",
    "titel": "Parallele Verarbeitung",
-   "skript": "S. 56–57 (PDF S. 66–67)"
+   "skript": "S. 56–57 (PDF S. 66–67)",
+   "pdf": "data/zf/2027-01-19-2/t5.pdf"
   }
  ],
  "aufgaben": [
