@@ -13,14 +13,16 @@
    "titel": "`if`, `else` und `switch`",
    "skript": "Kap. 8.1–8.2, S. 237–246",
    "lernziel": "Alle Fälle einer Verzweigung abdecken und `break` im `switch` richtig setzen.",
-   "zusammenfassung": "- `if`/`else`: Alle Fälle abdecken, auch Grenzfälle wie Division durch 0\n- `switch` nur für ganzzahlige Werte; ohne `break` fällt die Ausführung in den nächsten `case`\n- `default` fängt alles andere ab"
+   "zusammenfassung": "- `if`/`else`: Alle Fälle abdecken, auch Grenzfälle wie Division durch 0\n- `switch` nur für ganzzahlige Werte; ohne `break` fällt die Ausführung in den nächsten `case`\n- `default` fängt alles andere ab",
+   "pdf": "data/zf/2027-01-09-1/t1.pdf"
   },
   {
    "id": "t2",
    "titel": "Schleifen, `break`, `continue`",
    "skript": "Kap. 8.3–8.6, S. 247–256",
    "lernziel": "`while`, `do-while` und `for` ineinander umschreiben.",
-   "zusammenfassung": "- `while` kann 0-mal laufen, `do-while` läuft mindestens einmal\n- `for`: Initialisierung einmal, dann Bedingung, Rumpf, Schritt, Bedingung, …\n- `break` beendet die innerste Schleife, `continue` überspringt den Rest des Durchlaufs"
+   "zusammenfassung": "- `while` kann 0-mal laufen, `do-while` läuft mindestens einmal\n- `for`: Initialisierung einmal, dann Bedingung, Rumpf, Schritt, Bedingung, …\n- `break` beendet die innerste Schleife, `continue` überspringt den Rest des Durchlaufs",
+   "pdf": "data/zf/2027-01-09-1/t2.pdf"
   }
  ],
  "aufgaben": [

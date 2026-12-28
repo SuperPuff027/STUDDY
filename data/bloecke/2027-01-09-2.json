@@ -11,29 +11,34 @@
   {
    "id": "t1",
    "titel": "Deklaration und Initialisierung",
-   "skript": "Kap. 9.1–9.2, S. 257–260"
+   "skript": "Kap. 9.1–9.2, S. 257–260",
+   "pdf": "data/zf/2027-01-09-2/t1.pdf"
   },
   {
    "id": "t2",
    "titel": "Adress-Arithmetik und mehrdimensionale Arrays",
    "skript": "Kap. 9.3, S. 261–265",
-   "lernziel": "Die Adresse eines Elements aus Startadresse, Index und Elementgröße berechnen."
+   "lernziel": "Die Adresse eines Elements aus Startadresse, Index und Elementgröße berechnen.",
+   "pdf": "data/zf/2027-01-09-2/t2.pdf"
   },
   {
    "id": "t3",
    "titel": "Ende-Markierung, `argc` und `argv`",
-   "skript": "Kap. 9.4, S. 266–273"
+   "skript": "Kap. 9.4, S. 266–273",
+   "pdf": "data/zf/2027-01-09-2/t3.pdf"
   },
   {
    "id": "t4",
    "titel": "Arrays an Funktionen übergeben",
    "skript": "Kap. 9.5, S. 274–287",
-   "lernziel": "Ein Array mit Länge an eine Funktion geben und darin ändern."
+   "lernziel": "Ein Array mit Länge an eine Funktion geben und darin ändern.",
+   "pdf": "data/zf/2027-01-09-2/t4.pdf"
   },
   {
    "id": "t5",
    "titel": "Arrays kopieren, geschachtelte Schleifen",
-   "skript": "Kap. 9.6, S. 288–290"
+   "skript": "Kap. 9.6, S. 288–290",
+   "pdf": "data/zf/2027-01-09-2/t5.pdf"
   }
  ],
  "aufgaben": [
