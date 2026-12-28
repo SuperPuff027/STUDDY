@@ -12,31 +12,36 @@
    "id": "t1",
    "titel": "Programmausführung und Speicher",
    "skript": "Kap. 2.1–2.6, S. 20–34",
-   "zusammenfassung": "- SSD: dauerhaft. DRAM: flüchtig, Kondensatoren, muss aufgefrischt werden\n- Jede adressierbare Einheit im DRAM ist 8 Bit groß, die Adressen beginnen bei 0\n- Register: wenige (z. B. 32), SRAM, viel schneller als DRAM\n- Betriebssystem: preemptives Multitasking, User Mode und Kernel Mode"
+   "zusammenfassung": "- SSD: dauerhaft. DRAM: flüchtig, Kondensatoren, muss aufgefrischt werden\n- Jede adressierbare Einheit im DRAM ist 8 Bit groß, die Adressen beginnen bei 0\n- Register: wenige (z. B. 32), SRAM, viel schneller als DRAM\n- Betriebssystem: preemptives Multitasking, User Mode und Kernel Mode",
+   "pdf": "data/zf/2026-12-30-1/t1.pdf"
   },
   {
    "id": "t2",
    "titel": "Toolchain: Präprozessor, Compiler, Linker",
    "skript": "Kap. 3.2, S. 51–68",
-   "zusammenfassung": "- Präprozessor: `#include`, `#define`, Kommentare entfernen, Zeilen spleißen\n- Compiler: lexikalische, syntaktische (Parser) und semantische Analyse, Codeerzeugung\n- Linker: Objektdateien und Bibliotheken zusammenfügen, Loader lädt beim Start\n- `clang -o p p.c` übersetzt, `./p` startet"
+   "zusammenfassung": "- Präprozessor: `#include`, `#define`, Kommentare entfernen, Zeilen spleißen\n- Compiler: lexikalische, syntaktische (Parser) und semantische Analyse, Codeerzeugung\n- Linker: Objektdateien und Bibliotheken zusammenfügen, Loader lädt beim Start\n- `clang -o p p.c` übersetzt, `./p` startet",
+   "pdf": "data/zf/2026-12-30-1/t2.pdf"
   },
   {
    "id": "t3",
    "titel": "Shell und git",
    "skript": "Kap. 2.7 und 3.3, S. 34–50 und 69–72",
-   "zusammenfassung": "- Shell: `pwd`, `cd`, `ls`, `exit`; Built-ins laufen in der Shell selbst, externe Programme als eigener Prozess\n- git: `clone`, `add`, `commit -m`, `pull --rebase`"
+   "zusammenfassung": "- Shell: `pwd`, `cd`, `ls`, `exit`; Built-ins laufen in der Shell selbst, externe Programme als eigener Prozess\n- git: `clone`, `add`, `commit -m`, `pull --rebase`",
+   "pdf": "data/zf/2026-12-30-1/t3.pdf"
   },
   {
    "id": "t4",
    "titel": "Funktionen, Parameter, Rückgabewert",
    "skript": "Kap. 4.1–4.5, S. 73–87",
-   "zusammenfassung": "- Kopf: Rückgabetyp, Name, Parameterliste. Rumpf in geschweiften Klammern\n- `return` beendet die Funktion und liefert den Wert\n- `main` liefert einen `int` an die Shell, 0 bedeutet Erfolg"
+   "zusammenfassung": "- Kopf: Rückgabetyp, Name, Parameterliste. Rumpf in geschweiften Klammern\n- `return` beendet die Funktion und liefert den Wert\n- `main` liefert einen `int` an die Shell, 0 bedeutet Erfolg",
+   "pdf": "data/zf/2026-12-30-1/t4.pdf"
   },
   {
    "id": "t5",
    "titel": "`printf`, Escaping, Kommentare",
    "skript": "Kap. 4.6–4.8, S. 88–111",
-   "zusammenfassung": "- Platzhalter: `%[Flags][Breite][.Genauigkeit][Länge]Umwandlung`\n- `%5d` mindestens 5 Zeichen breit, `%-5d` linksbündig, `%05d` mit Nullen\n- `%.3f` drei Nachkommastellen, `%.2s` höchstens 2 Zeichen\n- Escapes: `\\n`, `\\t`, `\\\\`, `\\\"`, `%%`\n- Kommentare: `/* … */` und `// …`"
+   "zusammenfassung": "- Platzhalter: `%[Flags][Breite][.Genauigkeit][Länge]Umwandlung`\n- `%5d` mindestens 5 Zeichen breit, `%-5d` linksbündig, `%05d` mit Nullen\n- `%.3f` drei Nachkommastellen, `%.2s` höchstens 2 Zeichen\n- Escapes: `\\n`, `\\t`, `\\\\`, `\\\"`, `%%`\n- Kommentare: `/* … */` und `// …`",
+   "pdf": "data/zf/2026-12-30-1/t5.pdf"
   }
  ],
  "aufgaben": [
