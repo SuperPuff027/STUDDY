@@ -11,27 +11,32 @@
   {
    "id": "t1",
    "titel": "Reaktive Eintore, Kennlinien und Beschreibungsformen",
-   "skript": "Kap. 9.1–9.2, S. 179–182"
+   "skript": "Kap. 9.1–9.2, S. 179–182",
+   "pdf": "data/zf/2027-01-18-1/t1.pdf"
   },
   {
    "id": "t2",
    "titel": "Dualität reaktiver Elemente",
-   "skript": "Kap. 9.3, S. 182–184"
+   "skript": "Kap. 9.3, S. 182–184",
+   "pdf": "data/zf/2027-01-18-1/t2.pdf"
   },
   {
    "id": "t3",
    "titel": "Eigenschaften: Linearität, Gedächtnis, Stetigkeit, Verlustfreiheit",
-   "skript": "Kap. 9.4.1–9.4.5, S. 184–189"
+   "skript": "Kap. 9.4.1–9.4.5, S. 184–189",
+   "pdf": "data/zf/2027-01-18-1/t3.pdf"
   },
   {
    "id": "t4",
    "titel": "Energiespeicherung",
-   "skript": "Kap. 9.4.6, S. 189–191"
+   "skript": "Kap. 9.4.6, S. 189–191",
+   "pdf": "data/zf/2027-01-18-1/t4.pdf"
   },
   {
    "id": "t5",
    "titel": "Zusammenschaltung, kapazitive und induktive Mehrtore",
-   "skript": "Kap. 9.5–9.6, S. 191–198"
+   "skript": "Kap. 9.5–9.6, S. 191–198",
+   "pdf": "data/zf/2027-01-18-1/t5.pdf"
   }
  ],
  "aufgaben": [
