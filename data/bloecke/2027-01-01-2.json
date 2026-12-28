@@ -13,32 +13,37 @@
    "titel": "Implizite Typumwandlung",
    "skript": "Kap. 5.7, S. 157–161",
    "lernziel": "Integer Promotion und die übliche arithmetische Umwandlung in einem Ausdruck erkennen.",
-   "zusammenfassung": "- `char`, `short` → `int` vor jeder Rechnung (Integer Promotion)\n- gemischte Typen: Anpassung an den größeren Typ, `int` mit `double` → `double`\n- Vorsicht `signed` mit `unsigned`: `-1 < 1u` ist falsch, weil `-1` zu einem großen `unsigned` wird"
+   "zusammenfassung": "- `char`, `short` → `int` vor jeder Rechnung (Integer Promotion)\n- gemischte Typen: Anpassung an den größeren Typ, `int` mit `double` → `double`\n- Vorsicht `signed` mit `unsigned`: `-1 < 1u` ist falsch, weil `-1` zu einem großen `unsigned` wird",
+   "pdf": "data/zf/2027-01-01-2/t1.pdf"
   },
   {
    "id": "t2",
    "titel": "Explizite Typumwandlung (Cast)",
    "skript": "Kap. 5.7, S. 162–163",
-   "zusammenfassung": "- `(Typ) Ausdruck` wandelt explizit um\n- Gleitkomma → Ganzzahl schneidet in Richtung 0 ab\n- Ganzzahl in kleineren Typ: Es bleiben die unteren Bits"
+   "zusammenfassung": "- `(Typ) Ausdruck` wandelt explizit um\n- Gleitkomma → Ganzzahl schneidet in Richtung 0 ab\n- Ganzzahl in kleineren Typ: Es bleiben die unteren Bits",
+   "pdf": "data/zf/2027-01-01-2/t2.pdf"
   },
   {
    "id": "t3",
    "titel": "Adress- und Dereferenzierungsoperator, Zeigervariable",
    "skript": "Kap. 5.8, S. 164–168",
-   "zusammenfassung": "- `&x` Adresse, `*p` Inhalt, `*&x == x`\n- `void *` kann man nicht dereferenzieren, erst in einen Zeigertyp umwandeln\n- `sizeof` eines Zeigers: 8 Byte auf 64-Bit-Systemen"
+   "zusammenfassung": "- `&x` Adresse, `*p` Inhalt, `*&x == x`\n- `void *` kann man nicht dereferenzieren, erst in einen Zeigertyp umwandeln\n- `sizeof` eines Zeigers: 8 Byte auf 64-Bit-Systemen",
+   "pdf": "data/zf/2027-01-01-2/t3.pdf"
   },
   {
    "id": "t4",
    "titel": "Nullzeiger, Zeigerarithmetik, Byte-Reihenfolge",
    "skript": "Kap. 5.8, S. 169–178",
    "lernziel": "Den Abstand zweier Zeiger in Objekten und in Bytes angeben.",
-   "zusammenfassung": "- `p + k` zeigt `k` Objekte weiter\n- `p2 - p1` zählt Objekte, nicht Bytes\n- Little Endian: niederwertigstes Byte an der kleinsten Adresse\n- `nullptr` (C23) bzw. `NULL` zeigt auf nichts"
+   "zusammenfassung": "- `p + k` zeigt `k` Objekte weiter\n- `p2 - p1` zählt Objekte, nicht Bytes\n- Little Endian: niederwertigstes Byte an der kleinsten Adresse\n- `nullptr` (C23) bzw. `NULL` zeigt auf nichts",
+   "pdf": "data/zf/2027-01-01-2/t4.pdf"
   },
   {
    "id": "t5",
    "titel": "Typqualifizierer `const` und `volatile`",
    "skript": "Kap. 5.9, S. 179–184",
-   "zusammenfassung": "- `const int a`: nicht zuweisbar, nur initialisierbar\n- `const int *p` schützt den Wert, `int *const p` den Zeiger\n- `volatile`: Zugriffe nicht wegoptimieren"
+   "zusammenfassung": "- `const int a`: nicht zuweisbar, nur initialisierbar\n- `const int *p` schützt den Wert, `int *const p` den Zeiger\n- `volatile`: Zugriffe nicht wegoptimieren",
+   "pdf": "data/zf/2027-01-01-2/t5.pdf"
   }
  ],
  "aufgaben": [

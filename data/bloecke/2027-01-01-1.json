@@ -12,33 +12,38 @@
    "id": "t1",
    "titel": "Parameter und Rückgabewert",
    "skript": "Kap. 6.1, S. 185–186",
-   "zusammenfassung": "- Parameter sind lokale Variablen der Funktion, mit den Argumenten initialisiert\n- `return` liefert genau einen Wert; `void` heißt: kein Rückgabewert"
+   "zusammenfassung": "- Parameter sind lokale Variablen der Funktion, mit den Argumenten initialisiert\n- `return` liefert genau einen Wert; `void` heißt: kein Rückgabewert",
+   "pdf": "data/zf/2027-01-01-1/t1.pdf"
   },
   {
    "id": "t2",
    "titel": "Deklaration, Definition, Vorwärtsdeklaration",
    "skript": "Kap. 6.2, S. 187–193",
-   "zusammenfassung": "- Deklaration (Prototyp) `int f(int a);` macht die Funktion bekannt\n- Definition mit Rumpf nur einmal\n- Gleichnamige Funktionen mit anderen Parametern gibt es in C nicht; `_Generic` wählt per Makro nach Typ aus"
+   "zusammenfassung": "- Deklaration (Prototyp) `int f(int a);` macht die Funktion bekannt\n- Definition mit Rumpf nur einmal\n- Gleichnamige Funktionen mit anderen Parametern gibt es in C nicht; `_Generic` wählt per Makro nach Typ aus",
+   "pdf": "data/zf/2027-01-01-1/t2.pdf"
   },
   {
    "id": "t3",
    "titel": "Argumente und Parameter zuordnen",
    "skript": "Kap. 6.3, S. 194",
-   "zusammenfassung": "- Zuordnung nur nach Position, nicht nach Namen"
+   "zusammenfassung": "- Zuordnung nur nach Position, nicht nach Namen",
+   "pdf": "data/zf/2027-01-01-1/t3.pdf"
   },
   {
    "id": "t4",
    "titel": "Call by value und call by reference",
    "skript": "Kap. 6.4, S. 195–199",
    "lernziel": "Erklären, warum eine Funktion eine Variable des Aufrufers nur über ihre Adresse ändern kann.",
-   "zusammenfassung": "- Call by value: Kopie, Änderungen bleiben in der Funktion\n- Call by reference: Adresse übergeben, in der Funktion mit `*p` dereferenzieren"
+   "zusammenfassung": "- Call by value: Kopie, Änderungen bleiben in der Funktion\n- Call by reference: Adresse übergeben, in der Funktion mit `*p` dereferenzieren",
+   "pdf": "data/zf/2027-01-01-1/t4.pdf"
   },
   {
    "id": "t5",
    "titel": "`scanf`: Spezifizierer, Breite, Eingabepuffer",
    "skript": "Kap. 6.5, S. 200–212",
    "lernziel": "Vorhersagen, was nach einer Eingabe im Puffer bleibt, und Puffergrenzen mit der Breite absichern.",
-   "zusammenfassung": "- `%d` `int`, `%hd` `short`, `%f` `float`, `%lf` `double`, `%s` Wort, `%c` Zeichen\n- Immer Adressen übergeben, bei Arrays ist der Name schon die Adresse\n- Breite bei `%s` = Puffergröße − 1\n- `%*d` überliest einen Wert; Rückgabewert = Zahl der zugewiesenen Werte\n- `\" %c\"` überspringt Leerzeichen und `'\\n'` im Puffer"
+   "zusammenfassung": "- `%d` `int`, `%hd` `short`, `%f` `float`, `%lf` `double`, `%s` Wort, `%c` Zeichen\n- Immer Adressen übergeben, bei Arrays ist der Name schon die Adresse\n- Breite bei `%s` = Puffergröße − 1\n- `%*d` überliest einen Wert; Rückgabewert = Zahl der zugewiesenen Werte\n- `\" %c\"` überspringt Leerzeichen und `'\\n'` im Puffer",
+   "pdf": "data/zf/2027-01-01-1/t5.pdf"
   }
  ],
  "aufgaben": [
