@@ -2,70 +2,101 @@
  "id": "2027-01-02-2",
  "datum": "2027-01-02",
  "block": 2,
- "fach": "schaltungstheorie",
- "titel": "Netzwerkgraph, Baum, KCL und KVL",
- "beschreibung": "Du stellst mit einem Baum genau so viele Kirchhoff-Gleichungen auf, wie du brauchst.",
+ "fach": "linalg",
+ "titel": "Gauß, LGS, lineare Unabhängigkeit",
+ "beschreibung": "Du löst jedes lineare Gleichungssystem, auch mit Parameter, und prüfst Vektoren auf Unabhängigkeit.",
  "dauerMin": 120,
  "abfrageVon": "2027-01-01-2",
  "themen": [
   {
    "id": "t1",
-   "titel": "Netzwerkgraph",
-   "skript": "S. 128–129",
+   "titel": "Vektoren und Skalarprodukt",
+   "skript": "Kap. 2–8",
    "pdf": "data/zf/2027-01-02-2/t1.pdf"
   },
   {
    "id": "t2",
-   "titel": "Baumkonzept",
-   "skript": "S. 129–130",
+   "titel": "Gauß-Elimination und Rang",
+   "skript": "Kap. 2–8",
    "pdf": "data/zf/2027-01-02-2/t2.pdf"
   },
   {
    "id": "t3",
-   "titel": "KCL und KVL zu einem Baum",
-   "skript": "S. 130–134",
+   "titel": "Lösungsmenge in Parameterform",
+   "skript": "Kap. 2–8",
    "pdf": "data/zf/2027-01-02-2/t3.pdf"
   },
   {
    "id": "t4",
-   "titel": "Inzidenzmatrizen",
-   "skript": "S. 134–137",
+   "titel": "LGS mit Parameter",
+   "skript": "Kap. 2–8",
    "pdf": "data/zf/2027-01-02-2/t4.pdf"
+  },
+  {
+   "id": "t5",
+   "titel": "Lineare Unabhängigkeit",
+   "skript": "Kap. 2–8",
+   "pdf": "data/zf/2027-01-02-2/t5.pdf"
   }
  ],
  "aufgaben": [
   {
    "id": "a1",
-   "art": "altklausur",
+   "art": "tutor",
    "stufe": "kern",
-   "text": "WS 25/26 W, Aufgabe 1",
-   "pdfSeite": 2,
-   "loesung": true
+   "text": "Übungsblatt 2, Aufgaben 1.1 und 1.2"
   },
   {
    "id": "a2",
-   "art": "altklausur",
+   "art": "tutor",
    "stufe": "kern",
-   "text": "WS 21/22, Aufgabe 1 a bis f",
-   "pdfSeite": 2,
-   "loesung": true
+   "text": "Übungsblatt 3, Aufgaben 1.1 und 1.2"
   },
   {
    "id": "a3",
    "art": "altklausur",
+   "stufe": "kern",
+   "text": "WS 25/26 W, Aufgabe 1 a und b",
+   "pdfSeite": 72,
+   "loesung": true,
+   "quelle": "Heft GOP 1"
+  },
+  {
+   "id": "a4",
+   "art": "altklausur",
    "stufe": "bonus",
-   "text": "Kurzfragen WS 22/23 W, Aufgabe 6",
-   "pdfSeite": 14,
-   "loesung": true
+   "text": "WS 24/25 W, Aufgabe 3",
+   "pdfSeite": 58,
+   "loesung": false,
+   "quelle": "Heft GOP 1"
+  },
+  {
+   "id": "a5",
+   "art": "altklausur",
+   "stufe": "bonus",
+   "text": "WS 24/25, Aufgabe 1 a",
+   "pdfSeite": 54,
+   "loesung": false,
+   "quelle": "Heft GOP 1"
+  },
+  {
+   "id": "a6",
+   "art": "zentraluebung",
+   "stufe": "bonus",
+   "text": "Z2, Aufgaben 1.1 bis 1.4"
   }
  ],
  "zfLinks": [
   {
-   "doc": "st",
-   "seite": 37,
-   "text": "Lange Zusammenfassung S. 37–39"
+   "doc": "la",
+   "seite": 2,
+   "text": "Zusammenfassung S. 2–5"
+  },
+  {
+   "doc": "larez",
+   "seite": 4,
+   "text": "Rezepte 2.1–4.6 (S. 4–9)"
   }
  ],
- "karten": "Lernset Schaltungstheorie, Kapitel „2 Kirchhoff-Gesetze“ und „7 Allgemeine Analyseverfahren“",
- "ablauf": "5 min Abfrage, 10 min Slideshow, 90 min Themen und Aufgaben, 15 min Abschlussabfrage."
+ "ablauf": "5 min Abfrage, 10 min Slideshow, 90 min Themen und Aufgaben, 15 min Abschlussabfrage. Bei alten Klausuren gibt es keine offizielle Lösung. Laut Fachschaft sind die abgedruckten Prüfungen nur ein grober Anhaltspunkt, weil der Lehrstuhl gewechselt hat. Übungsblätter und Zentralübung zählen hier mehr."
 }

@@ -3,40 +3,22 @@
  "datum": "2027-01-07",
  "block": 1,
  "fach": "schaltungstheorie",
- "titel": "Nicht spannungsgesteuerte Elemente in der Knotenspannungsanalyse",
- "beschreibung": "Du wandelst Quellen, Widerstände und Nulloren so um, dass die reduzierte Knotenspannungsanalyse funktioniert. Die Vorbereitung der KSA kam in 14 von 16 Altklausuren vor.",
+ "titel": "Reduzierte Knotenspannungsanalyse",
+ "beschreibung": "Du schreibst die Knotenleitwertsmatrix direkt aus dem Schaltplan hin. Das Thema Analyseverfahren kam in allen 16 Altklausuren vor.",
  "dauerMin": 120,
  "abfrageVon": "2027-01-06-1",
  "themen": [
   {
    "id": "t1",
-   "titel": "Quellenumwandlung",
-   "skript": "Kap. 7.10.1, S. 156–157",
+   "titel": "Reduzierte Knotenspannungsanalyse",
+   "skript": "S. 150–153",
    "pdf": "data/zf/2027-01-07-1/t1.pdf"
   },
   {
    "id": "t2",
-   "titel": "Ohm’sches Gesetz: Widerstand als Leitwert",
-   "skript": "Kap. 7.10.2, S. 157–158",
+   "titel": "Direktes Aufstellen der Knotenleitwertsmatrix",
+   "skript": "S. 153–155",
    "pdf": "data/zf/2027-01-07-1/t2.pdf"
-  },
-  {
-   "id": "t3",
-   "titel": "Dualwandlung mit Gyrator",
-   "skript": "Kap. 7.10.3, S. 158–161",
-   "pdf": "data/zf/2027-01-07-1/t3.pdf"
-  },
-  {
-   "id": "t4",
-   "titel": "Nulloreinbau",
-   "skript": "Kap. 7.10.4, S. 161–162",
-   "pdf": "data/zf/2027-01-07-1/t4.pdf"
-  },
-  {
-   "id": "t5",
-   "titel": "Beispielschaltung",
-   "skript": "Kap. 7.11, S. 162–164",
-   "pdf": "data/zf/2027-01-07-1/t5.pdf"
   }
  ],
  "aufgaben": [
@@ -44,61 +26,39 @@
    "id": "a1",
    "art": "altklausur",
    "stufe": "kern",
-   "text": "WS 24/25 W, Aufgabe 1",
-   "pdfSeite": "2–3",
+   "text": "WS 23/24, Aufgabe 1",
+   "pdfSeite": 2,
    "loesung": true
   },
   {
    "id": "a2",
    "art": "altklausur",
    "stufe": "kern",
-   "text": "WS 23/24 W, Aufgabe 1 e bis h",
-   "pdfSeite": "3–4",
+   "text": "WS 21/22 W, Aufgabe 1 a bis d und f",
+   "pdfSeite": 2,
    "loesung": true
   },
   {
    "id": "a3",
    "art": "altklausur",
    "stufe": "bonus",
-   "text": "WS 21/22, Aufgabe 1 g und h",
-   "pdfSeite": 4,
-   "loesung": true,
-   "themen": [
-    "t4"
-   ]
-  },
-  {
-   "id": "a4",
-   "art": "altklausur",
-   "stufe": "bonus",
-   "text": "WS 22/23, Aufgabe 1 e bis g",
-   "pdfSeite": "3–4",
-   "loesung": true,
-   "themen": [
-    "t3",
-    "t4"
-   ]
-  },
-  {
-   "id": "a5",
-   "art": "altklausur",
-   "stufe": "bonus",
-   "text": "WS 19/20, Aufgabe 1 b und c, falls am 25.12. offen geblieben",
-   "pdfSeite": 2,
-   "loesung": true,
-   "themen": [
-    "t1",
-    "t2"
-   ]
+   "text": "Kurzfragen WS 23/24, Aufgabe 6 ohne f, g und h",
+   "pdfSeite": 15,
+   "loesung": true
   }
  ],
  "zfLinks": [
   {
    "doc": "st",
-   "seite": 44,
-   "text": "Lange Zusammenfassung S. 44–45"
+   "seite": 41,
+   "text": "Lange Zusammenfassung S. 41–43"
+  },
+  {
+   "doc": "st",
+   "seite": 57,
+   "text": "Rezept S. 57"
   }
  ],
  "karten": "Lernset Schaltungstheorie, Kapitel „7 Allgemeine Analyseverfahren“",
- "ablauf": "5 min Abfrage, 10 min Slideshow, 90 min Themen und Aufgaben, 15 min Abschlussabfrage."
+ "ablauf": "5 min Abfrage, 10 min Slideshow, 90 min Themen und Aufgaben, 15 min Abschlussabfrage. Kapitel 7.10 (Quellenumwandlung, Dualwandlung, Nulloreinbau) gehört nicht zu diesem Block."
 }

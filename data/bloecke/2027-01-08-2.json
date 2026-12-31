@@ -2,106 +2,105 @@
  "id": "2027-01-08-2",
  "datum": "2027-01-08",
  "block": 2,
- "fach": "computertechnik",
- "titel": "Cache und Komponenten von Computersystemen",
- "beschreibung": "Du zerlegst Adressen in Schlüssel, Rahmen und Byteauswahl und rechnest Zugriffszeiten aus. Dazu die Wissensfragen aus Aufgabe 1 der Probeklausuren.",
+ "fach": "analysis",
+ "titel": "Differentialrechnung",
+ "beschreibung": "Du leitest sicher ab, findest Extrema und benutzt Mittelwertsatz und L’Hospital.",
  "dauerMin": 120,
  "abfrageVon": "2027-01-07-2",
  "themen": [
   {
    "id": "t1",
-   "titel": "Motivation, Speicherhierarchie, Begriffe",
-   "skript": "Kap. 8.1–8.3, S. 299–304",
+   "titel": "Ableitung und Rechenregeln",
    "pdf": "data/zf/2027-01-08-2/t1.pdf"
   },
   {
    "id": "t2",
-   "titel": "Direkt abgebildeter Cache",
-   "skript": "Kap. 8.4, S. 305–307",
+   "titel": "Extremstellen",
    "pdf": "data/zf/2027-01-08-2/t2.pdf"
   },
   {
    "id": "t3",
-   "titel": "Voll- und set-assoziativer Cache",
-   "skript": "Kap. 8.5–8.6, S. 308–311",
+   "titel": "Mittelwertsatz und Monotonie",
    "pdf": "data/zf/2027-01-08-2/t3.pdf"
   },
   {
    "id": "t4",
-   "titel": "Komponenten: Festplatte, Netzteil, Harvard und von Neumann",
+   "titel": "Umkehrfunktion und Logarithmus",
    "pdf": "data/zf/2027-01-08-2/t4.pdf"
+  },
+  {
+   "id": "t5",
+   "titel": "Regel von L’Hospital",
+   "pdf": "data/zf/2027-01-08-2/t5.pdf"
   }
  ],
  "aufgaben": [
   {
    "id": "a1",
-   "art": "probeklausur",
+   "art": "altklausur",
    "stufe": "kern",
-   "text": "Probeklausur 1, Aufgabe 8: Cache",
-   "pdfSeite": 18,
+   "text": "WS 22/23, Aufgabe 8",
+   "pdfSeite": 4,
    "loesung": true,
-   "themen": [
-    "t1",
-    "t2",
-    "t3"
-   ]
+   "quelle": "Heft GOP 1"
   },
   {
    "id": "a2",
-   "art": "probeklausur",
+   "art": "altklausur",
    "stufe": "kern",
-   "text": "Probeklausur 3, Aufgabe 8: Cachespeicher",
-   "pdfSeite": 20,
+   "text": "WS 23/24, Aufgaben 3 und 7",
+   "pdfSeite": 12,
    "loesung": true,
-   "themen": [
-    "t1",
-    "t2"
-   ]
+   "quelle": "Heft GOP 1"
   },
   {
    "id": "a3",
-   "art": "probeklausur",
+   "art": "altklausur",
    "stufe": "kern",
-   "text": "Probeklausur 5, Aufgabe 7: Cachespeicher",
-   "pdfSeite": 18,
+   "text": "WS 24/25, Aufgabe 3.1",
+   "pdfSeite": 20,
    "loesung": true,
-   "themen": [
-    "t1",
-    "t2"
-   ]
+   "quelle": "Heft GOP 1"
   },
   {
    "id": "a4",
-   "art": "probeklausur",
-   "stufe": "kern",
-   "text": "Probeklausur 1 bis 5, jeweils Aufgabe 1: Komponenten Computer-Systeme",
-   "pdfSeite": 3,
+   "art": "altklausur",
+   "stufe": "bonus",
+   "text": "WS 22/23 W, Aufgabe 7",
+   "pdfSeite": 8,
    "loesung": true,
-   "themen": [
-    "t4"
-   ],
-   "details": "Im Computertechnik-Skript habe ich zu Festplatte, Netzteil und Grafikkarte kein Kapitel gefunden. Die Lösungen der Probeklausuren sind hier die Quelle."
+   "quelle": "Heft GOP 1"
   },
   {
    "id": "a5",
-   "art": "probeklausur",
+   "art": "altklausur",
    "stufe": "bonus",
-   "text": "Probeklausur 2 und 4, Cache-Aufgabe",
-   "pdfSeite": 18,
+   "text": "WS 23/24 W, Aufgaben 2 und 6",
+   "pdfSeite": 16,
    "loesung": true,
-   "themen": [
-    "t1",
-    "t3"
-   ]
+   "quelle": "Heft GOP 1"
+  },
+  {
+   "id": "a6",
+   "art": "altklausur",
+   "stufe": "bonus",
+   "text": "WS 24/25, Aufgabe 5",
+   "pdfSeite": 20,
+   "loesung": true,
+   "quelle": "Heft GOP 1"
   }
  ],
  "zfLinks": [
   {
-   "doc": "ct",
-   "seite": 15,
-   "text": "Zusammenfassung S. 15–16 (Kapitel 8)"
+   "doc": "an5",
+   "seite": 1,
+   "text": "Zusammenfassung Kapitel 5, S. 1–8"
+  },
+  {
+   "doc": "anrez",
+   "seite": 20,
+   "text": "Rezepte 11.1–11.14 (S. 20–23)"
   }
  ],
- "karten": "Lernset Computertechnik, Kapitel „8 Cache“",
  "ablauf": "5 min Abfrage, 10 min Slideshow, 90 min Themen und Aufgaben, 15 min Abschlussabfrage."
 }

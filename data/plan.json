@@ -74,28 +74,11 @@
    "satz": "Gestern ist ausgefallen, der Plan ist um einen Tag geschoben: heute Zweitore und Zahlen."
   },
   {
-   "datum": "2026-12-29",
-   "bloecke": [
-    "2026-12-29-1",
-    "2026-12-29-2"
-   ],
-   "satz": "Induktion und Linearisierung."
-  },
-  {
-   "datum": "2026-12-30",
-   "bloecke": [
-    "2026-12-30-1",
-    "2026-12-30-2"
-   ],
-   "satz": "Programmieren und Lineare Algebra."
-  },
-  {
    "datum": "2026-12-31",
    "bloecke": [
-    "2026-12-31-1",
-    "2026-12-31-2"
+    "2026-12-31-1"
    ],
-   "satz": "Der letzte Lerntag des Jahres: Operationsverstärker und Folgen."
+   "satz": "Der 29. und 30.12. sind ausgefallen. Heute zwei Aufgaben aus der Altklausur WS 20/21, die Blöcke ab dem 29.12. sind um drei Lerntage geschoben."
   },
   {
    "datum": "2027-01-01",
@@ -103,7 +86,7 @@
     "2027-01-01-1",
     "2027-01-01-2"
    ],
-   "satz": "Neujahr, zweimal Programmieren. Der Ruhetag fällt aus, weil der 27.12. nachgeholt wurde."
+   "satz": "Neujahr: Induktion und Linearisierung. Die Abfrage holt den 28.12. zurück."
   },
   {
    "datum": "2027-01-02",
@@ -111,7 +94,7 @@
     "2027-01-02-1",
     "2027-01-02-2"
    ],
-   "satz": "Die Abfrage holt den 1.1. zurück."
+   "satz": "Programmieren und Lineare Algebra."
   },
   {
    "datum": "2027-01-03",
@@ -119,7 +102,7 @@
     "2027-01-03-1",
     "2027-01-03-2"
    ],
-   "satz": "Analysis und Lineare Algebra."
+   "satz": "Operationsverstärker und Folgen."
   },
   {
    "datum": "2027-01-04",
@@ -127,7 +110,7 @@
     "2027-01-04-1",
     "2027-01-04-2"
    ],
-   "satz": "Analyseverfahren und das erste Mal Digitaltechnik."
+   "satz": "Zweimal Programmieren."
   },
   {
    "datum": "2027-01-05",
@@ -135,7 +118,7 @@
     "2027-01-05-1",
     "2027-01-05-2"
    ],
-   "satz": "Datentypen und Differentialrechnung."
+   "satz": "MMIX und Netzwerkgraph."
   },
   {
    "datum": "2027-01-06",
@@ -143,7 +126,7 @@
     "2027-01-06-1",
     "2027-01-06-2"
    ],
-   "satz": "Der letzte Tag der Ferienblöcke."
+   "satz": "Analysis und Lineare Algebra."
   },
   {
    "datum": "2027-01-07",
@@ -151,7 +134,7 @@
     "2027-01-07-1",
     "2027-01-07-2"
    ],
-   "satz": "Kapitel 7.10 und Pipelining. Beide stehen in deinem Plan für diese Woche."
+   "satz": "Analyseverfahren und das erste Mal Digitaltechnik."
   },
   {
    "datum": "2027-01-08",
@@ -159,7 +142,7 @@
     "2027-01-08-1",
     "2027-01-08-2"
    ],
-   "satz": "Ersatzschaltungen, Dualität und Cache."
+   "satz": "Datentypen und Differentialrechnung."
   },
   {
    "datum": "2027-01-09",
@@ -167,7 +150,7 @@
     "2027-01-09-1",
     "2027-01-09-2"
    ],
-   "satz": "Kontrollstrukturen und Arrays. Morgen ist frei."
+   "satz": "Abbildungen und MOSFET. Morgen ist frei."
   },
   {
    "datum": "2027-01-10",
@@ -176,9 +159,33 @@
   {
    "datum": "2027-01-11",
    "bloecke": [
-    "2027-01-11-1"
+    "2027-01-11-1",
+    "2027-01-11-2"
    ],
-   "satz": "Ein Block: Zeichenketten und Strukturen."
+   "satz": "Kapitel 7.10 und Pipelining. Beide stehen in deinem Plan für diese Woche."
+  },
+  {
+   "datum": "2027-01-12",
+   "bloecke": [
+    "2027-01-12-1",
+    "2027-01-12-2"
+   ],
+   "satz": "Ersatzschaltungen, Dualität und Cache."
+  },
+  {
+   "datum": "2027-01-13",
+   "bloecke": [
+    "2027-01-13-1",
+    "2027-01-13-2"
+   ],
+   "satz": "Kontrollstrukturen und Arrays."
+  },
+  {
+   "datum": "2027-01-14",
+   "bloecke": [
+    "2027-01-14-1"
+   ],
+   "satz": "Ein Block: Zeichenketten und Strukturen. Bis zum 18.1. gibt es danach keine festen Blöcke."
   },
   {
    "datum": "2027-01-17",

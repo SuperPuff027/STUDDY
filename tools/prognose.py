@@ -26,7 +26,7 @@ CT = {
             {'text': 'Multiplexer oder Demultiplexer aus Gattern', 'in': [1, 2], 'pkt': '2–3'},
             {'text': 'Überlauf-Erkennung im Zweierkomplement als Schaltung', 'in': [3]},
         ]},
-        {'titel': 'MMIX', 'punkte': [23, 32, 32, 28, 34], 'block': '2027-01-02-1', 'typen': [
+        {'titel': 'MMIX', 'punkte': [23, 32, 32, 28, 34], 'block': '2027-01-05-1', 'typen': [
             {'text': 'Assembler- und Loaderbefehle: LOC, Datenworte anlegen, Namensraum (PREFIX), IS', 'in': [1, 2, 3, 4, 5], 'pkt': '5–8'},
             {'text': 'Befehl in ein 32-Bit-Befehlswort übersetzen (ADD, LDT, JMP, BZ, SLU, LDO, BN, SUB)', 'in': [1, 2, 3, 4, 5], 'pkt': '2–6'},
             {'text': 'Lade- und Speicherbefehle mit Alignment: Speicher- oder Registerinhalt hexadezimal', 'in': [1, 2, 3, 4, 5], 'pkt': '4–9'},
@@ -34,16 +34,16 @@ CT = {
             {'text': 'Funktionsaufruf und Stack: Register sichern, Parameter übergeben', 'in': [1, 2, 3, 4, 5], 'pkt': '4–7'},
             {'text': 'Spezialregister rA und Bitoperationen (Bit setzen, löschen, ändern)', 'in': [3, 4, 5], 'pkt': '4–5'},
         ]},
-        {'titel': 'Pipelining', 'punkte': [14, 16, 12, 14, 12], 'block': '2027-01-07-2', 'typen': [
+        {'titel': 'Pipelining', 'punkte': [14, 16, 12, 14, 12], 'block': '2027-01-11-2', 'typen': [
             {'text': 'Datenkonflikte angeben, Stall oder Forwarding entscheiden', 'in': [1, 2, 3, 4, 5], 'pkt': '4'},
             {'text': 'Inhalt der Pipeline-Register eintragen (mit Forwarding)', 'in': [1, 2, 3, 4, 5], 'pkt': '8'},
             {'text': 'Strukturkonflikt erklären oder auflösen', 'in': [2, 4], 'pkt': '2'},
             {'text': 'Steuerungskonflikt erkennen', 'in': [1], 'pkt': '2'},
         ]},
-        {'titel': 'Universalrechner', 'punkte': [9, 9, 9, 9, 9], 'block': '2027-01-02-1', 'typen': [
+        {'titel': 'Universalrechner', 'punkte': [9, 9, 9, 9, 9], 'block': '2027-01-05-1', 'typen': [
             {'text': 'Speicherinhalt (Steuerwörter) binär für eine Formel eintragen, z. B. $3a - b$', 'in': [1, 2, 3, 4, 5], 'pkt': '9'},
         ]},
-        {'titel': 'Cachespeicher', 'punkte': [8, 9, 11, 7, 9], 'block': '2027-01-08-2', 'typen': [
+        {'titel': 'Cachespeicher', 'punkte': [8, 9, 11, 7, 9], 'block': '2027-01-12-2', 'typen': [
             {'text': 'Cachegröße, Schlüssel- oder Tag-Bits aus Adressbreite berechnen', 'in': [1, 2, 3, 4, 5], 'pkt': '2–3'},
             {'text': 'Adresse zerlegen: welcher Rahmen bzw. welche Rahmengröße (direkt abgebildet)', 'in': [1, 3, 4, 5], 'pkt': '2'},
             {'text': 'Mittlere Zugriffszeit oder Hit-Rate berechnen', 'in': [2, 3, 5], 'pkt': '2'},
@@ -55,7 +55,7 @@ CT = {
             {'text': 'Darstellbare Festkommawerte für gegebene $b$, $r$, $n$ eintragen', 'in': [3, 4], 'pkt': '3'},
             {'text': 'Gleitkomma-Theorie: Schritte der Addition, Abstand benachbarter Zahlen', 'in': [1, 2], 'pkt': '1–2'},
         ]},
-        {'titel': 'Komponenten von Computersystemen', 'punkte': [5, 5, 5, 6, 6], 'block': '2027-01-08-2', 'typen': [
+        {'titel': 'Komponenten von Computersystemen', 'punkte': [5, 5, 5, 6, 6], 'block': '2027-01-12-2', 'typen': [
             {'text': 'Festplatte: Sektor, Sektorgröße, Verwaltungsinformationen', 'in': [1, 3, 4, 5], 'pkt': '1–3'},
             {'text': 'Harvard- gegen von-Neumann-Architektur', 'in': [1, 3, 4], 'pkt': '2'},
             {'text': 'Wo im Prozessor: Befehlsregister, Direktoperanden', 'in': [4, 5], 'pkt': '2'},
@@ -63,7 +63,7 @@ CT = {
             {'text': 'Optischer Datenträger (Pit und Land)', 'in': [2], 'pkt': '1'},
             {'text': 'Grafikkarte: Front- und Back-Buffer', 'in': [3], 'pkt': '2'},
         ]},
-        {'titel': 'Befehlssätze und deren Klassifikation', 'punkte': [4, 0, 3, 0, 0], 'block': '2027-01-02-1', 'typen': [
+        {'titel': 'Befehlssätze und deren Klassifikation', 'punkte': [4, 0, 3, 0, 0], 'block': '2027-01-05-1', 'typen': [
             {'text': 'Load/Store, Register-Register, Ein-/Zwei-/Dreiadressmaschine, CISC gegen RISC', 'in': [1, 3], 'pkt': '3–4'},
         ]},
     ],
@@ -79,7 +79,7 @@ ST = {
     'fenster': {'ab': 9, 'text': 'seit 22/23'},
     'hinweis': 'Aufgabentypen zähle ich in der ganzen Klausur, auch wenn sie nur als Kurzfrage vorkommen. Die Punkte pro Aufgabe zählen nur die Hauptaufgaben. Kurzfragen gibt es seit WS 21/22. Seit WS 24/25 hat die Klausur 75 statt 90 Punkte. WS 19/20 W hatte zusätzlich 1 Punkt „Verhaltenskodex“, der hier fehlt. Die Zuordnung „Zweitor mit nichtlinearem Element“ (21/22) und „Nicht-lineares Zweitor“ (24/25) zu Zweitore ist meine Entscheidung; beide enthalten auch Linearisierung.',
     'aufgaben': [
-        {'titel': 'Analyseverfahren: Netzwerkgraph, KCL/KVL, Tableau, reduzierte KSA', 'punkte': [25, 31, 18, 12, 37, 22, 19, 20, 18, 15, 18, 20, 15, 15, 15, 12], 'block': ['2027-01-02-2', '2027-01-04-1', '2027-01-07-1'], 'typen': [
+        {'titel': 'Analyseverfahren: Netzwerkgraph, KCL/KVL, Tableau, reduzierte KSA', 'punkte': [25, 31, 18, 12, 37, 22, 19, 20, 18, 15, 18, 20, 15, 15, 15, 12], 'block': ['2027-01-05-2', '2027-01-07-1', '2027-01-11-1'], 'typen': [
             {'text': 'Knoteninzidenzmatrix $A$ oder Maschenmatrix $B$ aufstellen (KCL, KVL in Nullraum- oder Bildraumdarstellung)', 'in': [1, 2, 4, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]},
             {'text': 'Schaltung für die reduzierte Knotenspannungsanalyse vorbereiten und Gleichungssystem aufstellen', 'in': [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]},
             {'text': 'Netzwerkgraph zeichnen, Knoten $n$ und Zweige $b$ zählen oder Schaltung aus dem Graphen zeichnen', 'in': [1, 2, 4, 5, 7, 8, 9, 10, 11, 12, 13, 14, 16]},
@@ -109,18 +109,18 @@ ST = {
             {'text': 'Zeitverlauf von Ladung, Fluss, Strom oder Spannung bestimmen', 'in': [3, 6, 8, 9, 10, 11]},
             {'text': 'Reaktives Zweitor beschreiben (Fluss oder Ladung statt Strom und Spannung)', 'in': [14, 16]},
         ]},
-        {'titel': 'Arbeitspunkt, Linearisierung, Newton-Raphson', 'punkte': [26, 0, 0, 0, 0, 0, 0, 0, 0, 0, 16, 16, 0, 14, 15, 15], 'block': '2026-12-29-2', 'typen': [
+        {'titel': 'Arbeitspunkt, Linearisierung, Newton-Raphson', 'punkte': [26, 0, 0, 0, 0, 0, 0, 0, 0, 0, 16, 16, 0, 14, 15, 15], 'block': '2027-01-01-2', 'typen': [
             {'text': 'Nichtlineares Element im Arbeitspunkt linearisieren', 'in': list(range(1, 17))},
             {'text': 'Arbeitspunkt bestimmen, graphisch oder rechnerisch', 'in': [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 13, 14, 15, 16]},
             {'text': 'Kleinsignal-Ersatzschaltbild zeichnen', 'in': [4, 7, 8, 9, 13, 14, 16]},
             {'text': 'Newton-Raphson: Jacobimatrix, ein Iterationsschritt', 'in': [1, 4, 11, 12]},
         ]},
-        {'titel': 'Eintore, Zweipolersatzschaltung, Kennlinien', 'punkte': [0, 29, 23, 0, 0, 0, 18, 8, 0, 0, 0, 0, 27, 11, 0, 0], 'block': '2027-01-08-1', 'typen': [
+        {'titel': 'Eintore, Zweipolersatzschaltung, Kennlinien', 'punkte': [0, 29, 23, 0, 0, 0, 18, 8, 0, 0, 0, 0, 27, 11, 0, 0], 'block': '2027-01-12-1', 'typen': [
             {'text': 'Dualwandlung: duales Eintor oder Netzwerk zeichnen', 'in': [1, 2, 3, 5, 7, 8, 9, 10, 12, 13, 14, 16]},
             {'text': 'Zweipolersatzschaltung: Leerlaufspannung, Kurzschlussstrom, Innenwiderstand, Thévenin oder Norton', 'in': [1, 2, 3, 5, 7, 8, 9, 11, 12, 14, 16]},
             {'text': 'Kennlinie graphisch: Kennlinienaddition, Diodenkennlinie, Quellkennlinie eintragen', 'in': [1, 2, 3, 7, 8, 11, 13, 14, 15, 16]},
         ]},
-        {'titel': 'Operationsverstärker', 'punkte': [0, 0, 0, 27, 11, 0, 8, 12, 8, 13, 0, 11, 0, 0, 13, 0], 'block': '2026-12-31-1', 'typen': [
+        {'titel': 'Operationsverstärker', 'punkte': [0, 0, 0, 27, 11, 0, 8, 12, 8, 13, 0, 11, 0, 0, 13, 0], 'block': '2027-01-03-1', 'typen': [
             {'text': 'Operationsverstärker kommt vor (Hauptaufgabe oder Kurzfrage)', 'in': [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15]},
             {'text': 'Bereich bestimmen: linear, positive oder negative Sättigung, Geltungsbereich der Eingangsspannung', 'in': [4, 5, 7, 8, 10, 11, 12, 14, 15]},
             {'text': 'Ersatzschaltbild für die Sättigung oder Übertragungskennlinie zeichnen', 'in': [5, 7, 8, 12, 15]},
@@ -137,14 +137,14 @@ DT = {
     'klausuren': ['21/22', '21/22 W', '22/23', '22/23 W', '23/24', '23/24 W', '24/25', '24/25 W', '25/26', '25/26 W'],
     'hinweis': 'Aufgabentypen zähle ich in der ganzen Klausur. Gemischte Aufgaben habe ich nach ihrem Schwerpunkt einsortiert: „Schaltungsentwurf“ mit CMOS-Teil steht bei Kombinatorik, „Realisierung“ (MOSFET und Inverter) bei MOSFET. „Basics“ 22/23 W und „Allgemeine Fragen“ 25/26 sind Ankreuzfragen.',
     'aufgaben': [
-        {'titel': 'Logikminimierung: Karnaugh, Quine, McCluskey', 'punkte': [13, 23, 11, 9, 15, 16, 16, 16, 12, 11], 'block': '2027-01-04-2', 'typen': [
+        {'titel': 'Logikminimierung: Karnaugh, Quine, McCluskey', 'punkte': [13, 23, 11, 9, 15, 16, 16, 16, 12, 11], 'block': '2027-01-07-2', 'typen': [
             {'text': 'Karnaugh-Diagramm zu DMF oder KMF', 'in': list(range(1, 11))},
             {'text': 'Quine-Tabelle: Primimplikanten oder Primimplikate bestimmen', 'in': [1, 2, 3, 4, 5, 7, 8, 9]},
             {'text': 'McCluskey-Überdeckungstabelle: Kerne, Dominanzen, Kosten', 'in': [1, 2, 3, 5, 6, 8, 9, 10]},
             {'text': 'Kernprimimplikant gegen Primimplikant erklären oder bestimmen', 'in': [1, 4, 5, 6, 7, 8, 9]},
             {'text': 'Don’t-Cares bei der Minimierung', 'in': [8]},
         ]},
-        {'titel': 'Boolesche Algebra', 'punkte': [8, 12, 7, 12, 13, 14, 10, 11, 9, 8], 'block': '2027-01-04-2', 'typen': [
+        {'titel': 'Boolesche Algebra', 'punkte': [8, 12, 7, 12, 13, 14, 10, 11, 9, 8], 'block': '2027-01-07-2', 'typen': [
             {'text': 'Normalform aufstellen oder benennen (DNF, KNF, KDNF, KKNF, Min- oder Maxterme)', 'in': list(range(1, 11))},
             {'text': 'Gatterschaltbild zu einer Funktion zeichnen', 'in': [4, 5, 6, 7, 8, 9, 10]},
             {'text': 'Kofaktoren bilden oder Shannon-Aussage prüfen', 'in': [1, 2, 4, 5, 9, 10]},
@@ -160,7 +160,7 @@ DT = {
             {'text': 'Pipelineregister einfügen oder Platzierung bewerten', 'in': [1, 2, 3, 6, 7, 8, 9, 10]},
             {'text': 'Registertyp R1 oder R2 für die Pipelinestufe wählen', 'in': [7, 10]},
         ]},
-        {'titel': 'CMOS-Logik', 'punkte': [15, 9, 0, 19, 0, 0, 9, 9, 8, 11], 'block': '2027-01-06-2', 'typen': [
+        {'titel': 'CMOS-Logik', 'punkte': [15, 9, 0, 19, 0, 0, 9, 9, 8, 11], 'block': '2027-01-09-2', 'typen': [
             {'text': 'Transistorschaltung zu einer Funktion zeichnen oder Pull-Up-/Pull-Down-Netz ergänzen', 'in': list(range(1, 11))},
             {'text': 'Verzögerungszeiten oder Zeitdiagramm mit Flanken', 'in': [1, 2, 4, 5, 6, 9, 10]},
             {'text': 'Logikfunktion aus der Transistorschaltung ablesen', 'in': [1, 4, 6, 7, 10]},
@@ -173,7 +173,7 @@ DT = {
             {'text': 'Wahrheitstabelle für eine beschriebene Schaltung aufstellen (Zähler, Komparator, Parity)', 'in': [1, 2, 3]},
             {'text': 'Addierer: Propagate und Generate, Verzögerung bis zum Ergebnis', 'in': [1, 3, 9]},
         ]},
-        {'titel': 'MOSFET', 'punkte': [4, 5, 9, 0, 10, 8, 5, 8, 7, 7], 'block': '2027-01-06-2', 'typen': [
+        {'titel': 'MOSFET', 'punkte': [4, 5, 9, 0, 10, 8, 5, 8, 7, 7], 'block': '2027-01-09-2', 'typen': [
             {'text': 'Aufbau: Anschlüsse, Dotierung, Typ, Ladungsträger', 'in': [1, 2, 3, 5, 6, 7, 8, 9, 10]},
             {'text': 'Arbeitsbereich bestimmen und begründen', 'in': [2, 3, 4, 6, 7, 8, 9]},
             {'text': 'Kanal einzeichnen', 'in': [5, 7, 8, 9]},

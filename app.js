@@ -243,7 +243,9 @@
     if (hasVorab(b)) q.push(btn('vorab', 'Abfrage vorher', s.vorab));
     if ((b.folien || []).length) q.push(btn('folien', 'Slideshow', s.seen));
     if ((b.fragen || []).length) q.push(btn('quiz', 'Abschlussabfrage', s.quiz));
-    return q.length ? `<div class="quick">${q.join('')}</div>` : '<div class="quick none">Slideshow und Abfrage für diesen Block kommen noch.</div>';
+    if (q.length) return `<div class="quick">${q.join('')}</div>`;
+    if (!(b.themen || []).length) return '<div class="quick none">Altklausur-Tag: keine Slideshow und keine Abfrage. Die Aufgaben stehen im Block.</div>';
+    return '<div class="quick none">Slideshow und Abfrage für diesen Block kommen noch.</div>';
   }
   function renderToday() {
     const d = today(), t = dayInfo(d);

@@ -2,94 +2,211 @@
  "id": "2027-01-07-2",
  "datum": "2027-01-07",
  "block": 2,
- "fach": "computertechnik",
- "titel": "Pipelining",
- "beschreibung": "Du erkennst Konflikte in der MMIX-Pipeline und trägst die Pipeline-Register ein. Pipelining kam in allen 5 Probeklausuren vor.",
+ "fach": "digitaltechnik",
+ "titel": "Boolesche Algebra, Normalformen, Logikminimierung",
+ "beschreibung": "Du bringst eine Funktion in Normalform und minimierst sie mit Karnaugh oder Quine-McCluskey.",
  "dauerMin": 120,
  "abfrageVon": "2027-01-06-2",
  "themen": [
   {
    "id": "t1",
-   "titel": "Pipelining-Datenpfad",
-   "skript": "Kap. 7.1, S. 282–284",
+   "titel": "Gesetze der Booleschen Algebra",
+   "skript": "S. 13–15 (PDF S. 23–25)",
    "pdf": "data/zf/2027-01-07-2/t1.pdf"
   },
   {
    "id": "t2",
-   "titel": "Datenkonflikte, Stall und Forwarding",
-   "skript": "Kap. 7.2, S. 285–293",
+   "titel": "Kofaktoren und Shannon-Expansion",
+   "skript": "S. 16–17 (PDF S. 26–27)",
    "pdf": "data/zf/2027-01-07-2/t2.pdf"
   },
   {
    "id": "t3",
-   "titel": "Strukturkonflikte",
-   "skript": "Kap. 7.2, S. 294–295",
+   "titel": "KDNF und KKNF",
+   "skript": "S. 17–19 (PDF S. 27–29)",
    "pdf": "data/zf/2027-01-07-2/t3.pdf"
   },
   {
    "id": "t4",
-   "titel": "Steuerungskonflikte",
-   "skript": "Kap. 7.2, S. 296–298",
+   "titel": "Karnaugh-Diagramm, DMF und KMF",
+   "skript": "S. 45–46 (PDF S. 55–56)",
    "pdf": "data/zf/2027-01-07-2/t4.pdf"
+  },
+  {
+   "id": "t5",
+   "titel": "Quine-McCluskey und Überdeckungstabelle",
+   "skript": "Vorlesung Logikoptimierung Teil 3 (9.11.)",
+   "pdf": "data/zf/2027-01-07-2/t5.pdf"
   }
  ],
  "aufgaben": [
   {
    "id": "a1",
-   "art": "probeklausur",
+   "art": "altklausur",
    "stufe": "kern",
-   "text": "Probeklausur 1, Aufgabe 7: Pipelining",
-   "pdfSeite": "16–17",
-   "loesung": true
+   "text": "WS 24/25, Aufgabe 1",
+   "pdfSeite": 2,
+   "loesung": true,
+   "quelle": "dt2425_exam.pdf"
   },
   {
    "id": "a2",
-   "art": "probeklausur",
+   "art": "altklausur",
    "stufe": "kern",
-   "text": "Probeklausur 2, Aufgabe 6: Pipelining",
-   "pdfSeite": "16–17",
+   "text": "WS 24/25, Aufgabe 2",
+   "pdfSeite": 3,
    "loesung": true,
-   "themen": [
-    "t2",
-    "t3"
-   ]
+   "quelle": "dt2425_exam.pdf"
   },
   {
    "id": "a3",
-   "art": "probeklausur",
+   "art": "altklausur",
    "stufe": "kern",
-   "text": "Probeklausur 4, Aufgabe 6: Pipelining",
-   "pdfSeite": "16–17",
+   "text": "WS 25/26 W, Aufgabe 2",
+   "pdfSeite": 3,
+   "loesung": true,
+   "quelle": "dt2526_exam_wdh.pdf"
+  },
+  {
+   "id": "a4",
+   "art": "zentraluebung",
+   "stufe": "kern",
+   "text": "ZÜ 5: Quine-McCluskey, Aufgaben 8 bis 10",
+   "pdfSeite": 18,
    "loesung": true,
    "themen": [
+    "t5"
+   ],
+   "quelle": "Aufgabenskript",
+   "details": "Lösung in der Musterlösung zu ZÜ 5. Deine Mitschrift dazu: Z_05_Mitschrift."
+  },
+  {
+   "id": "a5",
+   "art": "altklausur",
+   "stufe": "bonus",
+   "text": "WS 23/24, Aufgaben 1 und 2",
+   "pdfSeite": "2–3",
+   "loesung": true,
+   "quelle": "dt2324_exam.pdf"
+  },
+  {
+   "id": "a6",
+   "art": "altklausur",
+   "stufe": "bonus",
+   "text": "WS 25/26 W, Aufgabe 1",
+   "pdfSeite": 2,
+   "loesung": true,
+   "quelle": "dt2526_exam_wdh.pdf"
+  },
+  {
+   "id": "a7",
+   "art": "zentraluebung",
+   "stufe": "bonus",
+   "text": "ZÜ 1: De Morgan und Gesetze, Aufgaben 1 und 2",
+   "pdfSeite": 8,
+   "loesung": true,
+   "themen": [
+    "t1"
+   ],
+   "quelle": "Aufgabenskript"
+  },
+  {
+   "id": "a8",
+   "art": "zentraluebung",
+   "stufe": "bonus",
+   "text": "ZÜ 2: Boolesche Funktionen, Kofaktoren, Expansion, Aufgaben 8 bis 14",
+   "pdfSeite": "9–10",
+   "loesung": true,
+   "themen": [
+    "t2"
+   ],
+   "quelle": "Aufgabenskript"
+  },
+  {
+   "id": "a9",
+   "art": "zentraluebung",
+   "stufe": "bonus",
+   "text": "ZÜ 3: Entwurf einer Schaltung, KKNF und KDNF, Aufgaben 3 bis 7",
+   "pdfSeite": "8–9",
+   "loesung": true,
+   "themen": [
+    "t3"
+   ],
+   "quelle": "Aufgabenskript"
+  },
+  {
+   "id": "a10",
+   "art": "zentraluebung",
+   "stufe": "bonus",
+   "text": "ZÜ 4: Nomenklatur und Karnaugh-Diagramm, Aufgaben 1 bis 7",
+   "pdfSeite": 17,
+   "loesung": true,
+   "themen": [
+    "t4"
+   ],
+   "quelle": "Aufgabenskript"
+  },
+  {
+   "id": "a11",
+   "art": "tutor",
+   "stufe": "bonus",
+   "text": "TÜ 1: Boolesche Algebra, Aufgaben 1 und 2",
+   "pdfSeite": 30,
+   "loesung": true,
+   "themen": [
+    "t1"
+   ],
+   "quelle": "Aufgabenskript"
+  },
+  {
+   "id": "a12",
+   "art": "tutor",
+   "stufe": "bonus",
+   "text": "TÜ 2 bis 4: Bereichsprüfung einer 4-Bit-Zahl",
+   "pdfSeite": "30 und 37",
+   "loesung": true,
+   "themen": [
+    "t3",
+    "t4"
+   ],
+   "quelle": "Aufgabenskript"
+  },
+  {
+   "id": "a13",
+   "art": "tutor",
+   "stufe": "bonus",
+   "text": "TÜ 5: Majority Gate",
+   "pdfSeite": 38,
+   "loesung": true,
+   "themen": [
+    "t4"
+   ],
+   "quelle": "Aufgabenskript"
+  },
+  {
+   "id": "a14",
+   "art": "tutor",
+   "stufe": "bonus",
+   "text": "Extrablätter 1 bis 3: Boole",
+   "loesung": true,
+   "themen": [
+    "t1",
     "t2",
     "t3"
    ]
   },
   {
-   "id": "a4",
-   "art": "probeklausur",
+   "id": "a15",
+   "art": "tutor",
    "stufe": "bonus",
-   "text": "Probeklausur 3, Aufgabe 7: Pipelining",
-   "pdfSeite": "18–19",
-   "loesung": true
-  },
-  {
-   "id": "a5",
-   "art": "probeklausur",
-   "stufe": "bonus",
-   "text": "Probeklausur 5, Aufgabe 6: Pipelining",
-   "pdfSeite": "16–17",
-   "loesung": true
+   "text": "Extrablätter 3 und 4: Minimierung",
+   "loesung": true,
+   "themen": [
+    "t4",
+    "t5"
+   ]
   }
  ],
- "zfLinks": [
-  {
-   "doc": "ct",
-   "seite": 14,
-   "text": "Zusammenfassung S. 14–15 (Kapitel 7)"
-  }
- ],
- "karten": "Lernset Computertechnik, Kapitel „7 Pipelining“",
- "ablauf": "5 min Abfrage, 10 min Slideshow, 90 min Themen und Aufgaben, 15 min Abschlussabfrage."
+ "karten": "Lernset Digitaltechnik, Kapitel 2.1, 2.2, 2.3 und 4.1",
+ "ablauf": "5 min Abfrage, 10 min Slideshow, 90 min Themen und Aufgaben, 15 min Abschlussabfrage. Skriptseiten aus dem Skript-Text (Teil II), die PDF-Seite ist jeweils 10 höher."
 }

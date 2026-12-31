@@ -95,7 +95,7 @@ block('2026-12-25', 1, 'schaltungstheorie', 'Altklausur Schaltungstheorie WS 19/
           au('a3', 'altklausur', 'WS 19/20, Aufgabe 1 a und d bis g (9 Punkte)', pdf='2–3', loesung=True,
              details='d und f gehen ohne b und c, weil die Gleichung dazu in der Angabe steht.'),
           au('a4', 'altklausur', 'WS 19/20, Aufgabe 1 b und c (9 Punkte)', 'bonus', pdf=2, loesung=True,
-             details='Braucht die Quellenumwandlung und die Umwandlung der stromgesteuerten Quelle aus Kapitel 7.10. Sonst am 7.1.'),
+             details='Braucht die Quellenumwandlung und die Umwandlung der stromgesteuerten Quelle aus Kapitel 7.10. Sonst am 11.1.'),
       ])
 
 # ---------------------------------------------------------------- Schaltungstheorie
@@ -113,7 +113,7 @@ block('2026-12-28', 1, 'schaltungstheorie', 'Zweitore und Mehrtore',
       ], zfLinks=[zl('st', 17, 'Lange Zusammenfassung S. 17–27'), zl('st', 34, 'Lange Zusammenfassung S. 34–37')],
       karten='Lernset Schaltungstheorie, Kapitel „4 Resistive Zweitore“ und „6 Resistive Mehrtore“', ablauf=ABLAUF)
 
-block('2026-12-29', 2, 'schaltungstheorie', 'Linearisierung und Kleinsignal',
+block('2027-01-01', 2, 'schaltungstheorie', 'Linearisierung und Kleinsignal',
       'Du findest den Arbeitspunkt einer nichtlinearen Schaltung und ersetzt sie dort durch eine lineare.', [
           th('t1', 'Arbeitspunkt', 'S. 41–43', 'Den Arbeitspunkt grafisch als Schnittpunkt zweier Kennlinien und rechnerisch bestimmen.'),
           th('t2', 'Großsignalanalyse', 'S. 43–46', 'Mit stückweise linearen Kennlinien Bereiche durchprobieren und den gültigen finden.'),
@@ -127,7 +127,7 @@ block('2026-12-29', 2, 'schaltungstheorie', 'Linearisierung und Kleinsignal',
       ], zfLinks=[zl('st', 14, 'Lange Zusammenfassung S. 14–16'), zl('st', 20, 'Lange Zusammenfassung S. 20'), zl('st', 57, 'Rezept S. 57')],
       karten='Lernset Schaltungstheorie, Kapitel „3 Resistive Eintore“ und „4 Resistive Zweitore“', ablauf=ABLAUF)
 
-block('2026-12-31', 1, 'schaltungstheorie', 'Operationsverstärker',
+block('2027-01-03', 1, 'schaltungstheorie', 'Operationsverstärker',
       'Du analysierst OpAmp-Schaltungen im linearen Bereich und in beiden Sättigungen.', [
           th('t1', 'Modell und drei Bereiche', 'S. 94–98'),
           th('t2', 'Nullormodell', 'S. 98–99'),
@@ -142,7 +142,7 @@ block('2026-12-31', 1, 'schaltungstheorie', 'Operationsverstärker',
       ], zfLinks=[zl('st', 27, 'Lange Zusammenfassung S. 27–33'), zl('st', 57, 'Rezept S. 57')],
       karten='Lernset Schaltungstheorie, Kapitel „5 Operationsverstärker“', ablauf=ABLAUF)
 
-block('2027-01-02', 2, 'schaltungstheorie', 'Netzwerkgraph, Baum, KCL und KVL',
+block('2027-01-05', 2, 'schaltungstheorie', 'Netzwerkgraph, Baum, KCL und KVL',
       'Du stellst mit einem Baum genau so viele Kirchhoff-Gleichungen auf, wie du brauchst.', [
           th('t1', 'Netzwerkgraph', 'S. 128–129'),
           th('t2', 'Baumkonzept', 'S. 129–130'),
@@ -155,7 +155,7 @@ block('2027-01-02', 2, 'schaltungstheorie', 'Netzwerkgraph, Baum, KCL und KVL',
       ], zfLinks=[zl('st', 37, 'Lange Zusammenfassung S. 37–39')],
       karten='Lernset Schaltungstheorie, Kapitel „2 Kirchhoff-Gesetze“ und „7 Allgemeine Analyseverfahren“', ablauf=ABLAUF)
 
-block('2027-01-04', 1, 'schaltungstheorie', 'Reduzierte Knotenspannungsanalyse',
+block('2027-01-07', 1, 'schaltungstheorie', 'Reduzierte Knotenspannungsanalyse',
       'Du schreibst die Knotenleitwertsmatrix direkt aus dem Schaltplan hin. Das Thema Analyseverfahren kam in allen 16 Altklausuren vor.', [
           th('t1', 'Reduzierte Knotenspannungsanalyse', 'S. 150–153'),
           th('t2', 'Direktes Aufstellen der Knotenleitwertsmatrix', 'S. 153–155'),
@@ -189,7 +189,7 @@ block('2026-12-28', 2, 'computertechnik', 'Zahlendarstellung und arithmetische S
       karten='Lernset Computertechnik, Kapitel „2 Darstellung von Zahlen und Zeichen“ und „3 Arithmetische Schaltungen“',
       ablauf=ABLAUF + ' Probeklausur 5 bleibt für Februar als frische Generalprobe übrig.')
 
-block('2026-12-30', 1, 'programmieren', 'Funktionen und Programmaufbau',
+block('2027-01-02', 1, 'programmieren', 'Funktionen und Programmaufbau',
       'Du verstehst den Weg vom Quellcode zum laufenden Programm und schreibst eigene Funktionen in C.', [
           th('t1', 'Programmausführung und Speicher', 'Kap. 2.1–2.6, S. 20–34'),
           th('t2', 'Toolchain: Präprozessor, Compiler, Linker', 'Kap. 3.2, S. 51–68'),
@@ -204,7 +204,7 @@ block('2026-12-30', 1, 'programmieren', 'Funktionen und Programmaufbau',
       ], zfLinks=[zl('pr24', 1, 'Zusammenfassung Kapitel 2–4'), zl('praufg', 3, 'Programmieraufgaben 04: was zu tun ist (S. 3–11)'), zl('prsyn', 6, 'C-Syntax: printf (S. 6)')],
       karten='Lernset Programmierpraktikum, Kapitel 2 bis 4, dazu „Funktionen, Arrays, Zeiger, Strukturen“', ablauf=ABLAUF + ' Skriptseiten sind die gedruckten im Skript „Programmieren in C“, die PDF-Seite ist jeweils 12 kleiner.')
 
-block('2027-01-02', 1, 'computertechnik', 'Universalrechner, Befehlssätze und MMIX',
+block('2027-01-05', 1, 'computertechnik', 'Universalrechner, Befehlssätze und MMIX',
       'Du liest und schreibst kurze MMIX-Programme und weißt, was der Prozessor dabei tut.', [
           th('t1', 'Universalrechner und Befehlsablauf', 'Kap. 4, S. 119–142'),
           th('t2', 'Befehlssatz-Klassen: CISC, RISC, Adressmaschinen', 'Kap. 5, S. 143–145'),
@@ -223,7 +223,7 @@ block('2027-01-02', 1, 'computertechnik', 'Universalrechner, Befehlssätze und M
       ], zfLinks=[zl('ct', 7, 'Zusammenfassung S. 7–13 (Kapitel 4 bis 6)')],
       karten='Lernset Computertechnik, Kapitel „4 Universalrechner“, „5 Befehlssätze und deren Klassifikation“, „6 MMIX-Prozessor“', ablauf=ABLAUF)
 
-block('2027-01-05', 1, 'programmieren', 'Datentypen und Variablen',
+block('2027-01-08', 1, 'programmieren', 'Datentypen und Variablen',
       'Du wählst den richtigen Datentyp und weißt, wie Werte im Speicher liegen.', [
           th('t1', 'Objekt, Deklaration, Definition', 'Kap. 5.1–5.3, S. 112–116'),
           th('t2', 'Ganzzahl- und Gleitkommatypen', 'Kap. 5.4, S. 117–131'),
@@ -271,7 +271,7 @@ block('2026-12-26', 2, 'computertechnik', 'Mikrocontroller: Ports, Interrupts, T
           au('a5', 'praktikum', 'Mikrocontroller-Aufgabe 11_drehgeber_servo: Servo mit PWM', 'bonus', quelle='Mikrocontroller S. 63–73', themen=['t6']),
       ], ablauf=ABLAUF + ' Laut Programmier-Skript (Kap. 1.5) wird Mikrocontroller im Teil Computertechnik geprüft und hat einen deutlich kleineren Anteil. Das LCD-Kapitel (Mikrocontroller Kap. 4) ist hier nicht eingeplant.')
 
-block('2027-01-01', 1, 'programmieren', 'Funktionen, call by reference und `scanf`',
+block('2027-01-04', 1, 'programmieren', 'Funktionen, call by reference und `scanf`',
       'Du schreibst Funktionen mit Parametern und Zeigern und liest Eingaben sicher mit `scanf` ein.', [
           th('t1', 'Parameter und Rückgabewert', 'Kap. 6.1, S. 185–186'),
           th('t2', 'Deklaration, Definition, Vorwärtsdeklaration', 'Kap. 6.2, S. 187–193'),
@@ -286,7 +286,7 @@ block('2027-01-01', 1, 'programmieren', 'Funktionen, call by reference und `scan
           au('a5', 'praktikum', 'Programmieraufgaben 06.05 k–m: mehrere Spezifizierer, Zuweisungsunterdrückung', quelle='Skript S. 210–212', themen=['t5']),
       ], karten='Lernset Programmierpraktikum, Kapitel „printf, scanf, Escapes“ und „Funktionen, Arrays, Zeiger, Strukturen“', ablauf=PRA)
 
-block('2027-01-01', 2, 'programmieren', 'Typumwandlung, Zeiger, `const`',
+block('2027-01-04', 2, 'programmieren', 'Typumwandlung, Zeiger, `const`',
       'Du sagst voraus, wann C still umwandelt, und rechnest sicher mit Adressen und Zeigern.', [
           th('t1', 'Implizite Typumwandlung', 'Kap. 5.7, S. 157–161', 'Integer Promotion und die übliche arithmetische Umwandlung in einem Ausdruck erkennen.'),
           th('t2', 'Explizite Typumwandlung (Cast)', 'Kap. 5.7, S. 162–163'),
@@ -300,7 +300,7 @@ block('2027-01-01', 2, 'programmieren', 'Typumwandlung, Zeiger, `const`',
           au('a4', 'praktikum', 'Programmieraufgaben 05.09 a–f: `const` mit Zeigern, `volatile` im Maschinencode', 'bonus', quelle='Skript S. 179–183', themen=['t5']),
       ], karten='Lernset Programmierpraktikum, Kapitel „Funktionen, Arrays, Zeiger, Strukturen“', ablauf=PRA)
 
-block('2027-01-09', 1, 'programmieren', 'Kontrollstrukturen',
+block('2027-01-13', 1, 'programmieren', 'Kontrollstrukturen',
       'Du schreibst Verzweigungen und Schleifen ohne Nachschlagen und deckst alle Fälle ab.', [
           th('t1', '`if`, `else` und `switch`', 'Kap. 8.1–8.2, S. 237–246', 'Alle Fälle einer Verzweigung abdecken und `break` im `switch` richtig setzen.'),
           th('t2', 'Schleifen, `break`, `continue`', 'Kap. 8.3–8.6, S. 247–256', '`while`, `do-while` und `for` ineinander umschreiben.'),
@@ -312,7 +312,7 @@ block('2027-01-09', 1, 'programmieren', 'Kontrollstrukturen',
           au('a4', 'praktikum', 'Programmieraufgabe 08.03 b: `while`-Schleife im Maschinencode', 'bonus', quelle='Skript S. 248–249', themen=['t2']),
       ], karten='Lernset Programmierpraktikum, Kapitel „Kontrollstrukturen“', ablauf=PRA)
 
-block('2027-01-09', 2, 'programmieren', 'Arrays',
+block('2027-01-13', 2, 'programmieren', 'Arrays',
       'Du legst Arrays an, durchläufst sie in Funktionen und rechnest Adressen mehrdimensionaler Arrays aus.', [
           th('t1', 'Deklaration und Initialisierung', 'Kap. 9.1–9.2, S. 257–260'),
           th('t2', 'Adress-Arithmetik und mehrdimensionale Arrays', 'Kap. 9.3, S. 261–265', 'Die Adresse eines Elements aus Startadresse, Index und Elementgröße berechnen.'),
@@ -327,7 +327,7 @@ block('2027-01-09', 2, 'programmieren', 'Arrays',
           au('a5', 'praktikum', 'Programmieraufgaben 09.06 a–d: Arrays kopieren, Duplikate', quelle='Skript S. 288–290', themen=['t5']),
       ], karten='Lernset Programmierpraktikum, Kapitel „Funktionen, Arrays, Zeiger, Strukturen“', ablauf=PRA)
 
-block('2027-01-11', 1, 'programmieren', 'Zeichenketten und Strukturen',
+block('2027-01-14', 1, 'programmieren', 'Zeichenketten und Strukturen',
       'Du schreibst die Standardfunktionen für Zeichenketten selbst und arbeitest mit Strukturen.', [
           th('t1', 'Zeichenketten mit eigenen Funktionen bearbeiten', 'Kap. 9.7, S. 291–304', '`strlen`, `strcpy`, `strcat`, `strcmp`, `strchr` und `strrchr` ohne Bibliothek schreiben.'),
           th('t2', '`sscanf` und Dateien einlesen', 'Kap. 9.7, S. 305–307'),
@@ -344,7 +344,7 @@ block('2027-01-11', 1, 'programmieren', 'Zeichenketten und Strukturen',
 
 # ---------------------------------------------------------------- Analysis 1
 HEFT = 'Heft GOP 1'
-block('2026-12-29', 1, 'analysis', 'Induktion, Supremum, komplexe Zahlen',
+block('2027-01-01', 1, 'analysis', 'Induktion, Supremum, komplexe Zahlen',
       'Du führst Induktionsbeweise sauber in drei Schritten und rechnest sicher mit komplexen Zahlen.', [
           th('t1', 'Vollständige Induktion', None, 'Anfang, Annahme und Schritt sauber trennen und die Annahme im Schritt sichtbar benutzen.', [zl('anrez', 3, 'Rezepte 2.1–2.7 (S. 3–5)')]),
           th('t2', 'Supremum, Infimum, Maximum, Minimum', None, 'Schranken einer Menge bestimmen und begründen, ob sup und inf angenommen werden.', [zl('anrez', 10, 'Rezept 5.1 (S. 10)')]),
@@ -362,7 +362,7 @@ block('2026-12-29', 1, 'analysis', 'Induktion, Supremum, komplexe Zahlen',
           au('a9', 'tutor', 'Gruppenübung G 2.1, G 2.2, G 3.3, G 4.3 bis 4.6', 'bonus', quelle='Register im Rezeptbuch S. 24'),
       ], zfLinks=[zl('an12', 1, 'Zusammenfassung Kapitel 1–2, S. 1–12')], ablauf=ABLAUF)
 
-block('2026-12-31', 2, 'analysis', 'Folgen und Reihen',
+block('2027-01-03', 2, 'analysis', 'Folgen und Reihen',
       'Du berechnest Grenzwerte und entscheidest mit dem passenden Kriterium, ob eine Reihe konvergiert.', [
           th('t1', 'Grenzwertbegriff', None, None, [zl('anrez', 16, 'Rezept 9.1 (S. 16)')]),
           th('t2', 'Grenzwerte berechnen', None, None, [zl('anrez', 16, 'Rezepte 9.2–9.6 (S. 16–17)')]),
@@ -377,7 +377,7 @@ block('2026-12-31', 2, 'analysis', 'Folgen und Reihen',
           au('a6', 'tutor', 'Gruppenübung G 5.1 bis 5.4', 'bonus', quelle='Register im Rezeptbuch S. 24'),
       ], zfLinks=[zl('an12', 12, 'Zusammenfassung Kapitel 1–2, S. 12–16'), zl('anrez', 16, 'Rezepte 9.1–9.11 (S. 16–18)')], ablauf=ABLAUF)
 
-block('2027-01-03', 1, 'analysis', 'Stetigkeit und Potenzreihen',
+block('2027-01-06', 1, 'analysis', 'Stetigkeit und Potenzreihen',
       'Du begründest Nullstellen mit dem Zwischenwertsatz und bestimmst Konvergenzradien.', [
           th('t1', 'Funktionsgrenzwerte'),
           th('t2', 'Stetigkeit und stetige Fortsetzung'),
@@ -393,7 +393,7 @@ block('2027-01-03', 1, 'analysis', 'Stetigkeit und Potenzreihen',
           au('a6', 'altklausur', 'WS 24/25 W, Aufgaben 2.3 und 2.4', 'bonus', pdf=24, loesung=True, quelle=HEFT),
       ], zfLinks=[zl('an34', 1, 'Zusammenfassung Kapitel 3–4, S. 1–8')], ablauf=ABLAUF)
 
-block('2027-01-05', 2, 'analysis', 'Differentialrechnung',
+block('2027-01-08', 2, 'analysis', 'Differentialrechnung',
       'Du leitest sicher ab, findest Extrema und benutzt Mittelwertsatz und L’Hospital.', [
           th('t1', 'Ableitung und Rechenregeln'),
           th('t2', 'Extremstellen'),
@@ -411,7 +411,7 @@ block('2027-01-05', 2, 'analysis', 'Differentialrechnung',
 
 # ---------------------------------------------------------------- Lineare Algebra
 LA_HINWEIS = 'Bei alten Klausuren gibt es keine offizielle Lösung. Laut Fachschaft sind die abgedruckten Prüfungen nur ein grober Anhaltspunkt, weil der Lehrstuhl gewechselt hat. Übungsblätter und Zentralübung zählen hier mehr.'
-block('2026-12-30', 2, 'linalg', 'Gauß, LGS, lineare Unabhängigkeit',
+block('2027-01-02', 2, 'linalg', 'Gauß, LGS, lineare Unabhängigkeit',
       'Du löst jedes lineare Gleichungssystem, auch mit Parameter, und prüfst Vektoren auf Unabhängigkeit.', [
           th('t1', 'Vektoren und Skalarprodukt', 'Kap. 2–8'),
           th('t2', 'Gauß-Elimination und Rang', 'Kap. 2–8'),
@@ -427,7 +427,7 @@ block('2026-12-30', 2, 'linalg', 'Gauß, LGS, lineare Unabhängigkeit',
           au('a6', 'zentraluebung', 'Z2, Aufgaben 1.1 bis 1.4', 'bonus'),
       ], zfLinks=[zl('la', 2, 'Zusammenfassung S. 2–5'), zl('larez', 4, 'Rezepte 2.1–4.6 (S. 4–9)')], ablauf=ABLAUF + ' ' + LA_HINWEIS)
 
-block('2027-01-03', 2, 'linalg', 'Matrizen, Inverse, Unterräume, Rangsatz',
+block('2027-01-06', 2, 'linalg', 'Matrizen, Inverse, Unterräume, Rangsatz',
       'Du rechnest mit Matrizen und bestimmst Basis und Dimension von Kern und Spaltenraum.', [
           th('t1', 'Matrizenrechnung', 'Kap. 9–13'),
           th('t2', 'Inverse mit Gauß-Jordan', 'Kap. 9–13'),
@@ -444,7 +444,7 @@ block('2027-01-03', 2, 'linalg', 'Matrizen, Inverse, Unterräume, Rangsatz',
           au('a7', 'zentraluebung', 'Z4, Aufgaben 4.1 bis 4.3, und Z5, Aufgaben 5.1 bis 5.4', 'bonus'),
       ], zfLinks=[zl('la', 5, 'Zusammenfassung S. 5–8'), zl('larez', 9, 'Rezepte 5.1–7.3 (S. 9–14)')], ablauf=ABLAUF + ' ' + LA_HINWEIS)
 
-block('2027-01-06', 1, 'linalg', 'Abbildungen, Basiswechsel, Eigenwerte, Determinanten',
+block('2027-01-09', 1, 'linalg', 'Abbildungen, Basiswechsel, Eigenwerte, Determinanten',
       'Du stellst Abbildungsmatrizen auf und berechnest Determinanten, Eigenwerte und Eigenvektoren.', [
           th('t1', 'Lineare Abbildungen, Kern und Bild', 'Kap. 14–18'),
           th('t2', 'Basiswechsel', 'Kap. 14–18'),
@@ -463,7 +463,7 @@ block('2027-01-06', 1, 'linalg', 'Abbildungen, Basiswechsel, Eigenwerte, Determi
 
 # ---------------------------------------------------------------- Digitaltechnik
 AS = 'Aufgabenskript'
-block('2027-01-04', 2, 'digitaltechnik', 'Boolesche Algebra, Normalformen, Logikminimierung',
+block('2027-01-07', 2, 'digitaltechnik', 'Boolesche Algebra, Normalformen, Logikminimierung',
       'Du bringst eine Funktion in Normalform und minimierst sie mit Karnaugh oder Quine-McCluskey.', [
           th('t1', 'Gesetze der Booleschen Algebra', 'S. 13–15 (PDF S. 23–25)'),
           th('t2', 'Kofaktoren und Shannon-Expansion', 'S. 16–17 (PDF S. 26–27)'),
@@ -489,7 +489,7 @@ block('2027-01-04', 2, 'digitaltechnik', 'Boolesche Algebra, Normalformen, Logik
           au('a15', 'tutor', 'Extrablätter 3 und 4: Minimierung', 'bonus', loesung=True, themen=['t4', 't5']),
       ], karten='Lernset Digitaltechnik, Kapitel 2.1, 2.2, 2.3 und 4.1', ablauf=ABLAUF + ' Skriptseiten aus dem Skript-Text (Teil II), die PDF-Seite ist jeweils 10 höher.')
 
-block('2027-01-06', 2, 'digitaltechnik', 'MOSFET und CMOS',
+block('2027-01-09', 2, 'digitaltechnik', 'MOSFET und CMOS',
       'Du bestimmst den Arbeitsbereich eines Transistors und entwirfst CMOS-Gatter.', [
           th('t1', 'Aufbau und Arbeitsbereiche des MOSFET', 'S. 23–30 (PDF S. 33–40)'),
           th('t2', 'CMOS-Inverter', 'S. 30–33 (PDF S. 40–43)'),
@@ -511,7 +511,7 @@ block('2027-01-06', 2, 'digitaltechnik', 'MOSFET und CMOS',
 # ---------------------------------------------------------------- Ab 7.1.: Lücken aus der Prognose
 UE = 'Übungsskript WS 26/27'
 UE_HINWEIS = ' Das Übungsskript enthält keine Lösungen.'
-block('2027-01-07', 1, 'schaltungstheorie', 'Nicht spannungsgesteuerte Elemente in der Knotenspannungsanalyse',
+block('2027-01-11', 1, 'schaltungstheorie', 'Nicht spannungsgesteuerte Elemente in der Knotenspannungsanalyse',
       'Du wandelst Quellen, Widerstände und Nulloren so um, dass die reduzierte Knotenspannungsanalyse funktioniert. Die Vorbereitung der KSA kam in 14 von 16 Altklausuren vor.', [
           th('t1', 'Quellenumwandlung', 'Kap. 7.10.1, S. 156–157'),
           th('t2', 'Ohm’sches Gesetz: Widerstand als Leitwert', 'Kap. 7.10.2, S. 157–158'),
@@ -527,7 +527,7 @@ block('2027-01-07', 1, 'schaltungstheorie', 'Nicht spannungsgesteuerte Elemente 
       ], zfLinks=[zl('st', 44, 'Lange Zusammenfassung S. 44–45')],
       karten='Lernset Schaltungstheorie, Kapitel „7 Allgemeine Analyseverfahren“', ablauf=ABLAUF)
 
-block('2027-01-07', 2, 'computertechnik', 'Pipelining',
+block('2027-01-11', 2, 'computertechnik', 'Pipelining',
       'Du erkennst Konflikte in der MMIX-Pipeline und trägst die Pipeline-Register ein. Pipelining kam in allen 5 Probeklausuren vor.', [
           th('t1', 'Pipelining-Datenpfad', 'Kap. 7.1, S. 282–284'),
           th('t2', 'Datenkonflikte, Stall und Forwarding', 'Kap. 7.2, S. 285–293'),
@@ -542,7 +542,7 @@ block('2027-01-07', 2, 'computertechnik', 'Pipelining',
       ], zfLinks=[zl('ct', 14, 'Zusammenfassung S. 14–15 (Kapitel 7)')],
       karten='Lernset Computertechnik, Kapitel „7 Pipelining“', ablauf=ABLAUF)
 
-block('2027-01-08', 1, 'schaltungstheorie', 'Eintore, Zweipolersatzschaltung und Dualität',
+block('2027-01-12', 1, 'schaltungstheorie', 'Eintore, Zweipolersatzschaltung und Dualität',
       'Du ersetzt eine lineare Quelle durch Thévenin oder Norton, addierst Kennlinien und zeichnest duale Schaltungen. Dualwandlung kam in 12 von 16 Altklausuren vor, Zweipolersatzschaltungen in 11.', [
           th('t1', 'Dualität von Eintoren', 'Kap. 3.2.4, S. 18–20'),
           th('t2', 'Eintorgrundschaltungen und Kennlinienaddition', 'Kap. 3.5, S. 27–34'),
@@ -561,7 +561,7 @@ block('2027-01-08', 1, 'schaltungstheorie', 'Eintore, Zweipolersatzschaltung und
       ], zfLinks=[zl('st', 8, 'Lange Zusammenfassung S. 8–9 (Dualität)'), zl('st', 46, 'Lange Zusammenfassung S. 46–49 (duales Netzwerk, Zweipolersatzschaltungen)')],
       karten='Lernset Schaltungstheorie, Kapitel „3 Resistive Eintore“ und „8 Netzwerkeigenschaften“', ablauf=ABLAUF)
 
-block('2027-01-08', 2, 'computertechnik', 'Cache und Komponenten von Computersystemen',
+block('2027-01-12', 2, 'computertechnik', 'Cache und Komponenten von Computersystemen',
       'Du zerlegst Adressen in Schlüssel, Rahmen und Byteauswahl und rechnest Zugriffszeiten aus. Dazu die Wissensfragen aus Aufgabe 1 der Probeklausuren.', [
           th('t1', 'Motivation, Speicherhierarchie, Begriffe', 'Kap. 8.1–8.3, S. 299–304'),
           th('t2', 'Direkt abgebildeter Cache', 'Kap. 8.4, S. 305–307'),
@@ -668,23 +668,35 @@ block('2027-01-20', 2, 'digitaltechnik', 'Zustandsautomaten und Speicher',
           au('a8', 'altklausur', 'WS 12/13 W, Aufgabe 6: Speicher', 'bonus', pdf=10, loesung=True, quelle='dt1213_exam_wdh.pdf', themen=['t4']),
       ], karten='Lernset Digitaltechnik, Kapitel 4.3 und 5', ablauf=ABLAUF + ' Skriptseiten aus dem Skript-Text (Teil II), die PDF-Seite ist jeweils 10 höher. An diesem Tag gibt es nur diesen einen Block.')
 
+# ---------------------------------------------------------------- 31.12. (29. und 30.12. ausgefallen)
+block('2026-12-31', 1, 'schaltungstheorie', 'Altklausur Schaltungstheorie WS 20/21',
+      'Zwei Aufgaben, die mit dem Stoff bis zu den Zweitoren gehen. Der Rest von Aufgabe 2 braucht Eintore, Dualität und Linearisierung und kommt danach.', [], [
+          au('a1', 'altklausur', 'WS 20/21, Aufgabe 1: Kirchhoff’sche Gesetze (10 Punkte)', pdf='2–3', loesung=True,
+             details='Knoten, Zweige, Netzwerkgraph, KCL in Nullraumdarstellung mit dem Baumkonzept, Maschenmatrix. Für d den Hinweis beachten: Baumkanten mit der niedrigsten Nummer.'),
+          au('a2', 'altklausur', 'WS 20/21, Aufgabe 2 a bis i: Zweitore (17 von 29 Punkten)', pdf='4–6', loesung=True,
+             details='Widerstandsmatrix, Reziprozität, Grenzfall β → ∞, Kettenmatrix, implizite Beschreibung. Wiederholt den Block Zweitore vom 28.12.'),
+          au('a3', 'altklausur', 'WS 20/21, Aufgabe 2 j bis n (12 Punkte)', 'bonus', pdf='6–8', loesung=True,
+             details='Erst nach den passenden Blöcken: j (duales Zweitor) sowie k bis m (Quelleneintor, Zweipolersatzschaltung) nach Eintore und Dualität am 12.1., n (Linearisierung im Arbeitspunkt) nach dem Block am 1.1.'),
+      ])
+
 # ---------------------------------------------------------------- Plan
 SAETZE = {
-    '2026-12-28': 'Gestern ist ausgefallen, der Plan ist um einen Tag geschoben: heute Zweitore und Zahlen.',
-    '2026-12-29': 'Induktion und Linearisierung.',
-    '2026-12-30': 'Programmieren und Lineare Algebra.',
     '2026-12-26': 'Der erste Lerntag: Operatoren (Kap. 7) und der Mikrocontroller. Zwei Blöcke, je zwei Stunden.',
-    '2026-12-31': 'Der letzte Lerntag des Jahres: Operationsverstärker und Folgen.',
-    '2027-01-01': 'Neujahr, zweimal Programmieren. Der Ruhetag fällt aus, weil der 27.12. nachgeholt wurde.',
-    '2027-01-02': 'Die Abfrage holt den 1.1. zurück.',
-    '2027-01-03': 'Analysis und Lineare Algebra.',
-    '2027-01-04': 'Analyseverfahren und das erste Mal Digitaltechnik.',
-    '2027-01-05': 'Datentypen und Differentialrechnung.',
-    '2027-01-06': 'Der letzte Tag der Ferienblöcke.',
-    '2027-01-07': 'Kapitel 7.10 und Pipelining. Beide stehen in deinem Plan für diese Woche.',
-    '2027-01-08': 'Ersatzschaltungen, Dualität und Cache.',
-    '2027-01-09': 'Kontrollstrukturen und Arrays. Morgen ist frei.',
-    '2027-01-11': 'Ein Block: Zeichenketten und Strukturen.',
+    '2026-12-28': 'Gestern ist ausgefallen, der Plan ist um einen Tag geschoben: heute Zweitore und Zahlen.',
+    '2026-12-31': 'Der 29. und 30.12. sind ausgefallen. Heute zwei Aufgaben aus der Altklausur WS 20/21, die Blöcke ab dem 29.12. sind um drei Lerntage geschoben.',
+    '2027-01-01': 'Neujahr: Induktion und Linearisierung. Die Abfrage holt den 28.12. zurück.',
+    '2027-01-02': 'Programmieren und Lineare Algebra.',
+    '2027-01-03': 'Operationsverstärker und Folgen.',
+    '2027-01-04': 'Zweimal Programmieren.',
+    '2027-01-05': 'MMIX und Netzwerkgraph.',
+    '2027-01-06': 'Analysis und Lineare Algebra.',
+    '2027-01-07': 'Analyseverfahren und das erste Mal Digitaltechnik.',
+    '2027-01-08': 'Datentypen und Differentialrechnung.',
+    '2027-01-09': 'Abbildungen und MOSFET. Morgen ist frei.',
+    '2027-01-11': 'Kapitel 7.10 und Pipelining. Beide stehen in deinem Plan für diese Woche.',
+    '2027-01-12': 'Ersatzschaltungen, Dualität und Cache.',
+    '2027-01-13': 'Kontrollstrukturen und Arrays.',
+    '2027-01-14': 'Ein Block: Zeichenketten und Strukturen. Bis zum 18.1. gibt es danach keine festen Blöcke.',
     '2027-01-18': 'Reaktanzen und Schaltnetze.',
     '2027-01-19': 'Wechselstromrechnung und Timing.',
     '2027-01-20': 'Nur ein Block: Zustandsautomaten. Bis zur Probeklausur am 31.1. gibt es danach keine festen Blöcke.',
@@ -735,7 +747,7 @@ def load_inhalt(bid):
     return mod
 
 
-SONDERTAGE = {'2026-12-23', '2026-12-25'}
+SONDERTAGE = {'2026-12-23', '2026-12-25', '2026-12-31'}
 
 
 def main():

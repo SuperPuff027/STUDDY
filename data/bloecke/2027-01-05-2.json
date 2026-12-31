@@ -2,36 +2,35 @@
  "id": "2027-01-05-2",
  "datum": "2027-01-05",
  "block": 2,
- "fach": "analysis",
- "titel": "Differentialrechnung",
- "beschreibung": "Du leitest sicher ab, findest Extrema und benutzt Mittelwertsatz und L’Hospital.",
+ "fach": "schaltungstheorie",
+ "titel": "Netzwerkgraph, Baum, KCL und KVL",
+ "beschreibung": "Du stellst mit einem Baum genau so viele Kirchhoff-Gleichungen auf, wie du brauchst.",
  "dauerMin": 120,
  "abfrageVon": "2027-01-04-2",
  "themen": [
   {
    "id": "t1",
-   "titel": "Ableitung und Rechenregeln",
+   "titel": "Netzwerkgraph",
+   "skript": "S. 128–129",
    "pdf": "data/zf/2027-01-05-2/t1.pdf"
   },
   {
    "id": "t2",
-   "titel": "Extremstellen",
+   "titel": "Baumkonzept",
+   "skript": "S. 129–130",
    "pdf": "data/zf/2027-01-05-2/t2.pdf"
   },
   {
    "id": "t3",
-   "titel": "Mittelwertsatz und Monotonie",
+   "titel": "KCL und KVL zu einem Baum",
+   "skript": "S. 130–134",
    "pdf": "data/zf/2027-01-05-2/t3.pdf"
   },
   {
    "id": "t4",
-   "titel": "Umkehrfunktion und Logarithmus",
+   "titel": "Inzidenzmatrizen",
+   "skript": "S. 134–137",
    "pdf": "data/zf/2027-01-05-2/t4.pdf"
-  },
-  {
-   "id": "t5",
-   "titel": "Regel von L’Hospital",
-   "pdf": "data/zf/2027-01-05-2/t5.pdf"
   }
  ],
  "aufgaben": [
@@ -39,68 +38,34 @@
    "id": "a1",
    "art": "altklausur",
    "stufe": "kern",
-   "text": "WS 22/23, Aufgabe 8",
-   "pdfSeite": 4,
-   "loesung": true,
-   "quelle": "Heft GOP 1"
+   "text": "WS 25/26 W, Aufgabe 1",
+   "pdfSeite": 2,
+   "loesung": true
   },
   {
    "id": "a2",
    "art": "altklausur",
    "stufe": "kern",
-   "text": "WS 23/24, Aufgaben 3 und 7",
-   "pdfSeite": 12,
-   "loesung": true,
-   "quelle": "Heft GOP 1"
+   "text": "WS 21/22, Aufgabe 1 a bis f",
+   "pdfSeite": 2,
+   "loesung": true
   },
   {
    "id": "a3",
    "art": "altklausur",
-   "stufe": "kern",
-   "text": "WS 24/25, Aufgabe 3.1",
-   "pdfSeite": 20,
-   "loesung": true,
-   "quelle": "Heft GOP 1"
-  },
-  {
-   "id": "a4",
-   "art": "altklausur",
    "stufe": "bonus",
-   "text": "WS 22/23 W, Aufgabe 7",
-   "pdfSeite": 8,
-   "loesung": true,
-   "quelle": "Heft GOP 1"
-  },
-  {
-   "id": "a5",
-   "art": "altklausur",
-   "stufe": "bonus",
-   "text": "WS 23/24 W, Aufgaben 2 und 6",
-   "pdfSeite": 16,
-   "loesung": true,
-   "quelle": "Heft GOP 1"
-  },
-  {
-   "id": "a6",
-   "art": "altklausur",
-   "stufe": "bonus",
-   "text": "WS 24/25, Aufgabe 5",
-   "pdfSeite": 20,
-   "loesung": true,
-   "quelle": "Heft GOP 1"
+   "text": "Kurzfragen WS 22/23 W, Aufgabe 6",
+   "pdfSeite": 14,
+   "loesung": true
   }
  ],
  "zfLinks": [
   {
-   "doc": "an5",
-   "seite": 1,
-   "text": "Zusammenfassung Kapitel 5, S. 1–8"
-  },
-  {
-   "doc": "anrez",
-   "seite": 20,
-   "text": "Rezepte 11.1–11.14 (S. 20–23)"
+   "doc": "st",
+   "seite": 37,
+   "text": "Lange Zusammenfassung S. 37–39"
   }
  ],
+ "karten": "Lernset Schaltungstheorie, Kapitel „2 Kirchhoff-Gesetze“ und „7 Allgemeine Analyseverfahren“",
  "ablauf": "5 min Abfrage, 10 min Slideshow, 90 min Themen und Aufgaben, 15 min Abschlussabfrage."
 }
