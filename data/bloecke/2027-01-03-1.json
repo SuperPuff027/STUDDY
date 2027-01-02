@@ -46,7 +46,8 @@
    "stufe": "kern",
    "text": "WS 21/22, Aufgabe 4",
    "pdfSeite": 13,
-   "loesung": true
+   "loesung": true,
+   "loesungPdf": "data/loes/2027-01-03-1/a1.pdf"
   },
   {
    "id": "a2",
@@ -54,7 +55,8 @@
    "stufe": "kern",
    "text": "WS 23/24 W, Aufgabe 4",
    "pdfSeite": 10,
-   "loesung": true
+   "loesung": true,
+   "loesungPdf": "data/loes/2027-01-03-1/a2.pdf"
   },
   {
    "id": "a3",
@@ -62,7 +64,8 @@
    "stufe": "bonus",
    "text": "WS 21/22 W, Aufgabe 3 a bis d",
    "pdfSeite": 8,
-   "loesung": true
+   "loesung": true,
+   "loesungPdf": "data/loes/2027-01-03-1/a3.pdf"
   },
   {
    "id": "a4",
@@ -70,7 +73,8 @@
    "stufe": "bonus",
    "text": "Kurzfragen WS 22/23, Aufgabe 7 ohne d",
    "pdfSeite": 14,
-   "loesung": true
+   "loesung": true,
+   "loesungPdf": "data/loes/2027-01-03-1/a4.pdf"
   }
  ],
  "zfLinks": [
