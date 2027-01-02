@@ -171,7 +171,8 @@
    "themen": [
     "t2",
     "t3"
-   ]
+   ],
+   "loesungPdf": "data/loes/2026-12-28-2/a1.pdf"
   },
   {
    "id": "a2",
@@ -183,7 +184,8 @@
    "themen": [
     "t4",
     "t5"
-   ]
+   ],
+   "loesungPdf": "data/loes/2026-12-28-2/a2.pdf"
   },
   {
    "id": "a3",
@@ -196,7 +198,8 @@
     "t1",
     "t2",
     "t3"
-   ]
+   ],
+   "loesungPdf": "data/loes/2026-12-28-2/a3.pdf"
   },
   {
    "id": "a4",
@@ -208,7 +211,8 @@
    "themen": [
     "t4",
     "t5"
-   ]
+   ],
+   "loesungPdf": "data/loes/2026-12-28-2/a4.pdf"
   },
   {
    "id": "a5",
@@ -216,7 +220,8 @@
    "stufe": "bonus",
    "text": "Probeklausur 3, Aufgabe 2 und 3",
    "pdfSeite": "3–10",
-   "loesung": true
+   "loesung": true,
+   "loesungPdf": "data/loes/2026-12-28-2/a5.pdf"
   },
   {
    "id": "a6",
@@ -229,14 +234,16 @@
    "art": "altklausur",
    "stufe": "bonus",
    "text": "Digitaltechnik WS 12/13 W, Aufgabe 1 (Zweierkomplement, IEEE 754)",
-   "quelle": "gleicher Stoff wie hier"
+   "quelle": "gleicher Stoff wie hier",
+   "loesungPdf": "data/loes/2026-12-28-2/a7.pdf"
   },
   {
    "id": "a8",
    "art": "altklausur",
    "stufe": "bonus",
    "text": "Digitaltechnik WS 11/12 W, Aufgabe 1",
-   "quelle": "gleicher Stoff wie hier"
+   "quelle": "gleicher Stoff wie hier",
+   "loesungPdf": "data/loes/2026-12-28-2/a8.pdf"
   }
  ],
  "zfLinks": [
