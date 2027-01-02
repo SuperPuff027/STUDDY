@@ -51,7 +51,9 @@
     "t1"
    ],
    "quelle": "Skript S. 291–294",
-   "details": "Code im Repo-Ordner mit `clang -o p p.c` übersetzen. Die erwartete Ausgabe steht im Skript direkt unter der Aufgabe, eine Musterlösung nicht."
+   "details": "Code im Repo-Ordner mit `clang -o p p.c` übersetzen. Die erwartete Ausgabe steht im Skript direkt unter der Aufgabe, eine Musterlösung nicht.",
+   "loesungPdf": "data/loes/2027-01-14-1/a1.pdf",
+   "hinweisPdf": "data/loes/2027-01-14-1/a1-hinweise.pdf"
   },
   {
    "id": "a2",
@@ -61,7 +63,9 @@
    "themen": [
     "t1"
    ],
-   "quelle": "Skript S. 295–304"
+   "quelle": "Skript S. 295–304",
+   "loesungPdf": "data/loes/2027-01-14-1/a2.pdf",
+   "hinweisPdf": "data/loes/2027-01-14-1/a2-hinweise.pdf"
   },
   {
    "id": "a3",
@@ -71,7 +75,9 @@
    "themen": [
     "t2"
    ],
-   "quelle": "Skript S. 305–307"
+   "quelle": "Skript S. 305–307",
+   "loesungPdf": "data/loes/2027-01-14-1/a3.pdf",
+   "hinweisPdf": "data/loes/2027-01-14-1/a3-hinweise.pdf"
   },
   {
    "id": "a4",
@@ -81,7 +87,9 @@
    "themen": [
     "t3"
    ],
-   "quelle": "Skript S. 311–312"
+   "quelle": "Skript S. 311–312",
+   "loesungPdf": "data/loes/2027-01-14-1/a4.pdf",
+   "hinweisPdf": "data/loes/2027-01-14-1/a4-hinweise.pdf"
   },
   {
    "id": "a5",
@@ -92,7 +100,9 @@
     "t4",
     "t5"
    ],
-   "quelle": "Skript S. 314–319"
+   "quelle": "Skript S. 314–319",
+   "loesungPdf": "data/loes/2027-01-14-1/a5.pdf",
+   "hinweisPdf": "data/loes/2027-01-14-1/a5-hinweise.pdf"
   }
  ],
  "karten": "Lernset Programmierpraktikum, Kapitel „Funktionen, Arrays, Zeiger, Strukturen“",
