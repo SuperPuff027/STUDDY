@@ -35,7 +35,9 @@
     "t1"
    ],
    "quelle": "Skript S. 238–240",
-   "details": "Bei 08.01 b alle Fälle prüfen, die das Skript unter der Aufgabe aufzählt."
+   "details": "Bei 08.01 b alle Fälle prüfen, die das Skript unter der Aufgabe aufzählt.",
+   "loesungPdf": "data/loes/2027-01-13-1/a1.pdf",
+   "hinweisPdf": "data/loes/2027-01-13-1/a1-hinweise.pdf"
   },
   {
    "id": "a2",
@@ -45,7 +47,9 @@
    "themen": [
     "t1"
    ],
-   "quelle": "Skript S. 242–245"
+   "quelle": "Skript S. 242–245",
+   "loesungPdf": "data/loes/2027-01-13-1/a2.pdf",
+   "hinweisPdf": "data/loes/2027-01-13-1/a2-hinweise.pdf"
   },
   {
    "id": "a3",
@@ -55,7 +59,9 @@
    "themen": [
     "t2"
    ],
-   "quelle": "Skript S. 247–256"
+   "quelle": "Skript S. 247–256",
+   "loesungPdf": "data/loes/2027-01-13-1/a3.pdf",
+   "hinweisPdf": "data/loes/2027-01-13-1/a3-hinweise.pdf"
   },
   {
    "id": "a4",
@@ -65,7 +71,9 @@
    "themen": [
     "t2"
    ],
-   "quelle": "Skript S. 248–249"
+   "quelle": "Skript S. 248–249",
+   "loesungPdf": "data/loes/2027-01-13-1/a4.pdf",
+   "hinweisPdf": "data/loes/2027-01-13-1/a4-hinweise.pdf"
   }
  ],
  "karten": "Lernset Programmierpraktikum, Kapitel „Kontrollstrukturen“",
