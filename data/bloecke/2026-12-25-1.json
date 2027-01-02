@@ -15,7 +15,8 @@
    "stufe": "kern",
    "text": "WS 19/20, Aufgabe 3: Zweitore (22 Punkte)",
    "pdfSeite": "6–8",
-   "loesung": true
+   "loesung": true,
+   "loesungPdf": "data/loes/2026-12-25-1/a1.pdf"
   },
   {
    "id": "a2",
@@ -24,7 +25,8 @@
    "text": "WS 19/20, Aufgabe 4: Eintorschaltung (23 Punkte)",
    "pdfSeite": "9–12",
    "loesung": true,
-   "details": "In d nur das Ersatzschaltbild zeichnen. Den Namen der Ersatzschaltung lernst du erst in Kapitel 8.3.2."
+   "details": "In d nur das Ersatzschaltbild zeichnen. Den Namen der Ersatzschaltung lernst du erst in Kapitel 8.3.2.",
+   "loesungPdf": "data/loes/2026-12-25-1/a2.pdf"
   },
   {
    "id": "a3",
