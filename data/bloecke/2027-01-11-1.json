@@ -46,7 +46,8 @@
    "stufe": "kern",
    "text": "WS 24/25 W, Aufgabe 1",
    "pdfSeite": "2–3",
-   "loesung": true
+   "loesung": true,
+   "loesungPdf": "data/loes/2027-01-11-1/a1.pdf"
   },
   {
    "id": "a2",
@@ -54,7 +55,8 @@
    "stufe": "kern",
    "text": "WS 23/24 W, Aufgabe 1 e bis h",
    "pdfSeite": "3–4",
-   "loesung": true
+   "loesung": true,
+   "loesungPdf": "data/loes/2027-01-11-1/a2.pdf"
   },
   {
    "id": "a3",
@@ -65,7 +67,8 @@
    "loesung": true,
    "themen": [
     "t4"
-   ]
+   ],
+   "loesungPdf": "data/loes/2027-01-11-1/a3.pdf"
   },
   {
    "id": "a4",
@@ -77,7 +80,8 @@
    "themen": [
     "t3",
     "t4"
-   ]
+   ],
+   "loesungPdf": "data/loes/2027-01-11-1/a4.pdf"
   },
   {
    "id": "a5",
@@ -89,7 +93,8 @@
    "themen": [
     "t1",
     "t2"
-   ]
+   ],
+   "loesungPdf": "data/loes/2027-01-11-1/a5.pdf"
   }
  ],
  "zfLinks": [
