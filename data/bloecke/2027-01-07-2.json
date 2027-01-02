@@ -47,7 +47,8 @@
    "text": "WS 24/25, Aufgabe 1",
    "pdfSeite": 2,
    "loesung": true,
-   "quelle": "dt2425_exam.pdf"
+   "quelle": "dt2425_exam.pdf",
+   "loesungPdf": "data/loes/2027-01-07-2/a1.pdf"
   },
   {
    "id": "a2",
@@ -56,7 +57,8 @@
    "text": "WS 24/25, Aufgabe 2",
    "pdfSeite": 3,
    "loesung": true,
-   "quelle": "dt2425_exam.pdf"
+   "quelle": "dt2425_exam.pdf",
+   "loesungPdf": "data/loes/2027-01-07-2/a2.pdf"
   },
   {
    "id": "a3",
@@ -65,7 +67,8 @@
    "text": "WS 25/26 W, Aufgabe 2",
    "pdfSeite": 3,
    "loesung": true,
-   "quelle": "dt2526_exam_wdh.pdf"
+   "quelle": "dt2526_exam_wdh.pdf",
+   "loesungPdf": "data/loes/2027-01-07-2/a3.pdf"
   },
   {
    "id": "a4",
@@ -87,7 +90,8 @@
    "text": "WS 23/24, Aufgaben 1 und 2",
    "pdfSeite": "2–3",
    "loesung": true,
-   "quelle": "dt2324_exam.pdf"
+   "quelle": "dt2324_exam.pdf",
+   "loesungPdf": "data/loes/2027-01-07-2/a5.pdf"
   },
   {
    "id": "a6",
@@ -96,7 +100,8 @@
    "text": "WS 25/26 W, Aufgabe 1",
    "pdfSeite": 2,
    "loesung": true,
-   "quelle": "dt2526_exam_wdh.pdf"
+   "quelle": "dt2526_exam_wdh.pdf",
+   "loesungPdf": "data/loes/2027-01-07-2/a6.pdf"
   },
   {
    "id": "a7",
