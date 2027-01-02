@@ -19,7 +19,8 @@ def graph(nodes, edges, w=320, h=170):
         tx, ty = (x2 - x1), (y2 - y1)
         tl = math.hypot(tx, ty) or 1
         s.append(f'<path d="M{px - tx / tl * 4},{py - ty / tl * 4} L{px + tx / tl * 4},{py + ty / tl * 4}" stroke="#1d2433" marker-end="url(#ar)"/>')
-        s.append(f'<text x="{px + nx * 11}" y="{py + ny * 11 + 4}" text-anchor="middle" fill="#3b5bdb">{lab}</text>')
+        k = -1 if bend < 0 else 1
+        s.append(f'<text x="{px + k * nx * 11}" y="{py + k * ny * 11 + 4}" text-anchor="middle" fill="#3b5bdb">{lab}</text>')
     for n, (x, y, lab) in nodes.items():
         if lab == 'GND':
             s.append(f'<circle cx="{x}" cy="{y}" r="3.5" fill="#1d2433"/><path d="M{x-9},{y+9} H{x+9}" stroke="#1d2433" stroke-width="2.4"/><path d="M{x},{y} V{y+9}" stroke="#1d2433"/>')
