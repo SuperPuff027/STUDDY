@@ -57,7 +57,8 @@
     "t3",
     "t5",
     "t6"
-   ]
+   ],
+   "loesungPdf": "data/loes/2027-01-12-1/a1.pdf"
   },
   {
    "id": "a2",
@@ -70,7 +71,8 @@
     "t2",
     "t3",
     "t6"
-   ]
+   ],
+   "loesungPdf": "data/loes/2027-01-12-1/a2.pdf"
   },
   {
    "id": "a3",
@@ -82,7 +84,8 @@
    "themen": [
     "t5",
     "t6"
-   ]
+   ],
+   "loesungPdf": "data/loes/2027-01-12-1/a3.pdf"
   },
   {
    "id": "a4",
@@ -94,7 +97,8 @@
    "themen": [
     "t5",
     "t6"
-   ]
+   ],
+   "loesungPdf": "data/loes/2027-01-12-1/a4.pdf"
   },
   {
    "id": "a6",
