@@ -64,7 +64,9 @@
     "t3"
    ],
    "quelle": "Mikrocontroller S. 23–32",
-   "details": "Ohne Board zu Hause: den Code auf Papier schreiben und jeden Registerzugriff Bit für Bit begründen. Laufen lassen geht nur im Eikon-Tutorium. Seiten sind die im Skript „Mikrocontroller-Programmierung“, PDF-Seite gleich gedruckter Seite."
+   "details": "Ohne Board zu Hause: den Code auf Papier schreiben und jeden Registerzugriff Bit für Bit begründen. Laufen lassen geht nur im Eikon-Tutorium. Seiten sind die im Skript „Mikrocontroller-Programmierung“, PDF-Seite gleich gedruckter Seite.",
+   "loesungPdf": "data/loes/2026-12-26-2/a1.pdf",
+   "hinweisPdf": "data/loes/2026-12-26-2/a1-hinweise.pdf"
   },
   {
    "id": "a2",
@@ -74,7 +76,9 @@
    "themen": [
     "t4"
    ],
-   "quelle": "Mikrocontroller S. 34–40"
+   "quelle": "Mikrocontroller S. 34–40",
+   "loesungPdf": "data/loes/2026-12-26-2/a2.pdf",
+   "hinweisPdf": "data/loes/2026-12-26-2/a2-hinweise.pdf"
   },
   {
    "id": "a3",
@@ -84,7 +88,9 @@
    "themen": [
     "t5"
    ],
-   "quelle": "Mikrocontroller S. 43–48"
+   "quelle": "Mikrocontroller S. 43–48",
+   "loesungPdf": "data/loes/2026-12-26-2/a3.pdf",
+   "hinweisPdf": "data/loes/2026-12-26-2/a3-hinweise.pdf"
   },
   {
    "id": "a4",
@@ -94,7 +100,9 @@
    "themen": [
     "t6"
    ],
-   "quelle": "Mikrocontroller S. 53–62"
+   "quelle": "Mikrocontroller S. 53–62",
+   "loesungPdf": "data/loes/2026-12-26-2/a4.pdf",
+   "hinweisPdf": "data/loes/2026-12-26-2/a4-hinweise.pdf"
   },
   {
    "id": "a5",
@@ -104,7 +112,9 @@
    "themen": [
     "t6"
    ],
-   "quelle": "Mikrocontroller S. 63–73"
+   "quelle": "Mikrocontroller S. 63–73",
+   "loesungPdf": "data/loes/2026-12-26-2/a5.pdf",
+   "hinweisPdf": "data/loes/2026-12-26-2/a5-hinweise.pdf"
   }
  ],
  "ablauf": "5 min Abfrage, 10 min Slideshow, 90 min Themen und Aufgaben, 15 min Abschlussabfrage. Laut Programmier-Skript (Kap. 1.5) wird Mikrocontroller im Teil Computertechnik geprüft und hat einen deutlich kleineren Anteil. Das LCD-Kapitel (Mikrocontroller Kap. 4) ist hier nicht eingeplant.",
