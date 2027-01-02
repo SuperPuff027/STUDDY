@@ -57,7 +57,9 @@
     "t2"
    ],
    "quelle": "Skript S. 186–193",
-   "details": "Code im Repo-Ordner mit `clang -o p p.c` übersetzen. Die erwartete Ausgabe steht im Skript direkt unter der Aufgabe, eine Musterlösung nicht."
+   "details": "Code im Repo-Ordner mit `clang -o p p.c` übersetzen. Die erwartete Ausgabe steht im Skript direkt unter der Aufgabe, eine Musterlösung nicht.",
+   "loesungPdf": "data/loes/2027-01-04-1/a1.pdf",
+   "hinweisPdf": "data/loes/2027-01-04-1/a1-hinweise.pdf"
   },
   {
    "id": "a2",
@@ -68,7 +70,9 @@
     "t3",
     "t4"
    ],
-   "quelle": "Skript S. 194–198"
+   "quelle": "Skript S. 194–198",
+   "loesungPdf": "data/loes/2027-01-04-1/a2.pdf",
+   "hinweisPdf": "data/loes/2027-01-04-1/a2-hinweise.pdf"
   },
   {
    "id": "a3",
@@ -78,7 +82,9 @@
    "themen": [
     "t5"
    ],
-   "quelle": "Skript S. 202–203"
+   "quelle": "Skript S. 202–203",
+   "loesungPdf": "data/loes/2027-01-04-1/a3.pdf",
+   "hinweisPdf": "data/loes/2027-01-04-1/a3-hinweise.pdf"
   },
   {
    "id": "a4",
@@ -88,7 +94,9 @@
    "themen": [
     "t5"
    ],
-   "quelle": "Skript S. 206–209"
+   "quelle": "Skript S. 206–209",
+   "loesungPdf": "data/loes/2027-01-04-1/a4.pdf",
+   "hinweisPdf": "data/loes/2027-01-04-1/a4-hinweise.pdf"
   },
   {
    "id": "a5",
@@ -98,7 +106,9 @@
    "themen": [
     "t5"
    ],
-   "quelle": "Skript S. 210–212"
+   "quelle": "Skript S. 210–212",
+   "loesungPdf": "data/loes/2027-01-04-1/a5.pdf",
+   "hinweisPdf": "data/loes/2027-01-04-1/a5-hinweise.pdf"
   }
  ],
  "karten": "Lernset Programmierpraktikum, Kapitel „printf, scanf, Escapes“ und „Funktionen, Arrays, Zeiger, Strukturen“",
