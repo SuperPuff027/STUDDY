@@ -28,7 +28,8 @@
    "stufe": "kern",
    "text": "WS 23/24, Aufgabe 1",
    "pdfSeite": 2,
-   "loesung": true
+   "loesung": true,
+   "loesungPdf": "data/loes/2027-01-07-1/a1.pdf"
   },
   {
    "id": "a2",
@@ -36,7 +37,8 @@
    "stufe": "kern",
    "text": "WS 21/22 W, Aufgabe 1 a bis d und f",
    "pdfSeite": 2,
-   "loesung": true
+   "loesung": true,
+   "loesungPdf": "data/loes/2027-01-07-1/a2.pdf"
   },
   {
    "id": "a3",
@@ -44,7 +46,8 @@
    "stufe": "bonus",
    "text": "Kurzfragen WS 23/24, Aufgabe 6 ohne f, g und h",
    "pdfSeite": 15,
-   "loesung": true
+   "loesung": true,
+   "loesungPdf": "data/loes/2027-01-07-1/a3.pdf"
   }
  ],
  "zfLinks": [
