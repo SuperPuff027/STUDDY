@@ -798,6 +798,12 @@ def main():
             pf = os.path.join(OUT, 'zf', b['id'], t['id'] + '.pdf')
             if os.path.exists(pf):
                 t['pdf'] = 'data/zf/%s/%s.pdf' % (b['id'], t['id'])
+        # Lösungs- und Hinweis-PDF je Aufgabe (tools/build_pdf.js -> data/loes/<block>/<aufgabe>[-hinweise].pdf)
+        for a in b['aufgaben']:
+            for key, suf in (('loesungPdf', ''), ('hinweisPdf', '-hinweise')):
+                pf = os.path.join(OUT, 'loes', b['id'], a['id'] + suf + '.pdf')
+                if os.path.exists(pf):
+                    a[key] = 'data/loes/%s/%s%s.pdf' % (b['id'], a['id'], suf)
         # Karten-Verweise (deck, term) in {term, def} auflösen
         for t in b['themen']:
             if t.get('karten'):

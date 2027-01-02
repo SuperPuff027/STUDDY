@@ -16,7 +16,8 @@
    "text": "WS 20/21, Aufgabe 1: Kirchhoff’sche Gesetze (10 Punkte)",
    "pdfSeite": "2–3",
    "loesung": true,
-   "details": "Knoten, Zweige, Netzwerkgraph, KCL in Nullraumdarstellung mit dem Baumkonzept, Maschenmatrix. Für d den Hinweis beachten: Baumkanten mit der niedrigsten Nummer."
+   "details": "Knoten, Zweige, Netzwerkgraph, KCL in Nullraumdarstellung mit dem Baumkonzept, Maschenmatrix. Für d den Hinweis beachten: Baumkanten mit der niedrigsten Nummer.",
+   "loesungPdf": "data/loes/2026-12-31-1/a1.pdf"
   },
   {
    "id": "a2",
@@ -25,7 +26,8 @@
    "text": "WS 20/21, Aufgabe 2 a bis i: Zweitore (17 von 29 Punkten)",
    "pdfSeite": "4–6",
    "loesung": true,
-   "details": "Widerstandsmatrix, Reziprozität, Grenzfall β → ∞, Kettenmatrix, implizite Beschreibung. Wiederholt den Block Zweitore vom 28.12."
+   "details": "Widerstandsmatrix, Reziprozität, Grenzfall β → ∞, Kettenmatrix, implizite Beschreibung. Wiederholt den Block Zweitore vom 28.12.",
+   "loesungPdf": "data/loes/2026-12-31-1/a2.pdf"
   },
   {
    "id": "a3",
@@ -34,7 +36,8 @@
    "text": "WS 20/21, Aufgabe 2 j bis n (12 Punkte)",
    "pdfSeite": "6–8",
    "loesung": true,
-   "details": "Erst nach den passenden Blöcken: j (duales Zweitor) sowie k bis m (Quelleneintor, Zweipolersatzschaltung) nach Eintore und Dualität am 12.1., n (Linearisierung im Arbeitspunkt) nach dem Block am 1.1."
+   "details": "Erst nach den passenden Blöcken: j (duales Zweitor) sowie k bis m (Quelleneintor, Zweipolersatzschaltung) nach Eintore und Dualität am 12.1., n (Linearisierung im Arbeitspunkt) nach dem Block am 1.1.",
+   "loesungPdf": "data/loes/2026-12-31-1/a3.pdf"
   }
  ]
 }

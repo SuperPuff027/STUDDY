@@ -28,7 +28,7 @@ function renderMath(src) {
   src = src.replace(/@@C(\d+)@@/g, (m, i) => code[+i]);
   let html = marked.parse(src);
   html = html.replace(/@@M(\d+)@@/g, (m, i) => parts[+i]);
-  html = html.replace(/<blockquote>\s*<p><strong>(Merke|Falle|Klausur|Rezept|Beispiel):<\/strong>/g,
+  html = html.replace(/<blockquote>\s*<p><strong>(Merke|Falle|Klausur|Rezept|Beispiel|Hinweis|Ergebnis):<\/strong>/g,
     (m, k) => `<blockquote class="box ${k.toLowerCase()}"><p><strong>${k}:</strong>`);
   return html;
 }
@@ -55,6 +55,8 @@ blockquote.box, blockquote { margin: 8px 0; padding: 6px 10px; border-left: 4px 
 blockquote.falle { border-color: #d6336c; background: #fff0f4; }
 blockquote.klausur { border-color: #e8890c; background: #fff6e8; }
 blockquote.rezept { border-color: #2b8a3e; background: #effaf1; }
+blockquote.ergebnis { border-color: #2b8a3e; background: #effaf1; }
+blockquote.hinweis { border-color: #868e96; background: #f6f7f9; }
 blockquote.beispiel { border-color: #868e96; background: #f6f7f9; }
 .katex-display { margin: 6px 0; overflow: visible; }
 svg { display: block; margin: 6px auto; max-width: 100%; break-inside: avoid; }
@@ -67,6 +69,23 @@ async function main() {
   const fachName = Object.fromEntries(Object.entries(plan.faecher || {}).map(([k, f]) => [k, f.name]));
   const only = process.argv.slice(2);
   const jobs = [];
+  // Lösungen und Hinweise je Aufgabe: tools/loesungen/<block>/<aufgabe>.md bzw. <aufgabe>-hinweise.md -> data/loes/...
+  const LSRC = path.join(__dirname, 'loesungen'), LOUT = path.join(ROOT, 'data', 'loes');
+  if (fs.existsSync(LSRC)) for (const bid of fs.readdirSync(LSRC).sort()) {
+    if (only.length && !only.includes(bid)) continue;
+    const bf = path.join(ROOT, 'data', 'bloecke', bid + '.json');
+    if (!fs.existsSync(bf)) { console.warn('Block fehlt im Plan:', bid); continue; }
+    const block = JSON.parse(fs.readFileSync(bf, 'utf8'));
+    for (const f of fs.readdirSync(path.join(LSRC, bid)).filter(f => f.endsWith('.md')).sort()) {
+      const name = f.slice(0, -3), hinweis = name.endsWith('-hinweise'), aid = name.replace(/-hinweise$/, '');
+      const a = (block.aufgaben || []).find(x => x.id === aid);
+      if (!a) { console.warn('Aufgabe fehlt:', bid, aid); continue; }
+      const src = path.join(LSRC, bid, f), out = path.join(LOUT, bid, name + '.pdf');
+      if (!only.length && fs.existsSync(out) && fs.statSync(out).mtimeMs > fs.statSync(src).mtimeMs) continue;
+      jobs.push({ block, t: { titel: a.text }, src, out, fach: fachName[block.fach] || block.fach,
+        art: hinweis ? 'Hinweise' : 'Lösung' });
+    }
+  }
   for (const bid of fs.readdirSync(SRC).sort()) {
     if (only.length && !only.includes(bid)) continue;
     const bf = path.join(ROOT, 'data', 'bloecke', bid + '.json');
@@ -89,16 +108,16 @@ async function main() {
     const plain = s => String(s || '').replace(/`/g, '');
     const html = `<!doctype html><html lang="de"><meta charset="utf-8"><style>${KATEX_CSS}${CSS}</style><body>
 <div class="kopf"><div class="fach">${plain(j.fach)} · ${plain(j.block.titel)}</div><h1>${plain(j.t.titel)}</h1>
-<div class="q">${j.t.skript ? 'Skript ' + plain(j.t.skript) + ' · ' : ''}STUDDY-Zusammenfassung zum Abschreiben</div></div>
+<div class="q">${j.art ? 'STUDDY · ' + j.art : (j.t.skript ? 'Skript ' + plain(j.t.skript) + ' · ' : '') + 'STUDDY-Zusammenfassung zum Abschreiben'}</div></div>
 ${body}
-<div class="fuss">Eigene Zusammenfassung nach Skript und Altklausuren. Seitenangaben beziehen sich auf das jeweilige Skript.</div>
+<div class="fuss">${j.art ? (j.art === 'Hinweise' ? 'Hinweise ohne fertige Lösung. Die vollständige Lösung steht im zweiten PDF.' : 'Neu gesetzt. Die Quelle steht am Anfang des Dokuments.') : 'Eigene Zusammenfassung nach Skript und Altklausuren. Seitenangaben beziehen sich auf das jeweilige Skript.'}</div>
 </body></html>`;
     await page.setContent(html, { waitUntil: 'load' });
     await page.evaluate(() => document.fonts.ready);
     fs.mkdirSync(path.dirname(j.out), { recursive: true });
     await page.pdf({ path: j.out, format: 'A4', printBackground: true, displayHeaderFooter: true,
       headerTemplate: '<span></span>',
-      footerTemplate: `<div style="font-size:7pt;width:100%;text-align:center;color:#888">${plain(j.t.titel).replace(/</g, '&lt;')} · Seite <span class="pageNumber"></span> von <span class="totalPages"></span></div>`,
+      footerTemplate: `<div style="font-size:7pt;width:100%;text-align:center;color:#888">${(j.art ? j.art + ': ' : '') + plain(j.t.titel).replace(/</g, '&lt;')} · Seite <span class="pageNumber"></span> von <span class="totalPages"></span></div>`,
       margin: { top: '14mm', bottom: '16mm', left: '15mm', right: '15mm' } });
     console.log('PDF', path.relative(ROOT, j.out));
   }

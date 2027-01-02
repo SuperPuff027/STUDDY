@@ -322,3 +322,5 @@ pre code { background: none; padding: 0; color: inherit; }
 
 .slide.dark code { background: rgba(255,255,255,.16); color: #fff; }
 .slide code { color: inherit; }
+.lz { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 2px; }
+.lz .zflink { font-size: 13px; padding: 4px 0; }
