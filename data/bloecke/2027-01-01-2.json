@@ -129,7 +129,8 @@
     "t1",
     "t3",
     "t4"
-   ]
+   ],
+   "loesungPdf": "data/loes/2027-01-01-2/a1.pdf"
   },
   {
    "id": "a2",
@@ -142,7 +143,8 @@
     "t1",
     "t2",
     "t5"
-   ]
+   ],
+   "loesungPdf": "data/loes/2027-01-01-2/a2.pdf"
   },
   {
    "id": "a3",
@@ -150,7 +152,8 @@
    "stufe": "bonus",
    "text": "Kurzfragen WS 21/22 W, Aufgabe 7",
    "pdfSeite": 17,
-   "loesung": true
+   "loesung": true,
+   "loesungPdf": "data/loes/2027-01-01-2/a3.pdf"
   }
  ],
  "zfLinks": [

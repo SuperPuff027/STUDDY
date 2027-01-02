@@ -84,3 +84,31 @@ def eintor_serie(r, q, w=300, h=130, gesteuert=False):
     s.append(f'<path d="M20,{top+12} V{bot-12}" stroke="#1d2433" marker-end="url(#ar)"/><text x="6" y="{(top+bot)/2+4}">u₁</text><text x="28" y="{top+16}">i₁ →</text>')
     s.append('</svg>')
     return ''.join(s)
+
+
+def kennlinie(kurven, xr, yr, xlab='u', ylab='i', punkte=(), w=340, h=240, xstep=1, ystep=1, xticklab=None, yticklab=None):
+    """kurven: [(punktliste [(x,y),…], farbe, beschriftung)]; punkte: [(x, y, text)]. Achsen in Dateneinheiten."""
+    (x0, x1), (y0, y1) = xr, yr
+    m = 28
+    X = lambda x: m + (x - x0) / (x1 - x0) * (w - 2 * m)
+    Y = lambda y: h - m - (y - y0) / (y1 - y0) * (h - 2 * m)
+    s = [HEAD.format(w=w, h=h)]
+    k = x0
+    while k <= x1 + 1e-9:
+        s.append(f'<path d="M{X(k)},{Y(y0)} V{Y(y1)}" stroke="#dde2ee"/>'); k += xstep
+    k = y0
+    while k <= y1 + 1e-9:
+        s.append(f'<path d="M{X(x0)},{Y(k)} H{X(x1)}" stroke="#dde2ee"/>'); k += ystep
+    s.append(f'<path d="M{X(x0)},{Y(0)} H{X(x1)+8}" stroke="#1d2433" marker-end="url(#ar)"/><path d="M{X(0)},{Y(y0)} V{Y(y1)-8}" stroke="#1d2433" marker-end="url(#ar)"/>')
+    s.append(f'<text x="{X(x1)+4}" y="{Y(0)+16}" text-anchor="end">{xlab}</text><text x="{X(0)+6}" y="{Y(y1)-4}">{ylab}</text>')
+    if xticklab: s.append(f'<path d="M{X(xticklab[0])},{Y(0)-3} V{Y(0)+3}" stroke="#1d2433"/><text x="{X(xticklab[0])}" y="{Y(0)+15}" text-anchor="middle" font-size="11">{xticklab[1]}</text>')
+    if yticklab: s.append(f'<path d="M{X(0)-3},{Y(yticklab[0])} H{X(0)+3}" stroke="#1d2433"/><text x="{X(0)-5}" y="{Y(yticklab[0])+4}" text-anchor="end" font-size="11">{yticklab[1]}</text>')
+    for pts, farbe, lab in kurven:
+        d = ' '.join(('M' if i == 0 else 'L') + f'{X(x):.1f},{Y(y):.1f}' for i, (x, y) in enumerate(pts))
+        s.append(f'<path d="{d}" fill="none" stroke="{farbe}" stroke-width="2.2"/>')
+        if lab:
+            xe, ye = pts[-1]; s.append(f'<text x="{X(xe)-4}" y="{Y(ye)-6}" text-anchor="end" fill="{farbe}">{lab}</text>')
+    for x, y, t in punkte:
+        s.append(f'<circle cx="{X(x)}" cy="{Y(y)}" r="4" fill="#d6336c"/><text x="{X(x)+6}" y="{Y(y)+16}" fill="#d6336c">{t}</text>')
+    s.append('</svg>')
+    return ''.join(s)
