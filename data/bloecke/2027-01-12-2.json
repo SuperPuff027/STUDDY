@@ -44,7 +44,8 @@
     "t1",
     "t2",
     "t3"
-   ]
+   ],
+   "loesungPdf": "data/loes/2027-01-12-2/a1.pdf"
   },
   {
    "id": "a2",
@@ -56,7 +57,8 @@
    "themen": [
     "t1",
     "t2"
-   ]
+   ],
+   "loesungPdf": "data/loes/2027-01-12-2/a2.pdf"
   },
   {
    "id": "a3",
@@ -68,7 +70,8 @@
    "themen": [
     "t1",
     "t2"
-   ]
+   ],
+   "loesungPdf": "data/loes/2027-01-12-2/a3.pdf"
   },
   {
    "id": "a4",
@@ -80,7 +83,8 @@
    "themen": [
     "t4"
    ],
-   "details": "Im Computertechnik-Skript habe ich zu Festplatte, Netzteil und Grafikkarte kein Kapitel gefunden. Die Lösungen der Probeklausuren sind hier die Quelle."
+   "details": "Im Computertechnik-Skript habe ich zu Festplatte, Netzteil und Grafikkarte kein Kapitel gefunden. Die Lösungen der Probeklausuren sind hier die Quelle.",
+   "loesungPdf": "data/loes/2027-01-12-2/a4.pdf"
   },
   {
    "id": "a5",
@@ -92,7 +96,8 @@
    "themen": [
     "t1",
     "t3"
-   ]
+   ],
+   "loesungPdf": "data/loes/2027-01-12-2/a5.pdf"
   }
  ],
  "zfLinks": [
