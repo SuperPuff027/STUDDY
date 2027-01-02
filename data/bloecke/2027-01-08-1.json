@@ -51,35 +51,45 @@
    "stufe": "kern",
    "text": "Programmieraufgaben 05.04 a–g: `sizeof` der Ganzzahl- und Gleitkommatypen, `unsigned`, `bool`",
    "quelle": "Skript S. 120–124",
-   "details": "Code im Repo-Ordner mit `clang -o p p.c` übersetzen. Die erwartete Ausgabe steht im Skript direkt unter der Aufgabe, eine Musterlösung nicht."
+   "details": "Code im Repo-Ordner mit `clang -o p p.c` übersetzen. Die erwartete Ausgabe steht im Skript direkt unter der Aufgabe, eine Musterlösung nicht.",
+   "loesungPdf": "data/loes/2027-01-08-1/a1.pdf",
+   "hinweisPdf": "data/loes/2027-01-08-1/a1-hinweise.pdf"
   },
   {
    "id": "a4",
    "art": "praktikum",
    "stufe": "bonus",
    "text": "Programmieraufgaben 05.04 h–p: `_BitInt`, `_Complex`, Dezimaltypen, 1,21 als `double`",
-   "quelle": "Skript S. 125–131"
+   "quelle": "Skript S. 125–131",
+   "loesungPdf": "data/loes/2027-01-08-1/a4.pdf",
+   "hinweisPdf": "data/loes/2027-01-08-1/a4-hinweise.pdf"
   },
   {
    "id": "a2",
    "art": "praktikum",
    "stufe": "kern",
    "text": "Programmieraufgabe 05.05 a: Bezeichner und Schlüsselwörter",
-   "quelle": "Skript S. 134"
+   "quelle": "Skript S. 134",
+   "loesungPdf": "data/loes/2027-01-08-1/a2.pdf",
+   "hinweisPdf": "data/loes/2027-01-08-1/a2-hinweise.pdf"
   },
   {
    "id": "a3",
    "art": "praktikum",
    "stufe": "kern",
    "text": "Programmieraufgaben 05.06 a–i: Ganzzahl-Literale, Zifferntrenner, Präfixe, Suffixe",
-   "quelle": "Skript S. 136–143"
+   "quelle": "Skript S. 136–143",
+   "loesungPdf": "data/loes/2027-01-08-1/a3.pdf",
+   "hinweisPdf": "data/loes/2027-01-08-1/a3-hinweise.pdf"
   },
   {
    "id": "a5",
    "art": "praktikum",
    "stufe": "kern",
    "text": "Programmieraufgaben 05.06 j–m: Gleitkomma-Literale, Zeichen und Zeichenketten",
-   "quelle": "Skript S. 145–156"
+   "quelle": "Skript S. 145–156",
+   "loesungPdf": "data/loes/2027-01-08-1/a5.pdf",
+   "hinweisPdf": "data/loes/2027-01-08-1/a5-hinweise.pdf"
   }
  ],
  "zfLinks": [
