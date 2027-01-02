@@ -44,7 +44,8 @@
    "themen": [
     "t1"
    ],
-   "quelle": "dt2526_exam_wdh.pdf"
+   "quelle": "dt2526_exam_wdh.pdf",
+   "loesungPdf": "data/loes/2027-01-18-2/a1.pdf"
   },
   {
    "id": "a2",
@@ -57,7 +58,8 @@
     "t2",
     "t4"
    ],
-   "quelle": "dt2223_exam.pdf"
+   "quelle": "dt2223_exam.pdf",
+   "loesungPdf": "data/loes/2027-01-18-2/a2.pdf"
   },
   {
    "id": "a3",
@@ -90,7 +92,8 @@
    "text": "WS 23/24 W, Aufgabe 3: Schaltungsentwurf",
    "pdfSeite": 6,
    "loesung": true,
-   "quelle": "dt2324_exam_wdh.pdf"
+   "quelle": "dt2324_exam_wdh.pdf",
+   "loesungPdf": "data/loes/2027-01-18-2/a5.pdf"
   },
   {
    "id": "a6",
@@ -102,7 +105,8 @@
    "themen": [
     "t1"
    ],
-   "quelle": "dt2122_exam_wdh.pdf"
+   "quelle": "dt2122_exam_wdh.pdf",
+   "loesungPdf": "data/loes/2027-01-18-2/a6.pdf"
   },
   {
    "id": "a7",
