@@ -52,7 +52,8 @@
    "stufe": "kern",
    "text": "Probeklausur 1, Aufgabe 4: Universalrechner",
    "pdfSeite": 10,
-   "loesung": true
+   "loesung": true,
+   "loesungPdf": "data/loes/2027-01-05-1/a1.pdf"
   },
   {
    "id": "a2",
@@ -60,7 +61,8 @@
    "stufe": "kern",
    "text": "Probeklausur 1, Aufgabe 5: Befehlssätze",
    "pdfSeite": 11,
-   "loesung": true
+   "loesung": true,
+   "loesungPdf": "data/loes/2027-01-05-1/a2.pdf"
   },
   {
    "id": "a3",
@@ -68,7 +70,8 @@
    "stufe": "kern",
    "text": "Probeklausur 1, Aufgabe 6: MMIX",
    "pdfSeite": "12–15",
-   "loesung": true
+   "loesung": true,
+   "loesungPdf": "data/loes/2027-01-05-1/a3.pdf"
   },
   {
    "id": "a4",
@@ -76,7 +79,8 @@
    "stufe": "kern",
    "text": "Probeklausur 2, Aufgabe 5: MMIX",
    "pdfSeite": "12–15",
-   "loesung": true
+   "loesung": true,
+   "loesungPdf": "data/loes/2027-01-05-1/a4.pdf"
   },
   {
    "id": "a5",
@@ -84,7 +88,8 @@
    "stufe": "bonus",
    "text": "Probeklausur 3, Aufgaben 4 bis 6",
    "pdfSeite": "11–17",
-   "loesung": true
+   "loesung": true,
+   "loesungPdf": "data/loes/2027-01-05-1/a5.pdf"
   },
   {
    "id": "a6",
@@ -92,7 +97,8 @@
    "stufe": "bonus",
    "text": "Probeklausur 4, Aufgaben 4 und 5",
    "pdfSeite": "9–15",
-   "loesung": true
+   "loesung": true,
+   "loesungPdf": "data/loes/2027-01-05-1/a6.pdf"
   },
   {
    "id": "a7",
