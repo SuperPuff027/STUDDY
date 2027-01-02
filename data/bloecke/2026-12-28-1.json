@@ -180,7 +180,8 @@
     "t1",
     "t2",
     "t4"
-   ]
+   ],
+   "loesungPdf": "data/loes/2026-12-28-1/a1.pdf"
   },
   {
    "id": "a2",
@@ -192,7 +193,8 @@
    "themen": [
     "t1",
     "t3"
-   ]
+   ],
+   "loesungPdf": "data/loes/2026-12-28-1/a2.pdf"
   },
   {
    "id": "a3",
@@ -200,7 +202,8 @@
    "stufe": "bonus",
    "text": "Kurzfragen WS 21/22, Aufgabe 6 a und b",
    "pdfSeite": 17,
-   "loesung": true
+   "loesung": true,
+   "loesungPdf": "data/loes/2026-12-28-1/a3.pdf"
   }
  ],
  "zfLinks": [
